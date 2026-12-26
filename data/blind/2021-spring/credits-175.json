@@ -1,0 +1,835 @@
+{
+  "url": "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=5960,5961,5963,5964,5965,5966,5967,5968,5969,5970,5971,5973,5974,5975,5976,5978,5980,5981,5982,5984,5985,5986,5987,5988,5989,5990,5991,5992,5993,5994,5995,5996,5997,5998,5999&Fields=TID,Title,Cat,FirstYear,FirstMonth,FirstEndYear,FirstEndMonth,Comment",
+  "status": 200,
+  "rows": [
+    {
+      "TID": "5960",
+      "Title": "iiiあいすくりん",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "5961",
+      "Title": "宇宙なんちゃら こてつくん",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2023",
+      "FirstEndMonth": "2",
+      "credits": []
+    },
+    {
+      "TID": "5963",
+      "Title": "ゴジラ S.P",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "in case...",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "BiSH",
+          "note": "#2～#13"
+        },
+        {
+          "title": "青い",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ポルカドットスティングレイ",
+          "note": "#2～#13"
+        }
+      ]
+    },
+    {
+      "TID": "5964",
+      "Title": "おしりたんてい(第5シリーズ)",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "ププッとフムッとかいけつダンス",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "伊勢大貴",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5965",
+      "Title": "イジらないで、長瀞さん",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "EASY LOVE",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "上坂すみれ",
+          "note": "#2～#12"
+        },
+        {
+          "title": "カラフル・キャンバス",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "長瀞さん(上坂すみれ)、ガモちゃん(小松未可子)、ヨッシー(鈴木愛奈)、桜(井澤詩織)",
+          "note": "#2～#12"
+        },
+        {
+          "title": "EASY LOVE",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "上坂すみれ",
+          "note": "1"
+        }
+      ]
+    },
+    {
+      "TID": "5966",
+      "Title": "さよなら私のクラマー",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "AMBITIOUS GOAL",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "小林愛香",
+          "note": ""
+        },
+        {
+          "title": "悔しいことは蹴っ飛ばせ",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "小松未可子",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5967",
+      "Title": "BLUE REFLECTION RAY/澪",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": [
+        {
+          "title": "DiViNE",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "EXiNA",
+          "note": "#2～#11"
+        },
+        {
+          "title": "アトック",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "藍井エイル",
+          "note": "#13～#24"
+        },
+        {
+          "title": "最深",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ACCAMER",
+          "note": "#2～#10、#12、特別編"
+        },
+        {
+          "title": "fluoresce",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "ACCAMER",
+          "note": "#13～#16、#18～#24"
+        },
+        {
+          "title": "DiViNE",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "EXiNA",
+          "note": "1"
+        }
+      ]
+    },
+    {
+      "TID": "5968",
+      "Title": "Fairy蘭丸～あなたの心お助けします～",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "5969",
+      "Title": "レゴ モンキーキッド",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "5",
+      "credits": []
+    },
+    {
+      "TID": "5970",
+      "Title": "どすこい すしずもう",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "Sushi Sushi Show!",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "どすこいキッズwithケロポンズ",
+          "note": ""
+        },
+        {
+          "title": "どすどすどすこい！",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ケロポンズ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5971",
+      "Title": "シャドーハウス",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "7",
+      "credits": [
+        {
+          "title": "a hollow shadow",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "",
+          "note": ""
+        },
+        {
+          "title": "ないない",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ReoNa",
+          "note": "#1～#7、#9～#13"
+        },
+        {
+          "title": "私の完璧な世界",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "",
+          "note": "#8"
+        }
+      ]
+    },
+    {
+      "TID": "5973",
+      "Title": "86-エイティシックス-",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "3分29秒",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "ヒトリエ",
+          "note": ""
+        },
+        {
+          "title": "Avid",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "SawanoHiroyuki[nZk]:mizuki",
+          "note": "#2、#3、#5、#7、#10、#11"
+        },
+        {
+          "title": "Hands Up to the Sky",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "SawanoHiroyuki[nZk]:Laco",
+          "note": "#4、#6、#8"
+        }
+      ]
+    },
+    {
+      "TID": "5974",
+      "Title": "バトルアスリーテス大運動会 ReSTART!",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "コバルトの鼓動",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "諏訪ななか",
+          "note": "#2～#11"
+        },
+        {
+          "title": "桜舞い散る夜に",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "近藤玲奈",
+          "note": "#2～#11"
+        },
+        {
+          "title": "Tsubasa",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "明星かなた(諸星すみれ)",
+          "note": "#12"
+        },
+        {
+          "title": "コバルトの鼓動",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "諏訪ななか",
+          "note": "1"
+        }
+      ]
+    },
+    {
+      "TID": "5975",
+      "Title": "声優パーク建設計画 VR部",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "3",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5976",
+      "Title": "MARS RED",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "生命のアリア",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "和楽器バンド",
+          "note": ""
+        },
+        {
+          "title": "ON MY OWN",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "HYDE",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5978",
+      "Title": "ゆるキャン△2(実写版)",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "わすれものをしないように",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "門脇更紗",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5980",
+      "Title": "擾乱 THE PRINCESS OF SNOW AND BLOOD",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "EXIST",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "RAISE A SUILEN",
+          "note": "#2～#11"
+        },
+        {
+          "title": "Embrace of light",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "RAISE A SUILEN",
+          "note": "#2～#12"
+        },
+        {
+          "title": "EXIST",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "RAISE A SUILEN",
+          "note": "1"
+        }
+      ]
+    },
+    {
+      "TID": "5981",
+      "Title": "わしも-wasimo-(第9シリーズ)",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "3",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "12",
+      "credits": [
+        {
+          "title": "わしものうた",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "木村カエラ",
+          "note": ""
+        },
+        {
+          "title": "おばあちゃんのパスワード",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "杏沙子",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5982",
+      "Title": "Vivy -Fluorite Eye's Song-",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "Sing My Pleasure",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "ヴィヴィ(八木海莉)",
+          "note": "#4～#6、#8～#13"
+        }
+      ]
+    },
+    {
+      "TID": "5984",
+      "Title": "セブンナイツ レボリューション -英雄の継承者-",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "フリーズ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "flumpool",
+          "note": ""
+        },
+        {
+          "title": "Tail",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "山下大輝",
+          "note": "#1～#11"
+        },
+        {
+          "title": "永久ノ花(とわのはな)",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "ネモ＆ファリア(山下大輝、山村響)",
+          "note": "#12"
+        }
+      ]
+    },
+    {
+      "TID": "5985",
+      "Title": "EDENS ZERO",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "10",
+      "credits": [
+        {
+          "title": "Eden through the rough",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "西川貴教",
+          "note": "#2～#12"
+        },
+        {
+          "title": "FOREVER",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "L'Arc～en～Ciel",
+          "note": "#13～#25"
+        },
+        {
+          "title": "冒険のVLOG",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "CHiCO with HoneyWorks",
+          "note": "#2～#12"
+        },
+        {
+          "title": "世界の秘密",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "さユり",
+          "note": "#13～#25"
+        },
+        {
+          "title": "Eden through the rough",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "西川貴教",
+          "note": "1"
+        }
+      ]
+    },
+    {
+      "TID": "5986",
+      "Title": "SDガンダムワールド ヒーローズ",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": [
+        {
+          "title": "誰が為に愛は鳴る",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "TrySail",
+          "note": "#1～#12"
+        },
+        {
+          "title": "ボダレス",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "THIS IS JAPAN",
+          "note": "#13～#24"
+        },
+        {
+          "title": "今日まで生きたあなたへ",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "スカイピース",
+          "note": "#1～#12"
+        },
+        {
+          "title": "コガネゾラ",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "ハコニワリリィ",
+          "note": "#13～#23"
+        }
+      ]
+    },
+    {
+      "TID": "5987",
+      "Title": "あはれ！名作くん(第6期)",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5988",
+      "Title": "ぷっちみく♪ D4DJ Petit Mix",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "2",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "7",
+      "credits": []
+    },
+    {
+      "TID": "5989",
+      "Title": "NOMAD メガロボクス2",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "The theme of the NOMAD",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "",
+          "note": ""
+        },
+        {
+          "title": "El Canto del Colibrí",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "mabanua",
+          "note": "#1～#12"
+        },
+        {
+          "title": "Rise Up / Diamond in the Sky feat.稲泉りん",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "稲泉りん",
+          "note": "#13"
+        }
+      ]
+    },
+    {
+      "TID": "5990",
+      "Title": "バクテン!!",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "青春の演舞",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "センチミリメンタル",
+          "note": ""
+        },
+        {
+          "title": "あなたがいる",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "wacci",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5991",
+      "Title": "すばらしきこのせかい The Animation",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "Calling -Animation OP ver. -",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "Leah",
+          "note": "#1"
+        },
+        {
+          "title": "Twister -Animation OP ver.-",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "",
+          "note": "#2～"
+        },
+        {
+          "title": "カルペディエム",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ASCA",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5992",
+      "Title": "結城友奈は勇者である ちゅるっと！",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "5993",
+      "Title": "セスタス -The Roman Fighter-",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "エンデヴァー",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "Dragon Ash",
+          "note": ""
+        },
+        {
+          "title": "きれいだ",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "門脇更紗",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5994",
+      "Title": "パワフルプロ野球 パワフル高校編",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "3",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "4",
+      "credits": []
+    },
+    {
+      "TID": "5995",
+      "Title": "22/7 計算中 season 3",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5996",
+      "Title": "妖怪ウォッチ♪",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2023",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "ゲラゲラポーの唄",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "キング・クリームソーダ",
+          "note": "#1～#65"
+        },
+        {
+          "title": "ギョロリング♪",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "nanami",
+          "note": "#66～"
+        },
+        {
+          "title": "妖怪たいそう",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ジバニャンコマさんヨシキりさ♪",
+          "note": "#1～#74"
+        },
+        {
+          "title": "ようかいたいそう♪",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "金子みゆ＆ジバニャンコマさん",
+          "note": "#75～"
+        }
+      ]
+    },
+    {
+      "TID": "5997",
+      "Title": "魔入りました！入間くん(第2シリーズ)",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": [
+        {
+          "title": "No! No! Satisfaction!",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "DA PUMP",
+          "note": ""
+        },
+        {
+          "title": "ココロショータイム",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "天月-あまつき-",
+          "note": "#1～#20"
+        },
+        {
+          "title": "悪魔学校バビルス校歌",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "悪魔学校バビルス 生徒の皆さん",
+          "note": "#21"
+        }
+      ]
+    },
+    {
+      "TID": "5998",
+      "Title": "遊戯配信 e-Strangers",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2023",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5999",
+      "Title": "ガールガンレディ",
+      "Cat": "4",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "U撃つ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "高橋李依",
+          "note": ""
+        },
+        {
+          "title": "monologue",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "Hi Cheers!",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

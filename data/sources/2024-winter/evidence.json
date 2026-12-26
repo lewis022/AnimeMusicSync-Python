@@ -1,0 +1,314 @@
+{
+  "calendar": {
+    "21": "350",
+    "8687": "636",
+    "170953": "6930",
+    "166610": "6944",
+    "168194": "6923",
+    "162842": "6929",
+    "151970": "6805",
+    "sand": "7453"
+  },
+  "aliases": {
+    "シャングリラ・フロンティア 第2クール": "151970",
+    "マッシュル-MASHLE-(第2期)": "166610",
+    "戦国妖狐 世直し姉弟編": "168194",
+    "闇芝居(第12期)": "170953"
+  },
+  "works": {
+    "sand": {
+      "work": "SAND LAND: THE SERIES",
+      "format": "ONA",
+      "url": "https://www.sandland.jp/en/",
+      "owner": "normal",
+      "start": {
+        "year": 2024,
+        "month": 3
+      },
+      "end": {
+        "year": 2024,
+        "month": 5
+      }
+    }
+  },
+  "exclude": {
+    "機動戦士ガンダムSEED FREEDOM": "电影",
+    "映画おしりたんてい さらば愛しき相棒よ": "电影",
+    "天官賜福 貮【日本語吹替版】": "非日本制作",
+    "天官賜福 貮": "非日本制作",
+    "百妖譜": "非日本制作",
+    "BURN THE WITCH #0.8": "2023 年首播",
+    "BASTARD!! －暗黒の破壊神－地獄の鎮魂歌編": "2023 年网络首播",
+    "ポケモンコンシェルジュ": "2023 年网络首播",
+    "邪神ちゃんドロップキック【世紀末編】": "2023 年特别篇",
+    "ワンルーム、日当たり普通、天使つき。": "春季电视档，3 月先行配信见 https://tenshitsuki.com/news.html"
+  },
+  "songs": [
+    {
+      "wid": "163024",
+      "role": "OP",
+      "title": "ファンタジスタ",
+      "artist": "WEST.",
+      "url": "https://ball-ha-tomodachi.com/jryouth/music/"
+    },
+    {
+      "wid": "235",
+      "role": "OP",
+      "title": "Unraveling Love 〜少しの勇気〜",
+      "artist": "倉木麻衣",
+      "url": "https://www.billboard-japan.com/d_news/detail/131697/2"
+    },
+    {
+      "wid": "235",
+      "role": "ED",
+      "title": "You & I",
+      "artist": "倉木麻衣",
+      "url": "https://www.billboard-japan.com/d_news/detail/131697/2"
+    },
+    {
+      "wid": "21",
+      "role": "OP",
+      "title": "あーーっす！",
+      "artist": "きただにひろし",
+      "url": "https://one-piece.com/op/25th/"
+    },
+    {
+      "wid": "21",
+      "role": "ED",
+      "title": "Dear sunrise",
+      "artist": "大槻マキ",
+      "url": "https://one-piece.com/op/25th/"
+    },
+    {
+      "wid": "140842",
+      "role": "ED",
+      "title": "パジャマパーティーズのうた",
+      "artist": "パジャマパーティーズ",
+      "url": "https://www.pashplus.jp/anime/328221/",
+      "note": "144-154"
+    },
+    {
+      "wid": "163024",
+      "role": "ED",
+      "title": "燃えてヒーロー",
+      "artist": "WEST.",
+      "url": "https://ball-ha-tomodachi.com/jryouth/music/",
+      "note": ""
+    },
+    {
+      "wid": "6149",
+      "role": "ED",
+      "title": "いつもの風景",
+      "artist": "斉藤和義",
+      "url": "https://www.nippon-animation.co.jp/news/information/19634/",
+      "note": ""
+    },
+    {
+      "wid": "966",
+      "role": "OP",
+      "title": "スーパースター",
+      "artist": "ケツメイシ",
+      "url": "https://www.tv-asahi.co.jp/shinchan/news/0086/",
+      "note": ""
+    },
+    {
+      "wid": "8687",
+      "role": "ED",
+      "title": "タイムパラドックス",
+      "artist": "Vaundy",
+      "url": "https://www.tv-asahi.co.jp/doraemon/news/0589/"
+    },
+    {
+      "wid": "139518",
+      "role": "ED",
+      "title": "ああ人生に涙あり",
+      "artist": "深澄真（花江夏樹）・識（津田健次郎）",
+      "url": "https://tsukimichi.com/news/293/",
+      "note": "1",
+      "variant": "第1夜"
+    },
+    {
+      "wid": "139518",
+      "role": "ED",
+      "title": "ああ人生に涙あり",
+      "artist": "巴（佐倉綾音）・澪（鬼頭明里）",
+      "url": "https://myanimelist.net/anime/49889",
+      "note": "20",
+      "variant": "第20夜"
+    },
+    {
+      "wid": "174128",
+      "role": "ED",
+      "title": "今日はなにする",
+      "artist": "小岩井ことり",
+      "url": "https://prtimes.jp/main/html/rd/p/000001136.000002610.html"
+    },
+    {
+      "wid": "8687",
+      "role": "OP",
+      "title": "ドラえもん",
+      "artist": "星野源",
+      "url": "https://post.tv-asahi.co.jp/post-97185/"
+    },
+    {
+      "wid": "170660",
+      "role": "OP",
+      "title": "ボーン！ボーン！ボーン！",
+      "artist": "弓木英梨乃",
+      "url": "https://www.youtube.com/watch?v=qk9TWaBdEKc"
+    },
+    {
+      "wid": "18941",
+      "role": "ED",
+      "title": "トモダチのわお！",
+      "artist": "PUFFY",
+      "url": "https://www.sonymusic.co.jp/Music/Info/shimajiro/"
+    },
+    {
+      "wid": "1960",
+      "role": "OP",
+      "title": "アンパンマンのマーチ",
+      "artist": "ドリーミング",
+      "url": "https://www.anpanman.jp/30th/news/2018/1017_01.html"
+    },
+    {
+      "wid": "172852",
+      "role": "OP",
+      "title": "クリプトニンジャ咲耶",
+      "artist": "宮原永海",
+      "site": "ranking",
+      "url": "https://animemusicranking.com/ja/series/858/"
+    },
+    {
+      "wid": "171601",
+      "role": "ED",
+      "title": "突き破る本能",
+      "artist": "絢香",
+      "url": "https://www.dle.jp/jp/news/media/3300.html"
+    },
+    {
+      "wid": "6149",
+      "role": "OP",
+      "title": "おどるポンポコリン",
+      "artist": "ももいろクローバーZ",
+      "url": "https://www.fujitv.co.jp/fujitv/news/20251533.html"
+    },
+    {
+      "wid": "153818",
+      "role": "ED",
+      "title": "光のトリル",
+      "artist": "南條愛乃",
+      "url": "https://www.youtube.com/watch?v=Tk1y1ubdplk"
+    },
+    {
+      "wid": "160389",
+      "role": "OP",
+      "title": "Lover’s Eye",
+      "artist": "Sizuk feat. AYAME（from AliA）",
+      "url": "https://talesofweddingrings-anime.jp/product/s01/music/"
+    },
+    {
+      "wid": "152072",
+      "role": "OP",
+      "title": "Cotton Days",
+      "artist": "Sizuk feat. Kotoha",
+      "url": "https://www.youtube.com/watch?v=vTyHTm9xm4Y"
+    }
+  ],
+  "titles": {
+    "162842|飛花落花（ひからっか）": "飛花落花",
+    "153818|相聞詩(ソウモンカ)": "相聞詩",
+    "156131|息を吸うここで吸う生きて": "息を吸う ここで吸う 生きてく",
+    "158871|ライジングボルテッカーズラップ": "RVR～ライジングボルテッカーズラップ～[フリードVer.]",
+    "966|Superstar": "スーパースター",
+    "1960|Anpanman no March": "アンパンマンのマーチ",
+    "6149|Odoru Ponpokorin (2019 Version)": "おどるポンポコリン"
+  },
+  "decisions": {
+    "170953|ED|六号線": {
+      "reason": "其他电视剧主题曲",
+      "url": "https://orangespinycrab.com/%E3%80%90%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%83%85%E5%A0%B1%E3%80%911-24%E6%B0%B4%E6%96%B0%E6%9B%B2%E3%80%8E%E5%85%AD%E5%8F%B7%E7%B7%9A%E3%80%8F%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%AA/"
+    },
+    "140842|ED|ひとりごつ": {
+      "reason": "",
+      "url": "https://myanimelist.net/anime/50250"
+    },
+    "966|OP|muscat": {
+      "reason": "旧主题歌已换曲",
+      "url": "https://www.tv-asahi.co.jp/shinchan/news/0086/"
+    },
+    "171030|ED|しあわせえぼりゅしょん": {
+      "reason": "后期主题歌",
+      "url": "https://www.toei-anim.co.jp/tv/wonderful_precure/music/"
+    },
+    "101424|OP|ハレルヤルーヤ": {
+      "reason": "待核分集范围冲突",
+      "url": "https://cal.syoboi.jp/tid/4896/subtitle"
+    },
+    "101424|ED|matsuri": {
+      "reason": "待核分集范围冲突",
+      "url": "https://cal.syoboi.jp/tid/4896/subtitle"
+    },
+    "166216|ED|斜陽": {
+      "reason": "",
+      "url": "https://cal.syoboi.jp/tid/6917/subtitle",
+      "basis": "全系列第25集，即第二季第13集"
+    },
+    "157883|ED|dearshinesky": {
+      "reason": "",
+      "url": "https://cal.syoboi.jp/tid/6614/subtitle",
+      "basis": "第37至49集包含本季度47至49集"
+    },
+    "2406|ED|サザエさん一家": {
+      "reason": "",
+      "url": "https://cal.syoboi.jp/tid/1168/subtitle"
+    }
+  },
+  "corrections": {
+    "140842": {
+      "aired": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "schedule_url": "https://mezamashi.media/articles/-/8091",
+      "schedule_fallback": true
+    },
+    "175033": {
+      "owner": "品牌宣传动画另列",
+      "url": "https://www.kyocera.co.jp/newsroom/topics/2024/002381.html"
+    }
+  },
+  "display": {
+    "167087|マジカルラブ（黒沢心の声だだ漏れVer": "マジカルラブ（黒沢心の声だだ漏れVer.）",
+    "167087|Magical Love (Kurosawa Solo Piano Ver.) (マジカルラブ (黒沢ソロ ピアノVer))": "マジカルラブ（黒沢ソロ ピアノVer.）",
+    "167087|安達ソロ ギターVer": "マジカルラブ（安達ソロ ギターVer.）"
+  },
+  "same_performance": [
+    "165598",
+    "151807"
+  ],
+  "episode_pages": [
+    {
+      "wid": "172966",
+      "url": "https://4th.chofutsu.com/music/",
+      "count": 13
+    }
+  ],
+  "old_performers": {
+    "6149|おどるポンポコリン": [
+      "ManaKana・泉谷しげる",
+      "B.B.クイーンズ",
+      "木村カエラ",
+      "E-girls"
+    ]
+  }
+}

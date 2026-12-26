@@ -1,0 +1,212 @@
+{
+  "matches": {
+    "8": {
+      "wid": "8336",
+      "title": "えがおのまほう",
+      "role": "OP",
+      "detail": "歌手官网确认 OP 及歌手，续播年份沿用日历",
+      "url": "https://yuiko-ohara.com/news/190401/",
+      "kind": "用途补证"
+    },
+    "9": {
+      "wid": "8336",
+      "title": "イチカバチカ",
+      "role": "ED",
+      "detail": "动画官网确认 ED，自 2023 年 6 月起",
+      "url": "https://www.hanakappa.jp/anime/index.html",
+      "kind": "用途补证"
+    },
+    "10": {
+      "wid": "21552",
+      "title": "ぼのぼのロックンロール",
+      "role": "ED",
+      "detail": "乐队与动画主题曲有关，未证明当季仍在使用",
+      "url": "https://mezamashi.media/articles/-/10499",
+      "kind": "部分补证"
+    },
+    "7": {
+      "wid": "6149",
+      "title": "いつもの風景",
+      "role": "ED",
+      "detail": "新 ED 公告及歌手，续播截止仍不明确",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93",
+      "kind": "用途补证"
+    },
+    "13": {
+      "wid": "2406",
+      "title": "サザエさん一家",
+      "role": "ED",
+      "detail": "ED 及宇野ゆう子署名",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B6%E3%82%A8%E3%81%95%E3%82%93_%28%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29",
+      "kind": "用途补证"
+    },
+    "15": {
+      "wid": "163256",
+      "title": "戦いが消えた日",
+      "role": "OP",
+      "detail": "动画官网音乐栏确认用途",
+      "url": "https://www.shopro.co.jp/tv/duelmasters/",
+      "kind": "用途补证"
+    },
+    "16": {
+      "wid": "163256",
+      "title": "Abyss-Over",
+      "role": "ED",
+      "detail": "动画官网音乐栏确认用途",
+      "url": "https://www.shopro.co.jp/tv/duelmasters/",
+      "kind": "用途补证"
+    },
+    "17": {
+      "wid": "8687",
+      "title": "タイムパラドックス",
+      "role": "ED",
+      "detail": "电视台确认当季电视 ED，兼电影曲",
+      "url": "https://www.tv-asahi.co.jp/doraemon/news/0589/",
+      "kind": "用途补证"
+    },
+    "18": {
+      "title": "一心同体",
+      "wid": "142274",
+      "role": "OP",
+      "url": "https://columbia.jp/artist-info/kyary/info/81092.html",
+      "detail": "唱片公司明确列为 OP",
+      "kind": "用途补证"
+    },
+    "22": {
+      "wid": "162002",
+      "title": "休息充電",
+      "role": "OP",
+      "detail": "第 10、12 集 OP 和 ED 对调",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%91%E6%97%A5%E3%81%AE%E3%82%8F%E3%82%8B%E3%82%82%E3%81%AE%E3%81%95%E3%82%93",
+      "kind": "用途补证"
+    },
+    "23": {
+      "wid": "162002",
+      "title": "遊歩",
+      "role": "ED",
+      "detail": "第 10、12 集 OP 和 ED 对调",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BC%91%E6%97%A5%E3%81%AE%E3%82%8F%E3%82%8B%E3%82%82%E3%81%AE%E3%81%95%E3%82%93",
+      "kind": "用途补证"
+    },
+    "29": {
+      "wid": "172852",
+      "title": "クリプトニンジャ咲耶",
+      "role": "OP",
+      "detail": "OP 及歌手，分卷信息沿用原记录",
+      "url": "https://ja.wikipedia.org/wiki/%E5%BF%8D%E3%81%B0%E3%81%AA%E3%81%84%21%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%8B%E3%83%B3%E3%82%B8%E3%83%A3%E5%92%B2%E8%80%B6",
+      "kind": "用途补证"
+    },
+    "30": {
+      "wid": "163076",
+      "title": "Ray of Light",
+      "role": "OP",
+      "detail": "歌手官网列为插曲，OP 证据冲突，隔离",
+      "url": "https://www.hanatan.love/pages/6884443/works",
+      "kind": "移出"
+    },
+    "34": {
+      "wid": "139518",
+      "title": "ああ人生に涙あり",
+      "role": "ED",
+      "detail": "第二期第 1、20 集的演唱组合分别对应，不合并",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%8C%E5%B0%8E%E3%81%8F%E7%95%B0%E4%B8%96%E7%95%8C%E9%81%93%E4%B8%AD_%E7%AC%AC%E4%BA%8C%E5%B9%95",
+      "kind": "用途补证"
+    },
+    "35": {
+      "wid": "139518",
+      "title": "ああ人生に涙あり",
+      "role": "ED",
+      "detail": "第二期第 1、20 集的演唱组合分别对应，不合并",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%8C%E5%B0%8E%E3%81%8F%E7%95%B0%E4%B8%96%E7%95%8C%E9%81%93%E4%B8%AD_%E7%AC%AC%E4%BA%8C%E5%B9%95",
+      "kind": "用途补证"
+    },
+    "39": {
+      "wid": "169291",
+      "title": "STICKER!!!",
+      "role": "ED",
+      "detail": "官网活动记录明确提到片尾使用",
+      "url": "https://harimaware-koinu-anime.com/news/event/",
+      "kind": "用途补证"
+    },
+    "4": {
+      "title": "Showdown",
+      "wid": "163151",
+      "role": "ED",
+      "url": "https://www.mau2.com/anime/highcard-2/ep/24",
+      "detail": "分集资料确认第 24 集的 ED，其他集次未据此推断",
+      "kind": "用途补证"
+    },
+    "25": {
+      "title": "LEveL",
+      "wid": "151807",
+      "role": "ED",
+      "url": "https://www.mau2.com/anime/oredakelevelupnaken/ep/1",
+      "detail": "分集资料确认第 1 集的 ED，其他集次未据此推断",
+      "kind": "用途补证"
+    },
+    "51": {
+      "title": "なまらめんこいギャル",
+      "wid": "155963",
+      "role": "ED",
+      "url": "https://www.mau2.com/anime/dosankogalhanamaramenkoi/ep/1",
+      "detail": "分集资料确认第 1 集的 ED，其他集次未据此推断",
+      "kind": "用途补证"
+    },
+    "26": {
+      "title": "ババーンと推参！バーンブレイバーン",
+      "wid": "165598",
+      "role": "ED",
+      "url": "https://www.mau2.com/anime/yuukibakuhatubangbravern/ep/1",
+      "detail": "第1集片尾曲标题有一字差，未证明第12集",
+      "kind": "部分补证"
+    },
+    "3": {
+      "title": "Maybe",
+      "wid": "170935",
+      "role": "ED",
+      "url": "https://mitsuhub.com/browse-anime/anime/2590",
+      "detail": "资料库列 ED，可能同源",
+      "kind": "部分补证"
+    },
+    "5": {
+      "title": "Like a Comet",
+      "wid": "167404",
+      "role": "ED",
+      "url": "https://www.imdb.com/title/tt30475122/soundtrack/",
+      "detail": "影片及演唱署名吻合，未明确 ED",
+      "kind": "部分补证"
+    },
+    "14": {
+      "title": "Sleep Walking Orchestra",
+      "wid": "153518",
+      "role": "ED",
+      "url": "https://www.openingpedia.com/ja/songs/sleep-walking-orchestra-bump-of-chicken",
+      "detail": "只核到常规 OP，未确认第1集 ED",
+      "kind": "部分补证"
+    },
+    "33": {
+      "title": "最強王伝説～Be your Sai-Kyo-Oh!～ feat.サンシャイン池崎",
+      "wid": "173216",
+      "role": "OP",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000136842.html",
+      "detail": "确认主题曲，未独立确认 OP",
+      "kind": "部分补证"
+    },
+    "37": {
+      "title": "ハレワタル",
+      "wid": "173647",
+      "role": "ED",
+      "url": "https://animemusicranking.com/ja/series/840/",
+      "detail": "Season3 ED 及演唱者",
+      "kind": "用途补证"
+    }
+  },
+  "aliases": {},
+  "remove": {
+    "163076|OP|rayoflight": {
+      "reason": "歌手官网列为插曲，OP 证据冲突，隔离",
+      "url": "https://www.hanatan.love/pages/6884443/works"
+    }
+  },
+  "extra": []
+}

@@ -1,0 +1,21 @@
+{
+  "period": "2021-spring",
+  "code": {
+    "source_blind": "785c6f16d8da236a189d958047a167ba80efe5f14833a4d947c66b851170aedb",
+    "source_list": "bb76c1928874522010be516063d6fc1c289ce25934f200c374e5ee10cced3ba2",
+    "source_calendar": "1d31ef7751e1ca3b379fc820c808f67d3dada5b48324b5444eb72fc4e580c4e9",
+    "source_collect": "5d3eb5a6f16fef243b94ea66f3f006f78eeef288de1dd7b7a458e8fc9187dbf2",
+    "source_report": "7ed9f5ea3e192bf488002491dfa9c5fc082b4d5ab11ed5d7ac3f8f10d2525313",
+    "season_rules": "cfa96ac725989c080ca7b318e990c7823fcf2dfb289af0d024d80a62f6cd0fb2",
+    "credit_hints": "a6a935fcd7bd1d6f3d2f745c37f1e4edf8f1e741cdfe19afe3a39912a2e78543"
+  },
+  "draft": [
+    "atlas",
+    "calendar"
+  ],
+  "holdout": [
+    "ranking",
+    "anishima"
+  ],
+  "criterion": "作品、用途、规范化完整曲名匹配，另报署名一致；原表全部行作分母"
+}

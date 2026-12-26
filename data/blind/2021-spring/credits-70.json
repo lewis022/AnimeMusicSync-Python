@@ -1,0 +1,1042 @@
+{
+  "url": "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=5501,5504,5506,5549,5561,5570,5607,5611,5612,5628,5641,5643,5644,5646,5656,5657,5662,5720,5726,5732,5742,5743,5753,5764,5774,5779,5799,5809,5810,5820,5826,5828,5830,5833,5835&Fields=TID,Title,Cat,FirstYear,FirstMonth,FirstEndYear,FirstEndMonth,Comment",
+  "status": 200,
+  "rows": [
+    {
+      "TID": "5501",
+      "Title": "ポケットモンスター(2019)",
+      "Cat": "10",
+      "FirstYear": "2019",
+      "FirstMonth": "11",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "12",
+      "credits": [
+        {
+          "title": "1・2・3",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "After the Rain(そらる、まふまふ)",
+          "note": "#2～#31"
+        },
+        {
+          "title": "1・2・3",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "西川くんとキリショー(西川貴教、鬼龍院翔)",
+          "note": "#32～#49"
+        },
+        {
+          "title": "1・2・3",
+          "role": "OP",
+          "sequence": 3,
+          "artist": "からあげ姉妹(生田絵梨花、松村沙友理)",
+          "note": "#50～#99"
+        },
+        {
+          "title": "1・2・3",
+          "role": "OP",
+          "sequence": 4,
+          "artist": "サトシ＆ゴウ(松本梨香、山下大輝)",
+          "note": "#100～#135"
+        },
+        {
+          "title": "ポケモンしりとり(ピカチュウ→ミュウVer.)",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ポケモン音楽クラブ(増田順一、パソコン音楽クラブ、ポケモンキッズ2019)",
+          "note": "#2～#19、#40～#70の偶数話(#48～#54を除く)"
+        },
+        {
+          "title": "ポケモンしりとり(ミュウ→ザマゼンタVer.)",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "ポケモン音楽クラブ(増田順一、パソコン音楽クラブ、ポケモンキッズ2019)",
+          "note": "#20～#39、#41～#69の奇数話(#49～#53を除く)"
+        },
+        {
+          "title": "ふしぎなふしぎな生きもの",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "トータス松本",
+          "note": "#48～#54"
+        },
+        {
+          "title": "バツグンタイプ",
+          "role": "ED",
+          "sequence": 4,
+          "artist": "ポケモン音楽クラブ(増田順一、パソコン音楽クラブ、ポケモンキッズ2019)",
+          "note": "#71～#135"
+        }
+      ]
+    },
+    {
+      "TID": "5504",
+      "Title": "あの子は漫画を読まない。",
+      "Cat": "3",
+      "FirstYear": "2019",
+      "FirstMonth": "8",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5506",
+      "Title": "SONGS OF TOKYO",
+      "Cat": "3",
+      "FirstYear": "2018",
+      "FirstMonth": "1",
+      "FirstEndYear": "2023",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5549",
+      "Title": "妖怪ウォッチJam 妖怪学園Y ～Nとの遭遇～",
+      "Cat": "10",
+      "FirstYear": "2019",
+      "FirstMonth": "12",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "4",
+      "credits": [
+        {
+          "title": "ギンギラ銀河",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "すとぷり",
+          "note": "#1～#28"
+        },
+        {
+          "title": "大宇宙ランデブー",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "すとぷり",
+          "note": "#29～#51"
+        },
+        {
+          "title": "いにしえロマンティック",
+          "role": "OP",
+          "sequence": 3,
+          "artist": "P丸様。feat.YSPクラブ",
+          "note": "#53～#63"
+        },
+        {
+          "title": "生まれ変わっても",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "望原カナ(花澤香菜)",
+          "note": "#1"
+        },
+        {
+          "title": "Y学園へ行こう ワイワイ編",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "ろん",
+          "note": "#2、#6、#11、#17、#22、#28、#33"
+        },
+        {
+          "title": "Y学園へ行こう 疾走編",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "96猫",
+          "note": "#3、#7、#12、#18、#23、#29"
+        },
+        {
+          "title": "Y学園へ行こう 青春ロック編",
+          "role": "ED",
+          "sequence": 4,
+          "artist": "＋α/あるふぁきゅん。",
+          "note": "#4、#9、#13、#19、#26、#30"
+        },
+        {
+          "title": "Y学園へ行こう 学園ドタバタ編",
+          "role": "ED",
+          "sequence": 5,
+          "artist": "莉犬(すとぷり)",
+          "note": "#5、#10、#15、#21、#24、#32"
+        },
+        {
+          "title": "リターントゥ地球",
+          "role": "ED",
+          "sequence": 6,
+          "artist": "戸松遥",
+          "note": "#8、#16、#25、#35、#38、#42、#43、#45"
+        },
+        {
+          "title": "Y学園へ行こう 8bit編",
+          "role": "ED",
+          "sequence": 7,
+          "artist": "そらる",
+          "note": "#14、#20、#27、#31"
+        },
+        {
+          "title": "侵略魔少女エルゼメキア",
+          "role": "ED",
+          "sequence": 8,
+          "artist": "エルゼメキア(P丸様。)",
+          "note": "#34、#41、#44、#46"
+        },
+        {
+          "title": "キラボシ共和国国歌",
+          "role": "ED",
+          "sequence": 9,
+          "artist": "山本そな、小金はな、熊田たまき、小林けんしん、太宰府主婦合唱府\"ODEN\"",
+          "note": "#39、#40"
+        },
+        {
+          "title": "宇宙神秘ブギ",
+          "role": "ED",
+          "sequence": 10,
+          "artist": "莉犬(すとぷり)",
+          "note": "#47～#51"
+        },
+        {
+          "title": "YSP!",
+          "role": "ED",
+          "sequence": 11,
+          "artist": "キング・クリームソーダ",
+          "note": "#53～#62"
+        },
+        {
+          "title": "ギンギラ銀河",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "すとぷり",
+          "note": "37"
+        },
+        {
+          "title": "ギンギラ銀河",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "すとぷり",
+          "note": "52"
+        },
+        {
+          "title": "大宇宙ランデブー",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "すとぷり",
+          "note": "63"
+        }
+      ]
+    },
+    {
+      "TID": "5561",
+      "Title": "劇場版総集編 メイドインアビス",
+      "Cat": "8",
+      "FirstYear": "2019",
+      "FirstMonth": "1",
+      "FirstEndYear": "2019",
+      "FirstEndMonth": "1",
+      "credits": []
+    },
+    {
+      "TID": "5570",
+      "Title": "田中美海のかもん！みなはうす♬",
+      "Cat": "2",
+      "FirstYear": "2020",
+      "FirstMonth": "1",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "5607",
+      "Title": "のりものまん モービルランドのカークン",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "かっとびモービルランド",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "カークン(高垣彩陽)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5611",
+      "Title": "遊☆戯☆王SEVENS",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "ナナナナナナナ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "佐伯ユウスケ",
+          "note": "#1～#25、#27～#51"
+        },
+        {
+          "title": "ハレヴタイ",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "The Brow Beat",
+          "note": "#53～#90"
+        },
+        {
+          "title": "ゴーハ第7小学校校歌",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "遊我(石橋陽彩)、ルーク(八代拓)、ガクト(花江夏樹)",
+          "note": "#1～#12、#14～#26"
+        },
+        {
+          "title": "ミニスケープ",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "ロア(古田一紀)",
+          "note": "#13"
+        },
+        {
+          "title": "ゴーハ第7小学校校歌(ルークver.)",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "ルーク(八代拓)",
+          "note": "#27、#31、#37、#42、#47"
+        },
+        {
+          "title": "ゴーハ第7小学校校歌(4人合唱ver.)",
+          "role": "ED",
+          "sequence": 4,
+          "artist": "遊我(石橋陽彩)、ルーク(八代拓)、ガクト(花江夏樹)、ロミン(楠木ともり)",
+          "note": "#28、#29、#34、#35、#39、#46、#48、#51、#52"
+        },
+        {
+          "title": "ゴーハ第7小学校校歌(遊我ver.)",
+          "role": "ED",
+          "sequence": 5,
+          "artist": "遊我(石橋陽彩)",
+          "note": "#30、#32、#38、#43、#45"
+        },
+        {
+          "title": "ゴーハ第7小学校校歌(ガクトver.)",
+          "role": "ED",
+          "sequence": 6,
+          "artist": "ガクト(花江夏樹)",
+          "note": "#33、#36、#41、#50"
+        },
+        {
+          "title": "ゴーハ第7小学校校歌(ロミンver.)",
+          "role": "ED",
+          "sequence": 6,
+          "artist": "ロミン(楠木ともり)",
+          "note": "#40、#44、#49"
+        },
+        {
+          "title": "Never Looking Back",
+          "role": "ED",
+          "sequence": 7,
+          "artist": "シズクノメ",
+          "note": "#53～#86、#88～#92"
+        },
+        {
+          "title": "Are You Re:D?",
+          "role": "ED",
+          "sequence": 8,
+          "artist": "霧島ロミン(楠木ともり)",
+          "note": "#87"
+        }
+      ]
+    },
+    {
+      "TID": "5612",
+      "Title": "ミュークルドリーミー",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "4",
+      "credits": [
+        {
+          "title": "ミライくるくるユメくるる！",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "澤田真里愛",
+          "note": ""
+        },
+        {
+          "title": "トキメキコレクター",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "澤田真里愛",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5628",
+      "Title": "デジモンアドベンチャー：",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": [
+        {
+          "title": "未確認飛行船",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "谷本貴義",
+          "note": ""
+        },
+        {
+          "title": "悔しさは種",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "藤川千愛",
+          "note": "#1～#13"
+        },
+        {
+          "title": "Q?",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "Reol",
+          "note": "#14～#26"
+        },
+        {
+          "title": "Mind game",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "Maica_n",
+          "note": "#27～#38"
+        },
+        {
+          "title": "オーバーシーズ・ハイウェイ",
+          "role": "ED",
+          "sequence": 4,
+          "artist": "ウォルピスカーター",
+          "note": "#39～#54"
+        },
+        {
+          "title": "Dreamers",
+          "role": "ED",
+          "sequence": 5,
+          "artist": "ATEEZ",
+          "note": "#55～"
+        }
+      ]
+    },
+    {
+      "TID": "5641",
+      "Title": "上田麗奈のひみつばこ",
+      "Cat": "2",
+      "FirstYear": "2020",
+      "FirstMonth": "3",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "5643",
+      "Title": "ひだかくま",
+      "Cat": "2",
+      "FirstYear": "2020",
+      "FirstMonth": "3",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "5644",
+      "Title": "キングダム(第3シリーズ)",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "10",
+      "credits": [
+        {
+          "title": "TOMORROW",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "BiSH",
+          "note": "#1～#13"
+        },
+        {
+          "title": "STACKiNG",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "BiSH",
+          "note": "#14～#25"
+        },
+        {
+          "title": "Deep inside",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "waterweed",
+          "note": "#1～#13"
+        },
+        {
+          "title": "kIng",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "鈴木瑛美子",
+          "note": "#14～#26"
+        }
+      ]
+    },
+    {
+      "TID": "5646",
+      "Title": "デュエル・マスターズ キング",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "キンキラKING!",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "はやぶさ",
+          "note": "#1～#22"
+        },
+        {
+          "title": "No Rain, No Rainbow",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "水樹奈々",
+          "note": "#23～#47"
+        },
+        {
+          "title": "ともだちだから",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "上月せれな",
+          "note": "#1～#9"
+        },
+        {
+          "title": "百花繚乱ココロモヨウ",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "WAWAWA",
+          "note": "#10～#22"
+        },
+        {
+          "title": "スタート！",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "佐々木李子",
+          "note": "#23～#47"
+        }
+      ]
+    },
+    {
+      "TID": "5656",
+      "Title": "瀬戸麻沙美 Now Roading",
+      "Cat": "2",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "5657",
+      "Title": "キャラ＠声部",
+      "Cat": "3",
+      "FirstYear": "2020",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "5662",
+      "Title": "みんなDEどーもくん！",
+      "Cat": "3",
+      "FirstYear": "2011",
+      "FirstMonth": "4",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "5720",
+      "Title": "ポリス×戦士 ラブパトリーナ！",
+      "Cat": "4",
+      "FirstYear": "2020",
+      "FirstMonth": "7",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "大事なモノ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "Girls²",
+          "note": "#0～#23"
+        },
+        {
+          "title": "Girls Revolution",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "Girls²",
+          "note": "#24～#48"
+        },
+        {
+          "title": "〇×△ ～まる・ばつ・さんかく～",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "Lovely²",
+          "note": "#0～#11"
+        },
+        {
+          "title": "とぅわりんりんたんたん",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "Lovely²",
+          "note": "#12～#23"
+        },
+        {
+          "title": "LOVE²",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "Lovely²",
+          "note": "#24～#35"
+        },
+        {
+          "title": "夢みたい伝えたい",
+          "role": "ED",
+          "sequence": 4,
+          "artist": "Lovely²",
+          "note": "#36～#48"
+        }
+      ]
+    },
+    {
+      "TID": "5726",
+      "Title": "りばあす",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "1",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": []
+    },
+    {
+      "TID": "5732",
+      "Title": "ノクターンブギ",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "7",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "7",
+      "credits": []
+    },
+    {
+      "TID": "5742",
+      "Title": "ふしぎ駄菓子屋 銭天堂",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "9",
+      "FirstEndYear": "2025",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "奇想天外ふしぎをどうぞ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "野田愛実",
+          "note": ""
+        },
+        {
+          "title": "はにゃ○満点、銭天堂。",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "KOCHO",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5743",
+      "Title": "仮面ライダーセイバー",
+      "Cat": "4",
+      "FirstYear": "2020",
+      "FirstMonth": "9",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "8",
+      "credits": [
+        {
+          "title": "ALMIGHTY～仮面の約束 feat.川上洋平",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "川上洋平",
+          "note": "#2～"
+        },
+        {
+          "title": "仮面ライダーセイバー",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "茂木欣一",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5753",
+      "Title": "魔道祖師 前塵編",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "9",
+      "FirstEndYear": "2020",
+      "FirstEndMonth": "10",
+      "credits": [
+        {
+          "title": "千夜想歌",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "CIVILIAN",
+          "note": ""
+        },
+        {
+          "title": "季路",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "Aimer",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5764",
+      "Title": "呪術廻戦",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "10",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "廻廻奇譚",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "Eve",
+          "note": ""
+        },
+        {
+          "title": "VIVID VICE",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "Who-ya Extended",
+          "note": ""
+        },
+        {
+          "title": "LOST IN PARADISE feat. AKLO",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "ALI",
+          "note": ""
+        },
+        {
+          "title": "give it back",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "Cö shu Nie",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5774",
+      "Title": "おそ松さん(第3期)",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "10",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "nice to NEET you!",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "A応P",
+          "note": "#2～#13"
+        },
+        {
+          "title": "6つ子の魂ナユタまで",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "A応P",
+          "note": "#14～#25"
+        },
+        {
+          "title": "Max Charm Faces ～彼女は最高♡♡!!!!!!～",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "Shuta Sueyoshi with Totoko♡Nya & 松野家6兄弟",
+          "note": "#1～#13"
+        },
+        {
+          "title": "Amazing Intelligence ～クズは最高!!!!!!!!!!!!!♡♡△△～",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "オムスビ with おそ松さんオールスターズ",
+          "note": "#14～#25"
+        }
+      ]
+    },
+    {
+      "TID": "5779",
+      "Title": "ドラゴンクエスト ダイの大冒険(2020)",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "10",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "10",
+      "credits": [
+        {
+          "title": "生きるをする",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "マカロニえんぴつ",
+          "note": "#1～#50"
+        },
+        {
+          "title": "Bravest",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "向井太一",
+          "note": "#51～#100"
+        },
+        {
+          "title": "mother",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "マカロニえんぴつ",
+          "note": "#1～#25"
+        },
+        {
+          "title": "アカシ",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "XIIX",
+          "note": "#26～#50"
+        },
+        {
+          "title": "名前",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "ハンブレッダーズ",
+          "note": "#51～#72、#74"
+        },
+        {
+          "title": "飛ぶ鳥は",
+          "role": "ED",
+          "sequence": 4,
+          "artist": "ミテイノハナシ",
+          "note": "#75～#100"
+        }
+      ]
+    },
+    {
+      "TID": "5799",
+      "Title": "Club AT-X WSB ～ワールド シークレット ベース～",
+      "Cat": "5",
+      "FirstYear": "2018",
+      "FirstMonth": "3",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "5809",
+      "Title": "最響カミズモード！",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "9",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "4",
+      "credits": [
+        {
+          "title": "カ！カ！カ！カミズモード！",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "株元英彰・堀越せな with DJ KAMMYと神音隊(ビートタイ)",
+          "note": ""
+        },
+        {
+          "title": "笑顔でBYE！～カミズモ音頭～",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "株元英彰・堀越せな with DJ KAMMYと神音隊(ビートタイ)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5810",
+      "Title": "せいぜいがんばれ！魔法少女くるみ (第3期)",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "10",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": [
+        {
+          "title": "終末への天撃",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "Mia REGINA",
+          "note": ""
+        },
+        {
+          "title": "笑顔ヶ丘音頭",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "鈴木キヨシ(林勇)、高橋イサム(羽多野渉)、佐藤シゲル(寺島拓篤)",
+          "note": "#51～#57、#59～#63"
+        },
+        {
+          "title": "私立笑顔ヶ丘中学校卒業歌",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "鈴木キヨシ(林勇)、高橋イサム(羽多野渉)、佐藤シゲル(寺島拓篤)",
+          "note": "#64～#72"
+        },
+        {
+          "title": "ガールズ・オンリー・ミラクル！",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "Mia REGINA",
+          "note": "#75"
+        }
+      ]
+    },
+    {
+      "TID": "5820",
+      "Title": "中島由貴とミライアカリの女子会ですが",
+      "Cat": "3",
+      "FirstYear": "2020",
+      "FirstMonth": "10",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "5826",
+      "Title": "魔道祖師 羨雲編",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "11",
+      "FirstEndYear": "2020",
+      "FirstEndMonth": "11",
+      "credits": [
+        {
+          "title": "導",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "CIVILIAN",
+          "note": ""
+        },
+        {
+          "title": "cold rain",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "Aimer",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5828",
+      "Title": "カオルの大切なモノ",
+      "Cat": "10",
+      "FirstYear": "2020",
+      "FirstMonth": "11",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "10",
+      "credits": []
+    },
+    {
+      "TID": "5830",
+      "Title": "のんのんびより のんすとっぷ",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "1",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "つぎはぎもよう",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "nano.RIPE",
+          "note": ""
+        },
+        {
+          "title": "ただいま",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "宮内れんげ(小岩井ことり)、一条蛍(村川梨衣)、越谷夏海(佐倉綾音)、越谷小鞠(阿澄佳奈)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "5833",
+      "Title": "アイカツプラネット！",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "1",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "Bloomy＊スマイル",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "舞桜、るり、響子、栞 from STARRY PLANET☆(音羽舞桜(伊達花彩)、珠樹るり(小椋梨央)、梅小路響子(長尾寧音)、:本谷栞(渡邊璃音))",
+          "note": ""
+        },
+        {
+          "title": "キラリ☆パーティ♪タイム",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "STARRY PLANET☆",
+          "note": "#2～#22、#24～#25"
+        },
+        {
+          "title": "Bloomy＊スマイル",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "STARRY PLANET☆",
+          "note": "#23"
+        },
+        {
+          "title": "Bloomy＊スマイル",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "舞桜、るり、響子、栞 from STARRY PLANET☆(音羽舞桜(伊達花彩)、珠樹るり(小椋梨央)、梅小路響子(長尾寧音)、:本谷栞(渡邊璃音))",
+          "note": "1"
+        }
+      ]
+    },
+    {
+      "TID": "5835",
+      "Title": "ウルトラマンクロニクルＺ ヒーローズオデッセイ",
+      "Cat": "4",
+      "FirstYear": "2021",
+      "FirstMonth": "1",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "Ultra Spiral",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "ボイジャー",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

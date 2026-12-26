@@ -1,0 +1,773 @@
+[
+  {
+    "wid": "146501",
+    "work": "BanG Dream! Morfonication",
+    "role": "ED",
+    "sequence": 1,
+    "title": "寄る辺のSunny, Sunny",
+    "artist": "Morfonica",
+    "artists": [
+      "Morfonica"
+    ],
+    "episodes": [],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "ranking"
+    ],
+    "urls": [
+      "https://animemusicranking.com/ja/anime/4873/",
+      "https://anilist.co/anime/146501",
+      "https://cal.syoboi.jp/tid/6416/subtitle"
+    ],
+    "refs": [
+      "2022-summer:ranking:92"
+    ],
+    "song": 3
+  },
+  {
+    "wid": "146625",
+    "work": "Engage Kiss",
+    "role": "ED",
+    "sequence": 1,
+    "title": "誰彼スクランブル",
+    "artist": "halca",
+    "artists": [
+      "halca"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6381",
+      "https://anilist.co/anime/146625",
+      "https://cal.syoboi.jp/tid/6381/subtitle"
+    ],
+    "refs": [
+      "calendar-switch:6381:0"
+    ],
+    "song": 9
+  },
+  {
+    "wid": "21",
+    "work": "ONE PIECE",
+    "role": "OP",
+    "sequence": 25,
+    "title": "新時代",
+    "artist": "Ado",
+    "artists": [
+      "Ado"
+    ],
+    "episodes": [
+      "mal 1028-1030"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "mal"
+    ],
+    "urls": [
+      "https://myanimelist.net/anime/21",
+      "https://anilist.co/anime/21",
+      "https://cal.syoboi.jp/tid/350/subtitle"
+    ],
+    "refs": [
+      "mal:21:24"
+    ],
+    "song": 19
+  },
+  {
+    "wid": "146668",
+    "work": "RWBY 氷雪帝国",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Beyond Selves",
+    "artist": "Void_Chords feat. L",
+    "artists": [
+      "Void_Chords feat. L"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6365",
+      "https://anilist.co/anime/146668",
+      "https://cal.syoboi.jp/tid/6365/subtitle"
+    ],
+    "refs": [
+      "calendar-switch:6365:0"
+    ],
+    "song": 20
+  },
+  {
+    "wid": "6149",
+    "work": "ちびまる子ちゃん",
+    "role": "ED",
+    "sequence": 1,
+    "title": "いつもの風景",
+    "artist": "斉藤和義",
+    "artists": [
+      "斉藤和義"
+    ],
+    "episodes": [],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "official"
+    ],
+    "urls": [
+      "https://www.kazuyoshi-saito.com/release/39520",
+      "https://anilist.co/anime/6149",
+      "https://cal.syoboi.jp/tid/1169/subtitle"
+    ],
+    "refs": [
+      "official:8"
+    ],
+    "song": 31
+  },
+  {
+    "wid": "8336",
+    "work": "はなかっぱ",
+    "role": "ED",
+    "sequence": 12,
+    "title": "しゅわぴか☆はみがき",
+    "artist": "はなかっぱ(中川里江)、がりぞー(山口勝平)",
+    "artists": [
+      "はなかっぱ(中川里江)、がりぞー(山口勝平)"
+    ],
+    "episodes": [
+      "calendar 2014年3月31日～2023年6月19日"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/1903/subtitle",
+      "https://anilist.co/anime/8336"
+    ],
+    "refs": [
+      "calendar:1903:19"
+    ],
+    "song": 39
+  },
+  {
+    "wid": "8336",
+    "work": "はなかっぱ",
+    "role": "ED",
+    "sequence": 13,
+    "title": "とまとっと…？とうがらし ～やさいしりとり～",
+    "artist": "柿島伸次 with はなかっぱ・ももかっぱ",
+    "artists": [
+      "柿島伸次 with はなかっぱ・ももかっぱ"
+    ],
+    "episodes": [
+      "calendar 2015年3月30日～2023年6月20日"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/1903/subtitle",
+      "https://anilist.co/anime/8336"
+    ],
+    "refs": [
+      "calendar:1903:20"
+    ],
+    "song": 40
+  },
+  {
+    "wid": "21552",
+    "work": "ぼのぼの (2016)",
+    "role": "ED",
+    "sequence": 2,
+    "title": "ぼのぼのロックンロール",
+    "artist": "MASOCHISTIC BONO BAND",
+    "artists": [
+      "MASOCHISTIC BONO BAND"
+    ],
+    "episodes": [
+      "mal 241-"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "mal"
+    ],
+    "urls": [
+      "https://myanimelist.net/anime/32353",
+      "https://anilist.co/anime/21552",
+      "https://cal.syoboi.jp/tid/4152/subtitle"
+    ],
+    "refs": [
+      "mal:21552:1"
+    ],
+    "song": 43
+  },
+  {
+    "wid": "133844",
+    "work": "オーバーロードⅣ",
+    "role": "ED",
+    "sequence": 1,
+    "title": "HOLLOW HUNGER",
+    "artist": "OxT",
+    "artists": [
+      "OxT"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6391",
+      "https://anilist.co/anime/133844"
+    ],
+    "refs": [
+      "calendar-switch:6391:0"
+    ],
+    "song": 52
+  },
+  {
+    "wid": "139212",
+    "work": "カードファイト!! ヴァンガード will+Dress",
+    "role": "ED",
+    "sequence": 1,
+    "title": "BLACK&WHITE",
+    "artist": "Argonavis feat. 旭 那由多 from GYROAXIA",
+    "artists": [
+      "Argonavis feat. 旭 那由多 from GYROAXIA"
+    ],
+    "episodes": [
+      "calendar 13"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6400",
+      "https://anilist.co/anime/139212",
+      "https://cal.syoboi.jp/tid/6400/subtitle"
+    ],
+    "refs": [
+      "calendar-switch:6400:0"
+    ],
+    "song": 54
+  },
+  {
+    "wid": "2406",
+    "work": "サザエさん",
+    "role": "ED",
+    "sequence": 1,
+    "title": "サザエさん一家",
+    "artist": "宇野ゆう子",
+    "artists": [
+      "宇野ゆう子"
+    ],
+    "episodes": [],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/1168/subtitle",
+      "https://anilist.co/anime/2406",
+      "https://ja.wikipedia.org/wiki/サザエさん_(テレビアニメ)"
+    ],
+    "refs": [
+      "calendar:1168:1"
+    ],
+    "song": 60
+  },
+  {
+    "wid": "139093",
+    "work": "シャドーハウス 2nd Season",
+    "role": "ED",
+    "sequence": 1,
+    "title": "シャル・ウィ・ダンス？",
+    "artist": "ReoNa",
+    "artists": [
+      "ReoNa"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6379",
+      "https://anilist.co/anime/139093",
+      "https://cal.syoboi.jp/tid/6379/subtitle"
+    ],
+    "refs": [
+      "calendar-switch:6379:0"
+    ],
+    "song": 67
+  },
+  {
+    "wid": "129196",
+    "work": "ダンジョンに出会いを求めるのは間違っているだろうかⅣ 新章 迷宮篇",
+    "role": "ED",
+    "sequence": 1,
+    "title": "天灯",
+    "artist": "sajou no hana",
+    "artists": [
+      "sajou no hana"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6397",
+      "https://anilist.co/anime/129196"
+    ],
+    "refs": [
+      "calendar-switch:6397:0"
+    ],
+    "song": 73
+  },
+  {
+    "wid": "142080",
+    "work": "デリシャスパーティ♡プリキュア",
+    "role": "ED",
+    "sequence": 3,
+    "title": "ようこそ、お子さま♥ドリーミア",
+    "artist": "後本萌葉",
+    "artists": [
+      "後本萌葉"
+    ],
+    "episodes": [
+      "calendar #27～#30"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6256/subtitle",
+      "https://anilist.co/anime/142080"
+    ],
+    "refs": [
+      "calendar:6256:3"
+    ],
+    "song": 85
+  },
+  {
+    "wid": "142274",
+    "work": "ニンジャラ",
+    "role": "ED",
+    "sequence": 2,
+    "title": "SHINOBI TOP SECRET",
+    "artist": "Wienners",
+    "artists": [
+      "Wienners"
+    ],
+    "episodes": [
+      "calendar #20～#38"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6212/subtitle",
+      "https://anilist.co/anime/142274"
+    ],
+    "refs": [
+      "calendar:6212:4"
+    ],
+    "song": 90
+  },
+  {
+    "wid": "144509",
+    "work": "プリマドール",
+    "role": "ED",
+    "sequence": 1,
+    "title": "Tin Toy Melody",
+    "artist": "シャノワール(灰桜(和氣あず未)、鴉羽(楠木ともり)、月下(富田美憂)、箒星(中島由貴)、レーツェル(鬼頭明里))",
+    "artists": [
+      "シャノワール(灰桜(和氣あず未)、鴉羽(楠木ともり)、月下(富田美憂)、箒星(中島由貴)、レーツェル(鬼頭明里))"
+    ],
+    "episodes": [
+      "calendar 12"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6377",
+      "https://anilist.co/anime/144509",
+      "https://cal.syoboi.jp/tid/6377/subtitle"
+    ],
+    "refs": [
+      "calendar-switch:6377:0"
+    ],
+    "song": 100
+  },
+  {
+    "wid": "181831",
+    "work": "マッドトイチャッティ",
+    "role": "ED",
+    "sequence": 1,
+    "title": "チャンカチャンカ",
+    "artist": "天才凡人",
+    "artists": [
+      "天才凡人"
+    ],
+    "episodes": [
+      "calendar #1～#13"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6354/subtitle",
+      "https://anilist.co/anime/181831"
+    ],
+    "refs": [
+      "calendar:6354:0"
+    ],
+    "song": 110
+  },
+  {
+    "wid": "181831",
+    "work": "マッドトイチャッティ",
+    "role": "ED",
+    "sequence": 2,
+    "title": "マッドトイチャッティ",
+    "artist": "みくり",
+    "artists": [
+      "みくり"
+    ],
+    "episodes": [
+      "calendar #14～#39"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6354/subtitle",
+      "https://anilist.co/anime/181831"
+    ],
+    "refs": [
+      "calendar:6354:1"
+    ],
+    "song": 111
+  },
+  {
+    "wid": "114745",
+    "work": "メイドインアビス 烈日の黄金郷",
+    "role": "ED",
+    "sequence": 1,
+    "title": "かたち",
+    "artist": "安月名莉子",
+    "artists": [
+      "安月名莉子"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6378",
+      "https://anilist.co/anime/114745"
+    ],
+    "refs": [
+      "calendar-switch:6378:0"
+    ],
+    "song": 112
+  },
+  {
+    "wid": "125440",
+    "work": "リラックマと遊園地",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ポケットの中",
+    "artist": "Quruli",
+    "artists": [
+      "Quruli"
+    ],
+    "episodes": [],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "mal"
+    ],
+    "urls": [
+      "https://myanimelist.net/anime/43694",
+      "https://anilist.co/anime/125440"
+    ],
+    "refs": [
+      "mal:125440:0"
+    ],
+    "song": 120
+  },
+  {
+    "wid": "148042",
+    "work": "夜は猫といっしょ",
+    "role": "ED",
+    "sequence": 1,
+    "title": "ひなたの国",
+    "artist": "伊東歌詞太郎",
+    "artists": [
+      "Kashitarou Itou"
+    ],
+    "episodes": [],
+    "quarter": "2022-summer",
+    "ownership": "连续半年番",
+    "sites": [
+      "mal"
+    ],
+    "urls": [
+      "https://myanimelist.net/anime/51692",
+      "https://anilist.co/anime/148042"
+    ],
+    "refs": [
+      "mal:148042:0"
+    ],
+    "song": 132
+  },
+  {
+    "wid": "130445",
+    "work": "妖怪ウォッチ♪",
+    "role": "OP",
+    "sequence": 1,
+    "title": "ゲラゲラポーの唄",
+    "artist": "キング・クリームソーダ",
+    "artists": [
+      "キング・クリームソーダ"
+    ],
+    "episodes": [
+      "calendar #1～#65"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/5996/subtitle",
+      "https://anilist.co/anime/130445"
+    ],
+    "refs": [
+      "calendar:5996:0"
+    ],
+    "song": 133
+  },
+  {
+    "wid": "130445",
+    "work": "妖怪ウォッチ♪",
+    "role": "OP",
+    "sequence": 2,
+    "title": "ギョロリング♪",
+    "artist": "nanami",
+    "artists": [
+      "nanami"
+    ],
+    "episodes": [
+      "calendar #66～"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/5996/subtitle",
+      "https://anilist.co/anime/130445"
+    ],
+    "refs": [
+      "calendar:5996:1"
+    ],
+    "song": 134
+  },
+  {
+    "wid": "130445",
+    "work": "妖怪ウォッチ♪",
+    "role": "ED",
+    "sequence": 1,
+    "title": "妖怪たいそう",
+    "artist": "ジバニャンコマさんヨシキりさ♪",
+    "artists": [
+      "ジバニャンコマさんヨシキりさ♪"
+    ],
+    "episodes": [
+      "calendar #1～#74"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/5996/subtitle",
+      "https://anilist.co/anime/130445"
+    ],
+    "refs": [
+      "calendar:5996:2"
+    ],
+    "song": 135
+  },
+  {
+    "wid": "136934",
+    "work": "継母の連れ子が元カノだった",
+    "role": "ED",
+    "sequence": 1,
+    "title": "デネブとスピカ",
+    "artist": "DIALOGUE+",
+    "artists": [
+      "DIALOGUE+"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6367",
+      "https://anilist.co/anime/136934",
+      "https://cal.syoboi.jp/tid/6367/subtitle"
+    ],
+    "refs": [
+      "calendar-switch:6367:0"
+    ],
+    "song": 167
+  },
+  {
+    "wid": "129192",
+    "work": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～",
+    "role": "ED",
+    "sequence": 1,
+    "title": "無自覚の天才",
+    "artist": "Non Stop Rabbit",
+    "artists": [
+      "Non Stop Rabbit"
+    ],
+    "episodes": [
+      "calendar 1,12"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6374",
+      "https://anilist.co/anime/129192"
+    ],
+    "refs": [
+      "calendar-switch:6374:0"
+    ],
+    "song": 170
+  },
+  {
+    "wid": "103118",
+    "work": "連盟空軍航空魔法音楽隊ルミナスウィッチーズ",
+    "role": "ED",
+    "sequence": 1,
+    "title": "WONDERFUL WORLD",
+    "artist": "ルミナスウィッチーズ",
+    "artists": [
+      "ルミナスウィッチーズ"
+    ],
+    "episodes": [
+      "calendar 1"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6372",
+      "https://anilist.co/anime/103118"
+    ],
+    "refs": [
+      "calendar-switch:6372:0"
+    ],
+    "song": 172
+  },
+  {
+    "wid": "142842",
+    "work": "遊☆戯☆王ゴーラッシュ!!",
+    "role": "OP",
+    "sequence": 1,
+    "title": "蜃気楼",
+    "artist": "フレデリック",
+    "artists": [
+      "フレデリック"
+    ],
+    "episodes": [
+      "calendar #2～#50"
+    ],
+    "quarter": "2022-summer",
+    "ownership": "当季",
+    "sites": [
+      "calendar"
+    ],
+    "urls": [
+      "https://cal.syoboi.jp/tid/6310/subtitle",
+      "https://anilist.co/anime/142842"
+    ],
+    "refs": [
+      "calendar:6310:0"
+    ],
+    "song": 174
+  },
+  {
+    "title": "パズドラマーチ",
+    "role": "ED",
+    "sequence": 8,
+    "artist": "",
+    "note": "#198～",
+    "site": "calendar",
+    "wid": "101424",
+    "work": "パズドラ",
+    "url": "https://cal.syoboi.jp/tid/4896/subtitle",
+    "ref": "calendar:4896:9",
+    "reason": "待核歌手",
+    "ruling": null
+  }
+]

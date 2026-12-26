@@ -1,0 +1,950 @@
+{
+  "1199": {
+    "id": 1199,
+    "season": "SPRING",
+    "seasonYear": 1993,
+    "episodes": null
+  },
+  "10506": {
+    "id": 10506,
+    "season": "SPRING",
+    "seasonYear": 2011,
+    "episodes": null
+  },
+  "101424": {
+    "id": 101424,
+    "season": "SPRING",
+    "seasonYear": 2018,
+    "episodes": 406
+  },
+  "101906": {
+    "id": 101906,
+    "season": "SPRING",
+    "seasonYear": 2010,
+    "episodes": null
+  },
+  "113863": {
+    "id": 113863,
+    "season": "WINTER",
+    "seasonYear": 2020,
+    "episodes": null
+  },
+  "116787": {
+    "id": 116787,
+    "season": "SPRING",
+    "seasonYear": 2020,
+    "episodes": null
+  },
+  "118123": {
+    "id": 118123,
+    "season": "SPRING",
+    "seasonYear": 2019,
+    "episodes": null
+  },
+  "120325": {
+    "id": 120325,
+    "season": "SUMMER",
+    "seasonYear": 2020,
+    "episodes": 148
+  },
+  "121080": {
+    "id": 121080,
+    "season": null,
+    "seasonYear": null,
+    "episodes": null
+  },
+  "128394": {
+    "id": 128394,
+    "season": "SPRING",
+    "seasonYear": 2021,
+    "episodes": null
+  },
+  "129963": {
+    "id": 129963,
+    "season": "SPRING",
+    "seasonYear": 2021,
+    "episodes": null
+  },
+  "139095": {
+    "id": 139095,
+    "season": "SUMMER",
+    "seasonYear": 2024,
+    "episodes": 25
+  },
+  "139825": {
+    "id": 139825,
+    "season": "SUMMER",
+    "seasonYear": 2024,
+    "episodes": 12
+  },
+  "140842": {
+    "id": 140842,
+    "season": "SPRING",
+    "seasonYear": 2022,
+    "episodes": null
+  },
+  "142274": {
+    "id": 142274,
+    "season": "WINTER",
+    "seasonYear": 2022,
+    "episodes": null
+  },
+  "142842": {
+    "id": 142842,
+    "season": "SPRING",
+    "seasonYear": 2022,
+    "episodes": 151
+  },
+  "145740": {
+    "id": 145740,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "146004": {
+    "id": 146004,
+    "season": "WINTER",
+    "seasonYear": 2022,
+    "episodes": 92
+  },
+  "151514": {
+    "id": 151514,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 25
+  },
+  "152181": {
+    "id": 152181,
+    "season": null,
+    "seasonYear": null,
+    "episodes": null
+  },
+  "153843": {
+    "id": 153843,
+    "season": "WINTER",
+    "seasonYear": 2022,
+    "episodes": null
+  },
+  "154473": {
+    "id": 154473,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 16
+  },
+  "158871": {
+    "id": 158871,
+    "season": "SPRING",
+    "seasonYear": 2023,
+    "episodes": 162
+  },
+  "159454": {
+    "id": 159454,
+    "season": "FALL",
+    "seasonYear": 2022,
+    "episodes": null
+  },
+  "159560": {
+    "id": 159560,
+    "season": "SPRING",
+    "seasonYear": 2023,
+    "episodes": 97
+  },
+  "162722": {
+    "id": 162722,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "162921": {
+    "id": 162921,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "163134": {
+    "id": 163134,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 16
+  },
+  "164172": {
+    "id": 164172,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 24
+  },
+  "165159": {
+    "id": 165159,
+    "season": "FALL",
+    "seasonYear": 2023,
+    "episodes": null
+  },
+  "165171": {
+    "id": 165171,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "166699": {
+    "id": 166699,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "167143": {
+    "id": 167143,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "167742": {
+    "id": 167742,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "168537": {
+    "id": 168537,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 13
+  },
+  "169258": {
+    "id": 169258,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 24
+  },
+  "169295": {
+    "id": 169295,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "169315": {
+    "id": 169315,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 26
+  },
+  "169377": {
+    "id": 169377,
+    "season": null,
+    "seasonYear": null,
+    "episodes": null
+  },
+  "169441": {
+    "id": 169441,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "169966": {
+    "id": 169966,
+    "season": "FALL",
+    "seasonYear": 2023,
+    "episodes": null
+  },
+  "170083": {
+    "id": 170083,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 20
+  },
+  "170497": {
+    "id": 170497,
+    "season": "SUMMER",
+    "seasonYear": 2023,
+    "episodes": null
+  },
+  "170650": {
+    "id": 170650,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "170660": {
+    "id": 170660,
+    "season": "FALL",
+    "seasonYear": 2023,
+    "episodes": null
+  },
+  "170732": {
+    "id": 170732,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 15
+  },
+  "170892": {
+    "id": 170892,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "170916": {
+    "id": 170916,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "170942": {
+    "id": 170942,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 25
+  },
+  "171030": {
+    "id": 171030,
+    "season": "WINTER",
+    "seasonYear": 2024,
+    "episodes": 50
+  },
+  "171080": {
+    "id": 171080,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": 51
+  },
+  "171545": {
+    "id": 171545,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 24
+  },
+  "171637": {
+    "id": 171637,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 23
+  },
+  "172019": {
+    "id": 172019,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "172258": {
+    "id": 172258,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "172395": {
+    "id": 172395,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": 39
+  },
+  "172439": {
+    "id": 172439,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "172453": {
+    "id": 172453,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "172896": {
+    "id": 172896,
+    "season": "SPRING",
+    "seasonYear": 2022,
+    "episodes": 37
+  },
+  "173263": {
+    "id": 173263,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 25
+  },
+  "173333": {
+    "id": 173333,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 24
+  },
+  "174390": {
+    "id": 174390,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 24
+  },
+  "174596": {
+    "id": 174596,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "174654": {
+    "id": 174654,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 24
+  },
+  "174913": {
+    "id": 174913,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 21
+  },
+  "175137": {
+    "id": 175137,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 40
+  },
+  "175198": {
+    "id": 175198,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "175409": {
+    "id": 175409,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "175422": {
+    "id": 175422,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "175443": {
+    "id": 175443,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "175869": {
+    "id": 175869,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": 52
+  },
+  "176063": {
+    "id": 176063,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "176158": {
+    "id": 176158,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "176191": {
+    "id": 176191,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 48
+  },
+  "176234": {
+    "id": 176234,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "176273": {
+    "id": 176273,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "176301": {
+    "id": 176301,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 24
+  },
+  "176496": {
+    "id": 176496,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "176508": {
+    "id": 176508,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 25
+  },
+  "176642": {
+    "id": 176642,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "177159": {
+    "id": 177159,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "177231": {
+    "id": 177231,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": 12
+  },
+  "177506": {
+    "id": 177506,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "177552": {
+    "id": 177552,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "177603": {
+    "id": 177603,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 20
+  },
+  "177709": {
+    "id": 177709,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 11
+  },
+  "178022": {
+    "id": 178022,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178067": {
+    "id": 178067,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": 13
+  },
+  "178084": {
+    "id": 178084,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 18
+  },
+  "178100": {
+    "id": 178100,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178125": {
+    "id": 178125,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": null
+  },
+  "178312": {
+    "id": 178312,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178462": {
+    "id": 178462,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178495": {
+    "id": 178495,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178548": {
+    "id": 178548,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178550": {
+    "id": 178550,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "178729": {
+    "id": 178729,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 13
+  },
+  "179292": {
+    "id": 179292,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 25
+  },
+  "179297": {
+    "id": 179297,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "179333": {
+    "id": 179333,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 8
+  },
+  "21": {
+    "id": 21,
+    "season": "FALL",
+    "seasonYear": 1999,
+    "episodes": null
+  },
+  "1960": {
+    "id": 1960,
+    "season": "FALL",
+    "seasonYear": 1988,
+    "episodes": null
+  },
+  "18941": {
+    "id": 18941,
+    "season": "SPRING",
+    "seasonYear": 2012,
+    "episodes": null
+  },
+  "179689": {
+    "id": 179689,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "179696": {
+    "id": 179696,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "179823": {
+    "id": 179823,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": null
+  },
+  "179860": {
+    "id": 179860,
+    "season": null,
+    "seasonYear": null,
+    "episodes": null
+  },
+  "180052": {
+    "id": 180052,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "180292": {
+    "id": 180292,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "180812": {
+    "id": 180812,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 24
+  },
+  "181886": {
+    "id": 181886,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 11
+  },
+  "182386": {
+    "id": 182386,
+    "season": null,
+    "seasonYear": null,
+    "episodes": 9
+  },
+  "182417": {
+    "id": 182417,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 16
+  },
+  "182772": {
+    "id": 182772,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 52
+  },
+  "182877": {
+    "id": 182877,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 6
+  },
+  "182920": {
+    "id": 182920,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "183423": {
+    "id": 183423,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 21
+  },
+  "183473": {
+    "id": 183473,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": null
+  },
+  "184099": {
+    "id": 184099,
+    "season": null,
+    "seasonYear": null,
+    "episodes": 3
+  },
+  "185073": {
+    "id": 185073,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 49
+  },
+  "185088": {
+    "id": 185088,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 13
+  },
+  "185462": {
+    "id": 185462,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "185538": {
+    "id": 185538,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 24
+  },
+  "185539": {
+    "id": 185539,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "185541": {
+    "id": 185541,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 13
+  },
+  "185648": {
+    "id": 185648,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 10
+  },
+  "185880": {
+    "id": 185880,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "185898": {
+    "id": 185898,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "185900": {
+    "id": 185900,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "185901": {
+    "id": 185901,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "185903": {
+    "id": 185903,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "185992": {
+    "id": 185992,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 2
+  },
+  "186148": {
+    "id": 186148,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 24
+  },
+  "186207": {
+    "id": 186207,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "186300": {
+    "id": 186300,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 31
+  },
+  "186559": {
+    "id": 186559,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "187236": {
+    "id": 187236,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "187507": {
+    "id": 187507,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 4
+  },
+  "187514": {
+    "id": 187514,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 12
+  },
+  "189717": {
+    "id": 189717,
+    "season": "WINTER",
+    "seasonYear": 2022,
+    "episodes": null
+  },
+  "189733": {
+    "id": 189733,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 8
+  },
+  "189893": {
+    "id": 189893,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 2
+  },
+  "192928": {
+    "id": 192928,
+    "season": "WINTER",
+    "seasonYear": 2025,
+    "episodes": 1
+  },
+  "193295": {
+    "id": 193295,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 4
+  },
+  "193414": {
+    "id": 193414,
+    "season": "SUMMER",
+    "seasonYear": 2022,
+    "episodes": null
+  },
+  "196241": {
+    "id": 196241,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": null
+  },
+  "199478": {
+    "id": 199478,
+    "season": "WINTER",
+    "seasonYear": 2024,
+    "episodes": null
+  },
+  "204537": {
+    "id": 204537,
+    "season": "FALL",
+    "seasonYear": 2024,
+    "episodes": 27
+  },
+  "204762": {
+    "id": 204762,
+    "season": "SPRING",
+    "seasonYear": 2024,
+    "episodes": 3
+  },
+  "213428": {
+    "id": 213428,
+    "season": "FALL",
+    "seasonYear": 2021,
+    "episodes": null
+  },
+  "235": {
+    "id": 235,
+    "season": "WINTER",
+    "seasonYear": 1996,
+    "episodes": null
+  },
+  "966": {
+    "id": 966,
+    "season": "SPRING",
+    "seasonYear": 1992,
+    "episodes": null
+  },
+  "2406": {
+    "id": 2406,
+    "season": "FALL",
+    "seasonYear": 1969,
+    "episodes": null
+  },
+  "4459": {
+    "id": 4459,
+    "season": "FALL",
+    "seasonYear": 1998,
+    "episodes": null
+  },
+  "6149": {
+    "id": 6149,
+    "season": "SUMMER",
+    "seasonYear": 1995,
+    "episodes": null
+  },
+  "8336": {
+    "id": 8336,
+    "season": "SPRING",
+    "seasonYear": 2010,
+    "episodes": null
+  },
+  "8687": {
+    "id": 8687,
+    "season": "SPRING",
+    "seasonYear": 2005,
+    "episodes": null
+  },
+  "21552": {
+    "id": 21552,
+    "season": "SPRING",
+    "seasonYear": 2016,
+    "episodes": null
+  }
+}

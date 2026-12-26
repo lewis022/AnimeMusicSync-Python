@@ -1,0 +1,37 @@
+{
+  "quarter": "2022-summer",
+  "verified": true,
+  "coverage": "partial",
+  "table_rows": 187,
+  "checks": {
+    "atlas": {
+      "raw": 136,
+      "disposition": {
+        "included": 121,
+        "电影或剧场上映": 4,
+        "秋季电视档，含九月底开播或先行": 11
+      },
+      "recovered_without_source": 117
+    },
+    "ranking": {
+      "raw": 114,
+      "disposition": {
+        "included": 88,
+        "游戏曲，未证实同名电视版使用": 2,
+        "电影或剧场上映": 16,
+        "归入 2022-spring": 6,
+        "旧作重播特编，保留换曲线索": 2
+      },
+      "recovered_without_source": 87
+    },
+    "anishima": {
+      "raw": 85,
+      "disposition": {
+        "归入 2022-spring": 8,
+        "included": 77
+      },
+      "recovered_without_source": 77
+    }
+  },
+  "note": "保留作品映射和补证，移除一份季表后按作品、用途、曲名对照原始行。分母含排除项，不能推算全季召回率。"
+}

@@ -1,0 +1,46 @@
+{
+  "quarter": "2024-winter",
+  "verified": true,
+  "coverage": "partial",
+  "table_rows": 186,
+  "checks": {
+    "atlas": {
+      "raw": 128,
+      "disposition": {
+        "included": 117,
+        "分集不在本季": 5,
+        "电影": 2,
+        "拆分为分集演唱版本": 1,
+        "非日本制作": 1,
+        "春季电视档，3 月先行配信见 https://tenshitsuki.com/news.html": 2
+      },
+      "recovered_without_source": 115
+    },
+    "ranking": {
+      "raw": 116,
+      "disposition": {
+        "included": 95,
+        "2023 年特别篇": 2,
+        "2023 年网络首播": 5,
+        "2023 年首播": 1,
+        "其他电视剧主题曲": 1,
+        "分集不在本季": 2,
+        "归入 2023-fall": 5,
+        "电影": 1,
+        "非日本制作": 4
+      },
+      "recovered_without_source": 93
+    },
+    "anishima": {
+      "raw": 105,
+      "disposition": {
+        "included": 87,
+        "归入 2023-fall": 14,
+        "2023 年特别篇": 2,
+        "非日本制作": 2
+      },
+      "recovered_without_source": 87
+    }
+  },
+  "note": "保留作品映射和补证，移除一份季表后按作品、用途、曲名对照原始行。分母含排除项，不能推算全季召回率。"
+}

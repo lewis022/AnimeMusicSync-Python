@@ -1,0 +1,418 @@
+{
+  "url": "https://cal.syoboi.jp/db.php?Command=TitleLookup&TID=6000,6001,6002,6003,6004,6005,6006,6007,6009,6011,6013,6014,6015,6016,6018,6019,6021,6027,6028,6050,6051,6052,6063,6076,6103,6109,6276&Fields=TID,Title,Cat,FirstYear,FirstMonth,FirstEndYear,FirstEndMonth,Comment",
+  "status": 200,
+  "rows": [
+    {
+      "TID": "6000",
+      "Title": "中島由貴・岡咲美保 あうとスタンド！！",
+      "Cat": "2",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "6001",
+      "Title": "ヘタリア World★Stars",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "地球まるごとハグしたいんだ",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "イタリア(浪川大輔)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6002",
+      "Title": "劇場版 Fate/Grand Order -神聖円卓領域キャメロット-",
+      "Cat": "8",
+      "FirstYear": "2020",
+      "FirstMonth": "12",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "6003",
+      "Title": "まんが未知",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2024",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "6004",
+      "Title": "ミュークルドリーミー みっくす！",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": [
+        {
+          "title": "フレー！フレー！ドリーミージャンプ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "いっちー＆なる",
+          "note": ""
+        },
+        {
+          "title": "ダイスキセカイ",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "いっちー＆なる",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6005",
+      "Title": "いたずらぐまのグル～ミ～",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "6006",
+      "Title": "ネコこのゴロ 令和版(2021)",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "10",
+      "credits": []
+    },
+    {
+      "TID": "6007",
+      "Title": "ウソかホントかわからない やりすぎ都市伝説 ザ・ドラマ",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "5",
+      "credits": []
+    },
+    {
+      "TID": "6009",
+      "Title": "ジャパコンProject お尋ねギルドロップス",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": []
+    },
+    {
+      "TID": "6011",
+      "Title": "猫ジョッキー",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "5",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "5",
+      "credits": []
+    },
+    {
+      "TID": "6013",
+      "Title": "魔道祖師Q",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "6014",
+      "Title": "声春っ！",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "6015",
+      "Title": "NHK MUSIC presents 夜光音楽 ボカロP 5min.",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "5",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "6016",
+      "Title": "小林さんちのメイドラゴン 連続ショートアニメ劇場『ミニドラ』",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "6018",
+      "Title": "えとたま ～猫客万来～",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "5",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "5",
+      "credits": [
+        {
+          "title": "えとにゃんらん",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "鈴木愛奈",
+          "note": ""
+        },
+        {
+          "title": "blue moment",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "にゃ～たん(村川梨衣)、なぁ～たん(鈴木愛奈)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6019",
+      "Title": "レゴ フレンズ(シーズン2)",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "6",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "イリュージョン",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "浅井麻里",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6021",
+      "Title": "浦沢直樹の漫勉neo(シーズン2)",
+      "Cat": "5",
+      "FirstYear": "2021",
+      "FirstMonth": "6",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": []
+    },
+    {
+      "TID": "6027",
+      "Title": "漁港の肉子ちゃん",
+      "Cat": "8",
+      "FirstYear": "2021",
+      "FirstMonth": "6",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": [
+        {
+          "title": "たけてん",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "GReeeeN",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6028",
+      "Title": "よるわまわるよ",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "6",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": []
+    },
+    {
+      "TID": "6050",
+      "Title": "聖戦士ダンバイン 総集編",
+      "Cat": "7",
+      "FirstYear": "1988",
+      "FirstMonth": "2",
+      "FirstEndYear": "1988",
+      "FirstEndMonth": "8",
+      "credits": []
+    },
+    {
+      "TID": "6051",
+      "Title": "ガンダムビルドリアル",
+      "Cat": "3",
+      "FirstYear": "2021",
+      "FirstMonth": "3",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "7",
+      "credits": []
+    },
+    {
+      "TID": "6052",
+      "Title": "ポケモンの家あつまる？",
+      "Cat": "3",
+      "FirstYear": "2015",
+      "FirstMonth": "10",
+      "FirstEndYear": "2022",
+      "FirstEndMonth": "3",
+      "credits": []
+    },
+    {
+      "TID": "6063",
+      "Title": "アイドリッシュセブン Third BEAT!",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "7",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "9",
+      "credits": [
+        {
+          "title": "THE POLiCY",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "IDOLiSH7(七瀬陸(小野賢章)、和泉一織(増田俊樹)、二階堂大和(白井悠介)、和泉三月(代永翼)、四葉環(KENN)、逢坂壮五(阿部敦)、六弥ナギ(江口拓也))",
+          "note": "#4～#13"
+        },
+        {
+          "title": "PLACES",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "TRIGGER(八乙女楽(羽多野渉)、九条天(斉藤壮馬)、十龍之介(佐藤拓也))",
+          "note": "#1、#2、#4～#7、#9、#11～#13"
+        },
+        {
+          "title": "未完成な僕ら",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "Re:vale(折笠千斗(立花慎之介)、大神万理(興津和幸))",
+          "note": "#8"
+        },
+        {
+          "title": "Dis one.",
+          "role": "ED",
+          "sequence": 3,
+          "artist": "九条天(斉藤壮馬)",
+          "note": "#10"
+        }
+      ]
+    },
+    {
+      "TID": "6076",
+      "Title": "超速パラヒーロー ガンディーン",
+      "Cat": "4",
+      "FirstYear": "2021",
+      "FirstMonth": "6",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "7",
+      "credits": []
+    },
+    {
+      "TID": "6103",
+      "Title": "極主夫道",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "",
+      "FirstEndMonth": "",
+      "credits": [
+        {
+          "title": "シュフノミチ",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "打首獄門同好会",
+          "note": ""
+        },
+        {
+          "title": "極・夫婦街道",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "打首獄門同好会",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6109",
+      "Title": "終末のワルキューレ",
+      "Cat": "10",
+      "FirstYear": "2021",
+      "FirstMonth": "6",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "KAMIGAMI-神噛-",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "マキシマム ザ ホルモン",
+          "note": ""
+        },
+        {
+          "title": "不可避",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "島爺",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "TID": "6276",
+      "Title": "劇場版 BanG Dream! Episode of Roselia",
+      "Cat": "8",
+      "FirstYear": "2021",
+      "FirstMonth": "4",
+      "FirstEndYear": "2021",
+      "FirstEndMonth": "6",
+      "credits": [
+        {
+          "title": "Proud of oneself",
+          "role": "OP",
+          "sequence": 1,
+          "artist": "Roselia",
+          "note": "I.約束"
+        },
+        {
+          "title": "Sing Alive",
+          "role": "OP",
+          "sequence": 2,
+          "artist": "Roselia",
+          "note": "II.Song I am."
+        },
+        {
+          "title": "overtuRe",
+          "role": "ED",
+          "sequence": 1,
+          "artist": "Roselia",
+          "note": "I.約束"
+        },
+        {
+          "title": "Singing “OURS”",
+          "role": "ED",
+          "sequence": 2,
+          "artist": "Roselia",
+          "note": "II.Song I am."
+        }
+      ]
+    }
+  ]
+}

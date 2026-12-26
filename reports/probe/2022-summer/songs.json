@@ -1,0 +1,4322 @@
+{
+  "quarter": "2022-summer",
+  "coverage": "partial",
+  "songs": [
+    {
+      "number": 1,
+      "title": "TIME",
+      "artist": "幸祜(KAMITSUBAKI RECORD)",
+      "uses": [
+        {
+          "wid": "150909",
+          "work": "5億年ボタン",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6403/subtitle",
+            "https://myanimelist.net/anime/52162",
+            "https://anilist.co/anime/150909"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "チクタクボーイ",
+      "artist": "理芽(KAMITSUBAKI RECORD)",
+      "uses": [
+        {
+          "wid": "150909",
+          "work": "5億年ボタン",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6403/subtitle",
+            "https://myanimelist.net/anime/52162",
+            "https://anilist.co/anime/150909"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "寄る辺のSunny, Sunny",
+      "artist": "Morfonica",
+      "uses": [
+        {
+          "wid": "146501",
+          "work": "BanG Dream! Morfonication",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4873/",
+            "https://anilist.co/anime/146501",
+            "https://cal.syoboi.jp/tid/6416/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Bloody Power Fame",
+      "artist": "coldrain",
+      "uses": [
+        {
+          "wid": "144677",
+          "work": "BASTARD!! －暗黒の破壊神－",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4821/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://myanimelist.net/anime/50953",
+            "https://anilist.co/anime/144677"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "BLESSLESS",
+      "artist": "Tielle",
+      "uses": [
+        {
+          "wid": "144677",
+          "work": "BASTARD!! －暗黒の破壊神－",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4821/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://myanimelist.net/anime/50953",
+            "https://anilist.co/anime/144677"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "きらりらり",
+      "artist": "KANA-BOON",
+      "uses": [
+        {
+          "wid": "97938",
+          "work": "BORUTO-ボルト- NARUTO NEXT GENERATIONS",
+          "role": "OP",
+          "sequence": 11,
+          "episodes": [
+            "calendar #256～#281",
+            "mal 256-281"
+          ],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/664/",
+            "https://cal.syoboi.jp/tid/4546/subtitle",
+            "https://myanimelist.net/anime/34566",
+            "https://anilist.co/anime/97938"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "ビボウロク",
+      "artist": "Lenny code fiction",
+      "uses": [
+        {
+          "wid": "97938",
+          "work": "BORUTO-ボルト- NARUTO NEXT GENERATIONS",
+          "role": "ED",
+          "sequence": 21,
+          "episodes": [
+            "calendar #256～#268",
+            "mal 256-268"
+          ],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/664/",
+            "https://cal.syoboi.jp/tid/4546/subtitle",
+            "https://myanimelist.net/anime/34566",
+            "https://anilist.co/anime/97938"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Good Morning [New] World!",
+      "artist": "BURNOUT SYNDROMES",
+      "uses": [
+        {
+          "wid": "142876",
+          "work": "Dr.STONE 龍水",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://dr-stone.jp/news/3421/",
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4794/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6415/subtitle",
+            "https://anilist.co/anime/142876"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "誰彼スクランブル",
+      "artist": "halca",
+      "uses": [
+        {
+          "wid": "146625",
+          "work": "Engage Kiss",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#13",
+            "calendar #2～#13"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4809/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6381/subtitle",
+            "https://myanimelist.net/anime/51417",
+            "https://anilist.co/anime/146625"
+          ]
+        },
+        {
+          "wid": "146625",
+          "work": "Engage Kiss",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6381",
+            "https://anilist.co/anime/146625",
+            "https://cal.syoboi.jp/tid/6381/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "恋愛脳",
+      "artist": "ナナヲアカリ",
+      "uses": [
+        {
+          "wid": "146625",
+          "work": "Engage Kiss",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#13",
+            "calendar #2～#13"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4809/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6381/subtitle",
+            "https://myanimelist.net/anime/51417",
+            "https://anilist.co/anime/146625"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "インフィニット",
+      "artist": "岡咲美保",
+      "uses": [
+        {
+          "wid": "145001",
+          "work": "Extreme Hearts",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#11",
+            "calendar #2～#11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4813/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6410/subtitle",
+            "https://myanimelist.net/anime/50999",
+            "https://anilist.co/anime/145001"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "SUNRISE(Ver.First 2)",
+      "artist": "葉山陽和(野口瑠璃子) 小鷹咲希(岡咲美保)",
+      "uses": [
+        {
+          "wid": "145001",
+          "work": "Extreme Hearts",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2",
+            "calendar #2",
+            "mal 2-6"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6410/subtitle",
+            "https://myanimelist.net/anime/50999",
+            "https://anilist.co/anime/145001"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "SUNRISE(Ver.Starting 3)",
+      "artist": "葉山陽和(野口瑠璃子) 小鷹咲希(岡咲美保) 前原純華(優木かな)",
+      "uses": [
+        {
+          "wid": "145001",
+          "work": "Extreme Hearts",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #3～#5",
+            "calendar #3～#5"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6410/subtitle",
+            "https://anilist.co/anime/145001"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "SUNRISE(Ver.Unite 4)",
+      "artist": "葉山陽和(野口瑠璃子) 小鷹咲希(岡咲美保) 前原純華(優木かな) 橘雪乃(福原綾香)",
+      "uses": [
+        {
+          "wid": "145001",
+          "work": "Extreme Hearts",
+          "role": "ED",
+          "sequence": 3,
+          "episodes": [
+            "atlas #6",
+            "calendar #6"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6410/subtitle",
+            "https://anilist.co/anime/145001"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "SUNRISE(Ver.RISE)",
+      "artist": "RISE(葉山陽和(野口瑠璃子)、小鷹咲希(岡咲美保)、前原純華(優木かな)、橘雪乃(福原綾香)、小日向理瀬(小澤亜李))",
+      "uses": [
+        {
+          "wid": "145001",
+          "work": "Extreme Hearts",
+          "role": "ED",
+          "sequence": 4,
+          "episodes": [
+            "atlas #7～#11",
+            "calendar #7～#11",
+            "mal 7-"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6410/subtitle",
+            "https://myanimelist.net/anime/50999",
+            "https://anilist.co/anime/145001"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "SUNRISE(Ver.Summer memories)",
+      "artist": "RISE(葉山陽和(野口瑠璃子)、小鷹咲希(岡咲美保)、前原純華(優木かな)、橘雪乃(福原綾香)、小日向理瀬(小澤亜李))",
+      "uses": [
+        {
+          "wid": "145001",
+          "work": "Extreme Hearts",
+          "role": "ED",
+          "sequence": 5,
+          "episodes": [
+            "atlas #12",
+            "calendar #12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6410/subtitle",
+            "https://anilist.co/anime/145001"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "怪獣ファイヤ",
+      "artist": "かずき山盛り",
+      "uses": [
+        {
+          "wid": "148492",
+          "work": "KJファイル",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6419/subtitle",
+            "https://myanimelist.net/anime/51773",
+            "https://anilist.co/anime/148492"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "PAINT",
+      "artist": "I Don't Like Mondays.",
+      "uses": [
+        {
+          "wid": "21",
+          "work": "ONE PIECE",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "mal 1005-1027,1031-1073"
+          ],
+          "urls": [
+            "https://one-piece.com/news/o20211129_13379/index.html",
+            "https://myanimelist.net/anime/21",
+            "https://anilist.co/anime/21",
+            "https://cal.syoboi.jp/tid/350/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "新時代",
+      "artist": "Ado",
+      "uses": [
+        {
+          "wid": "21",
+          "work": "ONE PIECE",
+          "role": "OP",
+          "sequence": 25,
+          "episodes": [
+            "mal 1028-1030"
+          ],
+          "urls": [
+            "https://myanimelist.net/anime/21",
+            "https://anilist.co/anime/21",
+            "https://cal.syoboi.jp/tid/350/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Beyond Selves",
+      "artist": "Void_Chords feat. L",
+      "uses": [
+        {
+          "wid": "146668",
+          "work": "RWBY 氷雪帝国",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4818/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6365/subtitle",
+            "https://myanimelist.net/anime/51381",
+            "https://anilist.co/anime/146668"
+          ]
+        },
+        {
+          "wid": "146668",
+          "work": "RWBY 氷雪帝国",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6365",
+            "https://anilist.co/anime/146668",
+            "https://cal.syoboi.jp/tid/6365/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Awake",
+      "artist": "早見沙織",
+      "uses": [
+        {
+          "wid": "146668",
+          "work": "RWBY 氷雪帝国",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4818/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6365/subtitle",
+            "https://myanimelist.net/anime/51381",
+            "https://anilist.co/anime/146668"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "ジャーニー",
+      "artist": "宮野真守",
+      "uses": [
+        {
+          "wid": "153146",
+          "work": "うたの☆プリンスさまっ♪ マジLOVEスターリッシュツアーズ ～旅の始まり～",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6422/subtitle",
+            "https://anilist.co/anime/153146"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "人なんだ",
+      "artist": "Suara",
+      "uses": [
+        {
+          "wid": "112640",
+          "work": "うたわれるもの 二人の白皇",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#22、#24～#26",
+            "calendar #2～#22、#24～#26"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4814/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6386/subtitle",
+            "https://myanimelist.net/anime/40590",
+            "https://anilist.co/anime/112640"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "title": "ヌエドリ",
+      "artist": "Suara",
+      "uses": [
+        {
+          "wid": "112640",
+          "work": "うたわれるもの 二人の白皇",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1、#18",
+            "calendar #1、#18"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6386/subtitle",
+            "https://anilist.co/anime/112640"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "title": "百日草",
+      "artist": "Suara",
+      "uses": [
+        {
+          "wid": "112640",
+          "work": "うたわれるもの 二人の白皇",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #2～#5、#7～#17、#19～#22、#24～#27",
+            "calendar #2～#5、#7～#17、#19～#22、#24～#27"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4814/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6386/subtitle",
+            "https://myanimelist.net/anime/40590",
+            "https://anilist.co/anime/112640"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "title": "ハイライト・ハイライト",
+      "artist": "the peggies",
+      "uses": [
+        {
+          "wid": "141350",
+          "work": "くノ一ツバキの胸の内",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6317/subtitle",
+            "https://myanimelist.net/anime/50338",
+            "https://anilist.co/anime/141350"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "駆け引きはポーカーフェイス",
+      "artist": "花澤香菜",
+      "uses": [
+        {
+          "wid": "128223",
+          "work": "それでも歩は寄せてくる",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4797/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6373/subtitle",
+            "https://myanimelist.net/anime/45653",
+            "https://anilist.co/anime/128223"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "title": "50センチ",
+      "artist": "八乙女うるし(中村カンナ)",
+      "uses": [
+        {
+          "wid": "128223",
+          "work": "それでも歩は寄せてくる",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4797/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6373/subtitle",
+            "https://myanimelist.net/anime/45653",
+            "https://anilist.co/anime/128223"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "title": "ひとりごつ",
+      "artist": "ハチワレ(田中誠人)",
+      "uses": [
+        {
+          "wid": "140842",
+          "work": "ちいかわ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "mal 11-143,156-"
+          ],
+          "urls": [
+            "https://www.anime-chiikawa.jp/",
+            "https://cal.syoboi.jp/tid/6957/subtitle",
+            "https://myanimelist.net/anime/50250",
+            "https://anilist.co/anime/140842"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "title": "おどるポンポコリン",
+      "artist": "ももいろクローバーZ",
+      "uses": [
+        {
+          "wid": "6149",
+          "work": "ちびまる子ちゃん",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "mal 1191-"
+          ],
+          "urls": [
+            "https://www.fujitv.co.jp/fujitv/news/20251533.html",
+            "https://cal.syoboi.jp/tid/1169/subtitle",
+            "https://myanimelist.net/anime/6149",
+            "https://anilist.co/anime/6149"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "title": "いつもの風景",
+      "artist": "斉藤和義",
+      "uses": [
+        {
+          "wid": "6149",
+          "work": "ちびまる子ちゃん",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://www.kazuyoshi-saito.com/release/39520",
+            "https://anilist.co/anime/6149",
+            "https://cal.syoboi.jp/tid/1169/subtitle",
+            "https://www.chibimaru.tv/news/entry/2019/006294.html"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "title": "マルコッパ",
+      "artist": "眉村ちあき",
+      "uses": [
+        {
+          "wid": "144858",
+          "work": "ちみも",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4840/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6408/subtitle",
+            "https://myanimelist.net/anime/50985",
+            "https://anilist.co/anime/144858"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "title": "なんだなんなんだ！",
+      "artist": "小松未可子",
+      "uses": [
+        {
+          "wid": "144858",
+          "work": "ちみも",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6408/subtitle",
+            "https://myanimelist.net/anime/50985",
+            "https://anilist.co/anime/144858"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "title": "てっぺんっ天国 ～TOP OF THE LAUGH!!!～",
+      "artist": "てっぺんっオールスターズ(阪本やよい(伊藤彩沙)、高橋よもぎ(愛美)、細野ゆず(佐々木未来)、清鶴かな(相良茉優)、天野ちとせ(相羽あいな)、秋鹿いろは(黒木ほの香)、藪北さえか(北守さいか)、城ケ崎ひかり(若井友希)、白壁まこ(小原莉子)、小松崎みゆ(櫻川めぐ)、牛久みさお(豊田萌絵)、笠間ひな(葉月ひまり)、六香亭ゆいな(小島菜々恵)、石屋もね(鈴木愛奈)、北斗ちほり(小山百代))",
+      "uses": [
+        {
+          "wid": "143417",
+          "work": "てっぺんっ!!!!!!!!!!!!!!!",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4834/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6399/subtitle",
+            "https://myanimelist.net/anime/50760",
+            "https://anilist.co/anime/143417"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "title": "あはっててっぺんっ",
+      "artist": "May'n",
+      "uses": [
+        {
+          "wid": "143417",
+          "work": "てっぺんっ!!!!!!!!!!!!!!!",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1、#2、#4～#12",
+            "calendar #1、#2、#4～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4834/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6399/subtitle",
+            "https://myanimelist.net/anime/50760",
+            "https://anilist.co/anime/143417"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "title": "WITH",
+      "artist": "栗林みな実",
+      "uses": [
+        {
+          "wid": "130592",
+          "work": "はたらく魔王さま！！",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4807/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6387/subtitle",
+            "https://myanimelist.net/anime/48413",
+            "https://anilist.co/anime/130592"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "title": "水鏡の世界",
+      "artist": "堀内まり菜",
+      "uses": [
+        {
+          "wid": "130592",
+          "work": "はたらく魔王さま！！",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4807/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6387/subtitle",
+            "https://myanimelist.net/anime/48413",
+            "https://anilist.co/anime/130592"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "title": "えがおのまほう",
+      "artist": "大原ゆい子",
+      "uses": [
+        {
+          "wid": "8336",
+          "work": "はなかっぱ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "calendar 2019年度～"
+          ],
+          "urls": [
+            "https://yuiko-ohara.com/news/190401/",
+            "https://cal.syoboi.jp/tid/1903/subtitle",
+            "https://anilist.co/anime/8336"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "title": "しゅわぴか☆はみがき",
+      "artist": "はなかっぱ(中川里江)、がりぞー(山口勝平)",
+      "uses": [
+        {
+          "wid": "8336",
+          "work": "はなかっぱ",
+          "role": "ED",
+          "sequence": 12,
+          "episodes": [
+            "calendar 2014年3月31日～2023年6月19日"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/1903/subtitle",
+            "https://anilist.co/anime/8336"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "title": "とまとっと…？とうがらし ～やさいしりとり～",
+      "artist": "柿島伸次 with はなかっぱ・ももかっぱ",
+      "uses": [
+        {
+          "wid": "8336",
+          "work": "はなかっぱ",
+          "role": "ED",
+          "sequence": 13,
+          "episodes": [
+            "calendar 2015年3月30日～2023年6月20日"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/1903/subtitle",
+            "https://anilist.co/anime/8336"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "title": "奇想天外ふしぎをどうぞ",
+      "artist": "野田愛実",
+      "uses": [
+        {
+          "wid": "120325",
+          "work": "ふしぎ駄菓子屋 銭天堂",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/5742/subtitle",
+            "https://myanimelist.net/anime/42295",
+            "https://anilist.co/anime/120325"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "title": "はにゃ○満点、銭天堂。",
+      "artist": "KOCHO",
+      "uses": [
+        {
+          "wid": "120325",
+          "work": "ふしぎ駄菓子屋 銭天堂",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/5742/subtitle",
+            "https://myanimelist.net/anime/42295",
+            "https://anilist.co/anime/120325"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "title": "ぼのぼのロックンロール",
+      "artist": "MASOCHISTIC BONO BAND",
+      "uses": [
+        {
+          "wid": "21552",
+          "work": "ぼのぼの (2016)",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "mal 241-"
+          ],
+          "urls": [
+            "https://myanimelist.net/anime/32353",
+            "https://anilist.co/anime/21552",
+            "https://cal.syoboi.jp/tid/4152/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "title": "ときめきランデヴー",
+      "artist": "shami momo(吉田優子(小原好美)、千代田桃(鬼頭明里))",
+      "uses": [
+        {
+          "wid": "123330",
+          "work": "まちカドまぞく 2丁目",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6283/subtitle",
+            "https://myanimelist.net/anime/42745",
+            "https://anilist.co/anime/123330"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "宵加減テトラゴン",
+      "artist": "コーロまちカド(吉田優子(小原好美)、千代田桃(鬼頭明里)、リリス(髙橋ミナミ)、陽夏木ミカン(高柳知葉))",
+      "uses": [
+        {
+          "wid": "123330",
+          "work": "まちカドまぞく 2丁目",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6283/subtitle",
+            "https://myanimelist.net/anime/42745",
+            "https://anilist.co/anime/123330"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "title": "Dance In The Game",
+      "artist": "ZAQ",
+      "uses": [
+        {
+          "wid": "145545",
+          "work": "ようこそ実力至上主義の教室へ 2nd Season",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4828/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6369/subtitle",
+            "https://myanimelist.net/anime/51096",
+            "https://anilist.co/anime/145545"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "title": "人芝居",
+      "artist": "渕上舞",
+      "uses": [
+        {
+          "wid": "145545",
+          "work": "ようこそ実力至上主義の教室へ 2nd Season",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4828/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6369/subtitle",
+            "https://myanimelist.net/anime/51096",
+            "https://anilist.co/anime/145545"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "title": "堕天",
+      "artist": "Creepy Nuts",
+      "uses": [
+        {
+          "wid": "141391",
+          "work": "よふかしのうた",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4844/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6382/subtitle",
+            "https://myanimelist.net/anime/50346",
+            "https://anilist.co/anime/141391"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "title": "よふかしのうた",
+      "artist": "Creepy Nuts",
+      "uses": [
+        {
+          "wid": "141391",
+          "work": "よふかしのうた",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4844/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6382/subtitle",
+            "https://myanimelist.net/anime/50346",
+            "https://anilist.co/anime/141391"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "title": "Break it down",
+      "artist": "花村想太 Lil' Fang",
+      "uses": [
+        {
+          "wid": "146637",
+          "work": "オリエント 淡路島激闘編",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4837/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6393/subtitle",
+            "https://myanimelist.net/anime/51368",
+            "https://anilist.co/anime/146637"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "title": "色違いの糸束",
+      "artist": "梶原岳人",
+      "uses": [
+        {
+          "wid": "146637",
+          "work": "オリエント 淡路島激闘編",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4837/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6393/subtitle",
+            "https://myanimelist.net/anime/51368",
+            "https://anilist.co/anime/146637"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "title": "HOLLOW HUNGER",
+      "artist": "OxT",
+      "uses": [
+        {
+          "wid": "133844",
+          "work": "オーバーロードⅣ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2、#4～#12",
+            "calendar #2、#4～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4842/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6391/subtitle",
+            "https://myanimelist.net/anime/48895",
+            "https://anilist.co/anime/133844"
+          ]
+        },
+        {
+          "wid": "133844",
+          "work": "オーバーロードⅣ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6391",
+            "https://anilist.co/anime/133844"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "title": "No Man's Dawn",
+      "artist": "前島麻由",
+      "uses": [
+        {
+          "wid": "133844",
+          "work": "オーバーロードⅣ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2、#3、#5～#9、#11～#13",
+            "calendar #2、#3、#5～#9、#11～#13"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4842/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6391/subtitle",
+            "https://myanimelist.net/anime/48895",
+            "https://anilist.co/anime/133844"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "title": "BLACK&WHITE",
+      "artist": "Argonavis feat. 旭 那由多 from GYROAXIA",
+      "uses": [
+        {
+          "wid": "139212",
+          "work": "カードファイト!! ヴァンガード will+Dress",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4831/",
+            "https://cal.syoboi.jp/tid/6400/subtitle",
+            "https://myanimelist.net/anime/49819",
+            "https://anilist.co/anime/139212"
+          ]
+        },
+        {
+          "wid": "139212",
+          "work": "カードファイト!! ヴァンガード will+Dress",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 13"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6400",
+            "https://anilist.co/anime/139212",
+            "https://cal.syoboi.jp/tid/6400/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "title": "Do the Dive",
+      "artist": "Call of Artemis(天野愛莉(水樹奈々)、姫神紗乃(Raychell)、嘉瀬茉奈(小宮有紗)、高尾灯佳(梅村妃奈子))",
+      "uses": [
+        {
+          "wid": "139212",
+          "work": "カードファイト!! ヴァンガード will+Dress",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#4、#6～#9、#11～#12",
+            "calendar #2～#4、#6～#9、#11～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4831/",
+            "https://cal.syoboi.jp/tid/6400/subtitle",
+            "https://myanimelist.net/anime/49819",
+            "https://anilist.co/anime/139212"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "title": "スーパースター",
+      "artist": "ケツメイシ",
+      "uses": [
+        {
+          "wid": "966",
+          "work": "クレヨンしんちゃん",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "mal 1045-"
+          ],
+          "urls": [
+            "https://www.tv-asahi.co.jp/shinchan/news/0086/",
+            "https://myanimelist.net/anime/966",
+            "https://anilist.co/anime/966"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "title": "This Fffire",
+      "artist": "Franz Ferdinand",
+      "uses": [
+        {
+          "wid": "120377",
+          "work": "サイバーパンク エッジランナーズ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4863/",
+            "https://myanimelist.net/anime/42310",
+            "https://anilist.co/anime/120377"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "title": "Let You Down",
+      "artist": "Dawid Podsiadło",
+      "uses": [
+        {
+          "wid": "120377",
+          "work": "サイバーパンク エッジランナーズ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4863/",
+            "https://myanimelist.net/anime/42310",
+            "https://anilist.co/anime/120377"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "title": "サザエさん",
+      "artist": "宇野ゆう子",
+      "uses": [
+        {
+          "wid": "2406",
+          "work": "サザエさん",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/1168/subtitle",
+            "https://myanimelist.net/anime/2406",
+            "https://anilist.co/anime/2406"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "title": "サザエさん一家",
+      "artist": "宇野ゆう子",
+      "uses": [
+        {
+          "wid": "2406",
+          "work": "サザエさん",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/1168/subtitle",
+            "https://anilist.co/anime/2406",
+            "https://ja.wikipedia.org/wiki/サザエさん_(テレビアニメ)",
+            "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B6%E3%82%A8%E3%81%95%E3%82%93_%28%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "title": "ワンダー・スターター",
+      "artist": "TINGS(青天国春(鈴代紗弓)、玉城杏夏(蟹沢萌子)、聖舞理王(夏吉ゆうこ)、祇園寺雪音(長谷川里桃)、伊藤紅葉(中川梨花))",
+      "uses": [
+        {
+          "wid": "140753",
+          "work": "シャインポスト",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6394/subtitle",
+            "https://myanimelist.net/anime/50221",
+            "https://anilist.co/anime/140753"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "title": "パレットガールズ",
+      "artist": "TINGS(青天国春(鈴代紗弓)、玉城杏夏(蟹沢萌子)、聖舞理王(夏吉ゆうこ)、祇園寺雪音(長谷川里桃)、伊藤紅葉(中川梨花))",
+      "uses": [
+        {
+          "wid": "140753",
+          "work": "シャインポスト",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2、#3、#5、#7～#12",
+            "calendar #2、#3、#5、#7～#12",
+            "mal 2-3, 5"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6394/subtitle",
+            "https://myanimelist.net/anime/50221",
+            "https://anilist.co/anime/140753"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "title": "一歩前ノセカイ",
+      "artist": "TiNgS(青天国春(鈴代紗弓)、玉城杏夏(蟹沢萌子)、聖舞理王(夏吉ゆうこ))",
+      "uses": [
+        {
+          "wid": "140753",
+          "work": "シャインポスト",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #4",
+            "calendar #4",
+            "mal 4"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6394/subtitle",
+            "https://myanimelist.net/anime/50221",
+            "https://anilist.co/anime/140753"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "title": "Yellow Rose",
+      "artist": "TiNgS(青天国春(鈴代紗弓)、玉城杏夏(蟹沢萌子)、聖舞理王(夏吉ゆうこ))",
+      "uses": [
+        {
+          "wid": "140753",
+          "work": "シャインポスト",
+          "role": "ED",
+          "sequence": 3,
+          "episodes": [
+            "atlas #6",
+            "calendar #6",
+            "mal 6"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6394/subtitle",
+            "https://myanimelist.net/anime/50221",
+            "https://anilist.co/anime/140753"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "title": "心眼",
+      "artist": "Lanndo feat. 須田景凪",
+      "uses": [
+        {
+          "wid": "140085",
+          "work": "シャドウバースF（フレイム）",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#25"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6297/subtitle",
+            "https://myanimelist.net/anime/50060",
+            "https://anilist.co/anime/140085"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "title": "マイターン",
+      "artist": "黒羽アリス(小倉唯)",
+      "uses": [
+        {
+          "wid": "140085",
+          "work": "シャドウバースF（フレイム）",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#25"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6297/subtitle",
+            "https://myanimelist.net/anime/50060",
+            "https://anilist.co/anime/140085"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "title": "シャル・ウィ・ダンス？",
+      "artist": "ReoNa",
+      "uses": [
+        {
+          "wid": "139093",
+          "work": "シャドーハウス 2nd Season",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#10、#12",
+            "calendar #2～#10、#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4838/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6379/subtitle",
+            "https://myanimelist.net/anime/49782",
+            "https://anilist.co/anime/139093"
+          ]
+        },
+        {
+          "wid": "139093",
+          "work": "シャドーハウス 2nd Season",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6379",
+            "https://anilist.co/anime/139093",
+            "https://cal.syoboi.jp/tid/6379/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "title": "Masquerade",
+      "artist": "ClariS",
+      "uses": [
+        {
+          "wid": "139093",
+          "work": "シャドーハウス 2nd Season",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4838/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6379/subtitle",
+            "https://myanimelist.net/anime/49782",
+            "https://anilist.co/anime/139093"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "title": "アオレイド",
+      "artist": "宮川愛李",
+      "uses": [
+        {
+          "wid": "141775",
+          "work": "シュート！Goal to the Future",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4835/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6388/subtitle",
+            "https://myanimelist.net/anime/50379",
+            "https://anilist.co/anime/141775"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "title": "RIVALS",
+      "artist": "all at once",
+      "uses": [
+        {
+          "wid": "141775",
+          "work": "シュート！Goal to the Future",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4835/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6388/subtitle",
+            "https://myanimelist.net/anime/50379",
+            "https://anilist.co/anime/141775"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "title": "STONE OCEAN",
+      "artist": "ichigo",
+      "uses": [
+        {
+          "wid": "146722",
+          "work": "ジョジョの奇妙な冒険 ストーンオーシャン 2クール",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "mal 1-12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6450/subtitle",
+            "https://myanimelist.net/anime/51367",
+            "https://anilist.co/anime/146722"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "title": "Distant Dreamer",
+      "artist": "Duffy",
+      "uses": [
+        {
+          "wid": "146722",
+          "work": "ジョジョの奇妙な冒険 ストーンオーシャン 2クール",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "mal 1-12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6450/subtitle",
+            "https://myanimelist.net/anime/51367",
+            "https://anilist.co/anime/146722"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "title": "天灯",
+      "artist": "sajou no hana",
+      "uses": [
+        {
+          "wid": "129196",
+          "work": "ダンジョンに出会いを求めるのは間違っているだろうかⅣ 新章 迷宮篇",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#11",
+            "calendar #2～#11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4795/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6397/subtitle",
+            "https://myanimelist.net/anime/47164",
+            "https://anilist.co/anime/129196"
+          ]
+        },
+        {
+          "wid": "129196",
+          "work": "ダンジョンに出会いを求めるのは間違っているだろうかⅣ 新章 迷宮篇",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6397",
+            "https://anilist.co/anime/129196"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "title": "Guide",
+      "artist": "早見沙織",
+      "uses": [
+        {
+          "wid": "129196",
+          "work": "ダンジョンに出会いを求めるのは間違っているだろうかⅣ 新章 迷宮篇",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#11",
+            "calendar #2～#11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4795/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6397/subtitle",
+            "https://myanimelist.net/anime/47164",
+            "https://anilist.co/anime/129196"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "title": "チキップダンス",
+      "artist": "弓木英梨乃",
+      "uses": [
+        {
+          "wid": "tid6465",
+          "work": "チキップダンサーズ(第2期)",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6465/subtitle",
+            "https://cal.syoboi.jp/tid/6465"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "title": "FACTION",
+      "artist": "Wienners",
+      "uses": [
+        {
+          "wid": "137309",
+          "work": "デジモンゴーストゲーム",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://www.toei-anim.co.jp/tv/digimon_ghost_game/news/2021102001.php",
+            "https://cal.syoboi.jp/tid/6154/subtitle",
+            "https://myanimelist.net/anime/49515",
+            "https://anilist.co/anime/137309"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "title": "モンスターディスコ",
+      "artist": "スガ シカオ×ヒャダイン",
+      "uses": [
+        {
+          "wid": "137309",
+          "work": "デジモンゴーストゲーム",
+          "role": "ED",
+          "sequence": 4,
+          "episodes": [
+            "calendar #32～#44",
+            "mal 32-44"
+          ],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4141/",
+            "https://cal.syoboi.jp/tid/6154/subtitle",
+            "https://myanimelist.net/anime/49515",
+            "https://anilist.co/anime/137309"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "title": "Step Up",
+      "artist": "ONE N' ONLY",
+      "uses": [
+        {
+          "wid": "153412",
+          "work": "デュエル・マスターズWIN",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#17",
+            "calendar #1～#17",
+            "mal 1-17"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6431/subtitle",
+            "https://myanimelist.net/anime/52460",
+            "https://anilist.co/anime/153412"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "title": "Limitless",
+      "artist": "ATEEZ",
+      "uses": [
+        {
+          "wid": "153412",
+          "work": "デュエル・マスターズWIN",
+          "role": "OP",
+          "sequence": 2,
+          "episodes": [
+            "atlas #18～#29",
+            "calendar #18～#29",
+            "mal 18-29"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/7435/",
+            "https://cal.syoboi.jp/tid/6431/subtitle",
+            "https://myanimelist.net/anime/52460",
+            "https://anilist.co/anime/153412"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "title": "WINNING ROAD",
+      "artist": "上月せれな",
+      "uses": [
+        {
+          "wid": "153412",
+          "work": "デュエル・マスターズWIN",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#17",
+            "calendar #1～#17",
+            "mal 1-17"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/7435/",
+            "https://cal.syoboi.jp/tid/6431/subtitle",
+            "https://myanimelist.net/anime/52460",
+            "https://anilist.co/anime/153412"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "title": "FLY AGAIN",
+      "artist": "MONOLITH",
+      "uses": [
+        {
+          "wid": "153412",
+          "work": "デュエル・マスターズWIN",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #18～#29",
+            "calendar #18～#29",
+            "mal 18-29"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/7435/",
+            "https://cal.syoboi.jp/tid/6431/subtitle",
+            "https://myanimelist.net/anime/52460",
+            "https://anilist.co/anime/153412"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "title": "Cheers!デリシャスパーティ♡プリキュア",
+      "artist": "Machico",
+      "uses": [
+        {
+          "wid": "142080",
+          "work": "デリシャスパーティ♡プリキュア",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://www.toei-anim.co.jp/tv/delicious-party_precure/music/",
+            "https://cal.syoboi.jp/tid/6256/subtitle",
+            "https://myanimelist.net/anime/50281",
+            "https://anilist.co/anime/142080"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "title": "DELICIOUS HAPPY DAYS♪",
+      "artist": "吉武千颯",
+      "uses": [
+        {
+          "wid": "142080",
+          "work": "デリシャスパーティ♡プリキュア",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#20"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6256/subtitle",
+            "https://myanimelist.net/anime/50281",
+            "https://anilist.co/anime/142080"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "title": "ココロデリシャス",
+      "artist": "佐々木李子",
+      "uses": [
+        {
+          "wid": "142080",
+          "work": "デリシャスパーティ♡プリキュア",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "calendar #21～#26、#31～#45"
+          ],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4267/",
+            "https://cal.syoboi.jp/tid/6256/subtitle",
+            "https://myanimelist.net/anime/50281",
+            "https://anilist.co/anime/142080"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "title": "ようこそ、お子さま♥ドリーミア",
+      "artist": "後本萌葉",
+      "uses": [
+        {
+          "wid": "142080",
+          "work": "デリシャスパーティ♡プリキュア",
+          "role": "ED",
+          "sequence": 3,
+          "episodes": [
+            "calendar #27～#30"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6256/subtitle",
+            "https://anilist.co/anime/142080",
+            "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AA%E3%82%B7%E3%83%A3%E3%82%B9%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E2%99%A1%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "title": "ドラえもん",
+      "artist": "星野源",
+      "uses": [
+        {
+          "wid": "8687",
+          "work": "ドラえもん (2005)",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://post.tv-asahi.co.jp/post-118037/",
+            "https://myanimelist.net/anime/8687",
+            "https://anilist.co/anime/8687"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "title": "Bravest",
+      "artist": "向井太一",
+      "uses": [
+        {
+          "wid": "114099",
+          "work": "ドラゴンクエスト ダイの大冒険",
+          "role": "OP",
+          "sequence": 2,
+          "episodes": [
+            "calendar #51～#100"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/5779/subtitle",
+            "https://myanimelist.net/anime/40906",
+            "https://anilist.co/anime/114099"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "title": "飛ぶ鳥は",
+      "artist": "ミテイノハナシ",
+      "uses": [
+        {
+          "wid": "114099",
+          "work": "ドラゴンクエスト ダイの大冒険",
+          "role": "ED",
+          "sequence": 4,
+          "episodes": [
+            "calendar #75～#100",
+            "mal 75-"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/5779/subtitle",
+            "https://myanimelist.net/anime/40906",
+            "https://anilist.co/anime/114099"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "title": "メイビーベイビー",
+      "artist": "きゃりーぱみゅぱみゅ",
+      "uses": [
+        {
+          "wid": "142274",
+          "work": "ニンジャラ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#40"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6212/subtitle",
+            "https://myanimelist.net/anime/50418",
+            "https://anilist.co/anime/142274"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "title": "SHINOBI TOP SECRET",
+      "artist": "Wienners",
+      "uses": [
+        {
+          "wid": "142274",
+          "work": "ニンジャラ",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "calendar #20～#38"
+          ],
+          "urls": [
+            "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%A9",
+            "https://cal.syoboi.jp/tid/6212/subtitle",
+            "https://anilist.co/anime/142274"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "title": "カグヤ",
+      "artist": "有明ハナビ花（和氣あず未）",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "mal 1"
+          ],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4820/",
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "title": "炎上アリス",
+      "artist": "高輪バーサス戦(上坂すみれ)",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "OP",
+          "sequence": 2,
+          "episodes": [
+            "mal 2"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "title": "水曜日に御用心",
+      "artist": "日本橋サンダー雷(M・A・O)",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "OP",
+          "sequence": 3,
+          "episodes": [
+            "mal 3"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "title": "枯れ木に花を",
+      "artist": "堀江タコスロ墨(東山奈央)",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "OP",
+          "sequence": 4,
+          "episodes": [
+            "mal 4"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "title": "ビタいちもんめ",
+      "artist": "東桜モグモグ超(大空直美)",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "OP",
+          "sequence": 5,
+          "episodes": [
+            "mal 5"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 96,
+      "title": "リビングデッド・フィーバー",
+      "artist": "磯上コンドル翼(南條愛乃)",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "OP",
+          "sequence": 6,
+          "episodes": [
+            "mal 6"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "title": "パラレルラルラ",
+      "artist": "有明ハナビ花（和氣あず未）、高輪バーサス戦（上坂すみれ）、日本橋サンダー雷（M・A・O）",
+      "uses": [
+        {
+          "wid": "137621",
+          "work": "ハナビちゃんは遅れがち",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4820/",
+            "https://cal.syoboi.jp/tid/6395/subtitle",
+            "https://myanimelist.net/anime/49551",
+            "https://anilist.co/anime/137621"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "title": "一番光れ！-ブッチギレ-",
+      "artist": "西川貴教",
+      "uses": [
+        {
+          "wid": "146650",
+          "work": "ブッチギレ！",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6396/subtitle",
+            "https://myanimelist.net/anime/51371",
+            "https://anilist.co/anime/146650"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "title": "断罪デモクラシー",
+      "artist": "自象存在name-less",
+      "uses": [
+        {
+          "wid": "146650",
+          "work": "ブッチギレ！",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4808/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6396/subtitle",
+            "https://myanimelist.net/anime/51371",
+            "https://anilist.co/anime/146650"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "title": "Tin Toy Melody",
+      "artist": "シャノワール(灰桜(和氣あず未)、鴉羽(楠木ともり)、月下(富田美憂)、箒星(中島由貴)、レーツェル(鬼頭明里))",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#10",
+            "calendar #2～#10"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4796/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        },
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 12"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6377",
+            "https://anilist.co/anime/144509",
+            "https://cal.syoboi.jp/tid/6377/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "title": "薄花桜",
+      "artist": "灰桜(和氣あず未)",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1",
+            "calendar #1"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4796/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 102,
+      "title": "待宵月",
+      "artist": "月下(富田美憂)",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #2",
+            "calendar #2"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 103,
+      "title": "星導～ホシシルベ～",
+      "artist": "箒星(中島由貴)",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 3,
+          "episodes": [
+            "atlas #3",
+            "calendar #3"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 104,
+      "title": "ツギハギ",
+      "artist": "鴉羽(楠木ともり)",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 4,
+          "episodes": [
+            "atlas #4",
+            "calendar #4"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 105,
+      "title": "雨の迷い猫",
+      "artist": "灰桜(和氣あず未) レーツェル(鬼頭明里)",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 5,
+          "episodes": [
+            "atlas #5",
+            "calendar #5"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "title": "夢咲＊ハレ舞台",
+      "artist": "シャノワール(灰桜(和氣あず未)、鴉羽(楠木ともり)、月下(富田美憂)、箒星(中島由貴)、レーツェル(鬼頭明里))",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 6,
+          "episodes": [
+            "atlas #6",
+            "calendar #6"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "title": "想歌灯",
+      "artist": "シャノワール(灰桜(和氣あず未)、鴉羽(楠木ともり)、月下(富田美憂)、箒星(中島由貴)、レーツェル(鬼頭明里))",
+      "uses": [
+        {
+          "wid": "144509",
+          "work": "プリマドール",
+          "role": "ED",
+          "sequence": 7,
+          "episodes": [
+            "atlas #7～#11",
+            "calendar #7～#11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6377/subtitle",
+            "https://myanimelist.net/anime/50917",
+            "https://anilist.co/anime/144509"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 108,
+      "title": "1・2・3",
+      "artist": "サトシ＆ゴウ(松本梨香、山下大輝)",
+      "uses": [
+        {
+          "wid": "112153",
+          "work": "ポケットモンスター (2019)",
+          "role": "OP",
+          "sequence": 4,
+          "episodes": [
+            "calendar #100～#135",
+            "mal 100-136"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/5501/subtitle",
+            "https://myanimelist.net/anime/40351",
+            "https://anilist.co/anime/112153"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "title": "バツグンタイプ",
+      "artist": "ポケモン音楽クラブ(増田順一、パソコン音楽クラブ、ポケモンキッズ2019)",
+      "uses": [
+        {
+          "wid": "112153",
+          "work": "ポケットモンスター (2019)",
+          "role": "ED",
+          "sequence": 4,
+          "episodes": [
+            "calendar #71～#135",
+            "mal 71-"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/5501/subtitle",
+            "https://myanimelist.net/anime/40351",
+            "https://anilist.co/anime/112153"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "title": "チャンカチャンカ",
+      "artist": "天才凡人",
+      "uses": [
+        {
+          "wid": "181831",
+          "work": "マッドトイチャッティ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#13"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6354/subtitle",
+            "https://anilist.co/anime/181831",
+            "https://barks.jp/news/940874/"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 111,
+      "title": "マッドトイチャッティ",
+      "artist": "みくり",
+      "uses": [
+        {
+          "wid": "181831",
+          "work": "マッドトイチャッティ",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "calendar #14～#39"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6354/subtitle",
+            "https://anilist.co/anime/181831"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 112,
+      "title": "かたち",
+      "artist": "安月名莉子",
+      "uses": [
+        {
+          "wid": "114745",
+          "work": "メイドインアビス 烈日の黄金郷",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#6、#8、#9、#11、#12",
+            "calendar #2～#6、#8、#9、#11、#12",
+            "mal 2-6,8-9,11-12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4833/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6378/subtitle",
+            "https://myanimelist.net/anime/41084",
+            "https://anilist.co/anime/114745"
+          ]
+        },
+        {
+          "wid": "114745",
+          "work": "メイドインアビス 烈日の黄金郷",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6378",
+            "https://anilist.co/anime/114745"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 113,
+      "title": "Endless Embrace",
+      "artist": "MYTH & ROID",
+      "uses": [
+        {
+          "wid": "114745",
+          "work": "メイドインアビス 烈日の黄金郷",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#8、#10～#12",
+            "calendar #2～#8、#10～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4833/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6378/subtitle",
+            "https://myanimelist.net/anime/41084",
+            "https://anilist.co/anime/114745"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 114,
+      "title": "1,000,000,000,000,000,000,000,000 LOVE",
+      "artist": "クラムボン",
+      "uses": [
+        {
+          "wid": "145468",
+          "work": "ユーレイデコ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4829/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6383/subtitle",
+            "https://myanimelist.net/anime/51092",
+            "https://anilist.co/anime/145468"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 115,
+      "title": "あいむいんらぶ",
+      "artist": "Hack'n Berry",
+      "uses": [
+        {
+          "wid": "145468",
+          "work": "ユーレイデコ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4829/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6383/subtitle",
+            "https://myanimelist.net/anime/51092",
+            "https://anilist.co/anime/145468"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "title": "WE WILL!!",
+      "artist": "Liella!(澁谷かのん(伊達さゆり)、唐可可(Liyuu)、嵐千砂都(岬なこ)、平安名すみれ(ペイトン尚未)、葉月恋(青山なぎさ)、桜小路きな子(鈴原希実)、米女メイ(薮島朱音)、若菜四季(大熊和奏)、鬼塚夏美(絵森彩))",
+      "uses": [
+        {
+          "wid": "140642",
+          "work": "ラブライブ!スーパースター!! 2期",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4848/",
+            "https://cal.syoboi.jp/tid/6398/subtitle",
+            "https://myanimelist.net/anime/50203",
+            "https://anilist.co/anime/140642"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 117,
+      "title": "追いかける夢の先で",
+      "artist": "Liella!",
+      "uses": [
+        {
+          "wid": "140642",
+          "work": "ラブライブ!スーパースター!! 2期",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "mal 2",
+            "mal 3",
+            "mal 4",
+            "mal 5",
+            "mal 6"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4848/",
+            "https://cal.syoboi.jp/tid/6398/subtitle",
+            "https://myanimelist.net/anime/50203",
+            "https://anilist.co/anime/140642"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 118,
+      "title": "ALIVE",
+      "artist": "ClariS",
+      "uses": [
+        {
+          "wid": "143270",
+          "work": "リコリス・リコイル",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4798/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6390/subtitle",
+            "https://myanimelist.net/anime/50709",
+            "https://anilist.co/anime/143270"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "title": "花の塔",
+      "artist": "さユり",
+      "uses": [
+        {
+          "wid": "143270",
+          "work": "リコリス・リコイル",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4798/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6390/subtitle",
+            "https://myanimelist.net/anime/50709",
+            "https://anilist.co/anime/143270"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 120,
+      "title": "ポケットの中",
+      "artist": "Quruli",
+      "uses": [
+        {
+          "wid": "125440",
+          "work": "リラックマと遊園地",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://myanimelist.net/anime/43694",
+            "https://anilist.co/anime/125440"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "title": "Chasing the dream",
+      "artist": "鈴木杏奈",
+      "uses": [
+        {
+          "wid": "136119",
+          "work": "ワッチャプリマジ！",
+          "role": "OP",
+          "sequence": 2,
+          "episodes": [
+            "calendar #25～#39",
+            "mal 25-39"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6150/subtitle",
+            "https://myanimelist.net/anime/49285",
+            "https://anilist.co/anime/136119"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "title": "Magic×Color",
+      "artist": "鈴木杏奈",
+      "uses": [
+        {
+          "wid": "136119",
+          "work": "ワッチャプリマジ！",
+          "role": "OP",
+          "sequence": 3,
+          "episodes": [
+            "calendar #40～#51",
+            "mal 40-51"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6150/subtitle",
+            "https://myanimelist.net/anime/49285",
+            "https://anilist.co/anime/136119"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 123,
+      "title": "チェックワンツー",
+      "artist": "みゃむ(小池理子)、チムム(引坂理絵)、きゃろん(吉河順央)",
+      "uses": [
+        {
+          "wid": "136119",
+          "work": "ワッチャプリマジ！",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "calendar #25～#50",
+            "mal 25-50"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6150/subtitle",
+            "https://myanimelist.net/anime/49285",
+            "https://anilist.co/anime/136119"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 124,
+      "title": "我的校园战记",
+      "artist": "Lit-Z",
+      "uses": [
+        {
+          "wid": "137734",
+          "work": "兄に付ける薬はない！5",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6424/subtitle",
+            "https://anilist.co/anime/137734"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "title": "ハニージェットコースター",
+      "artist": "なすお☆",
+      "uses": [
+        {
+          "wid": "127911",
+          "work": "可愛いだけじゃない式守さん",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6285/subtitle",
+            "https://myanimelist.net/anime/45613",
+            "https://anilist.co/anime/127911"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 126,
+      "title": "Route BLUE",
+      "artist": "中島由貴",
+      "uses": [
+        {
+          "wid": "127911",
+          "work": "可愛いだけじゃない式守さん",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6285/subtitle",
+            "https://myanimelist.net/anime/45613",
+            "https://anilist.co/anime/127911"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 127,
+      "title": "SPARKLE",
+      "artist": "大黒摩季",
+      "uses": [
+        {
+          "wid": "235",
+          "work": "名探偵コナン",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "mal 1049-1076"
+          ],
+          "urls": [
+            "https://www.m-drive.net/contents/58194",
+            "https://myanimelist.net/anime/235",
+            "https://anilist.co/anime/235",
+            "https://cal.syoboi.jp/tid/518/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 128,
+      "title": "空っぽの心",
+      "artist": "SARD UNDERGROUND",
+      "uses": [
+        {
+          "wid": "235",
+          "work": "名探偵コナン",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "mal 1039-1057"
+          ],
+          "urls": [
+            "https://www.tvguide.or.jp/db/anime/conan/season27/episode25/",
+            "https://myanimelist.net/anime/235",
+            "https://anilist.co/anime/235",
+            "https://cal.syoboi.jp/tid/518/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "title": "はじまりへと続く場所",
+      "artist": "ハナウタ(第五寮)(アルスノトリア(久野美咲)、メル(花井美春)、小アルベール(富田美憂)、ピカトリクス(幸村恵理)、アブラメリン(松井恵理子))",
+      "uses": [
+        {
+          "wid": "149874",
+          "work": "咲う アルスノトリア すんっ！",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4825/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6407/subtitle",
+            "https://anilist.co/anime/149874"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 130,
+      "title": "With you",
+      "artist": "cluppo",
+      "uses": [
+        {
+          "wid": "149874",
+          "work": "咲う アルスノトリア すんっ！",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4825/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6407/subtitle",
+            "https://anilist.co/anime/149874"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 131,
+      "title": "Time Machine Blues",
+      "artist": "Chloe Yhun Phil Matthews",
+      "uses": [
+        {
+          "wid": "137819",
+          "work": "四畳半タイムマシンブルース",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6475/subtitle",
+            "https://myanimelist.net/anime/49590",
+            "https://anilist.co/anime/137819"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 132,
+      "title": "ひなたの国",
+      "artist": "伊東歌詞太郎",
+      "uses": [
+        {
+          "wid": "148042",
+          "work": "夜は猫といっしょ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://www.tvguide.or.jp/db/anime/yoruneko/season1/",
+            "https://animemusicranking.com/ja/anime/4846/",
+            "https://anilist.co/anime/148042"
+          ]
+        },
+        {
+          "wid": "148042",
+          "work": "夜は猫といっしょ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://myanimelist.net/anime/51692",
+            "https://anilist.co/anime/148042"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 133,
+      "title": "ゲラゲラポーの唄",
+      "artist": "キング・クリームソーダ",
+      "uses": [
+        {
+          "wid": "130445",
+          "work": "妖怪ウォッチ♪",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#65"
+          ],
+          "urls": [
+            "https://ja.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E2%99%AA",
+            "https://cal.syoboi.jp/tid/5996/subtitle",
+            "https://anilist.co/anime/130445"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "title": "ギョロリング♪",
+      "artist": "nanami",
+      "uses": [
+        {
+          "wid": "130445",
+          "work": "妖怪ウォッチ♪",
+          "role": "OP",
+          "sequence": 2,
+          "episodes": [
+            "calendar #66～"
+          ],
+          "urls": [
+            "https://ja.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E2%99%AA",
+            "https://cal.syoboi.jp/tid/5996/subtitle",
+            "https://anilist.co/anime/130445"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 135,
+      "title": "妖怪たいそう",
+      "artist": "ジバニャンコマさんヨシキりさ♪",
+      "uses": [
+        {
+          "wid": "130445",
+          "work": "妖怪ウォッチ♪",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#74"
+          ],
+          "urls": [
+            "https://ja.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E2%99%AA",
+            "https://cal.syoboi.jp/tid/5996/subtitle",
+            "https://anilist.co/anime/130445"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "title": "ヒミツ恋ゴコロ",
+      "artist": "CHiCO with HoneyWorks",
+      "uses": [
+        {
+          "wid": "124410",
+          "work": "彼女、お借りします 第2期",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6370/subtitle",
+            "https://myanimelist.net/anime/42963",
+            "https://anilist.co/anime/124410",
+            "https://cal.syoboi.jp/tid/6370"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 137,
+      "title": "センチメートル",
+      "artist": "the peggies",
+      "uses": [
+        {
+          "wid": "124410",
+          "work": "彼女、お借りします 第2期",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #13",
+            "calendar #13"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6370/subtitle",
+            "https://anilist.co/anime/124410",
+            "https://cal.syoboi.jp/tid/6370"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "title": "言えない feat.asmi",
+      "artist": "MIMiNARI",
+      "uses": [
+        {
+          "wid": "124410",
+          "work": "彼女、お借りします 第2期",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #14～#24",
+            "calendar #14～#24"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4839/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6370/subtitle",
+            "https://myanimelist.net/anime/42963",
+            "https://anilist.co/anime/124410",
+            "https://cal.syoboi.jp/tid/6370"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 139,
+      "title": "暁光",
+      "artist": "Half time Old",
+      "uses": [
+        {
+          "wid": "144323",
+          "work": "惑星のさみだれ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#12",
+            "calendar #1～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4799/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6371/subtitle",
+            "https://anilist.co/anime/144323"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "title": "BE the HERO",
+      "artist": "Raon",
+      "uses": [
+        {
+          "wid": "144323",
+          "work": "惑星のさみだれ",
+          "role": "OP",
+          "sequence": 2,
+          "episodes": [
+            "atlas #13～#24",
+            "calendar #13～#24"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6371/subtitle",
+            "https://anilist.co/anime/144323"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "title": "Reflexion",
+      "artist": "SpendyMily",
+      "uses": [
+        {
+          "wid": "144323",
+          "work": "惑星のさみだれ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#12",
+            "calendar #1～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6371/subtitle",
+            "https://anilist.co/anime/144323"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 142,
+      "title": "ZERO",
+      "artist": "Sano ibuki",
+      "uses": [
+        {
+          "wid": "144323",
+          "work": "惑星のさみだれ",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #13～#17、#19～#24",
+            "calendar #13～#17、#19～#24"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6371/subtitle",
+            "https://anilist.co/anime/144323"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "title": "バビロン天使の詩",
+      "artist": "the pillows",
+      "uses": [
+        {
+          "wid": "144323",
+          "work": "惑星のさみだれ",
+          "role": "ED",
+          "sequence": 3,
+          "episodes": [
+            "atlas #18",
+            "calendar #18"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6371/subtitle",
+            "https://anilist.co/anime/144323"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 144,
+      "title": "I can fly",
+      "artist": "YOSHIKI EZAKI Bleecker Chrome",
+      "uses": [
+        {
+          "wid": "140187",
+          "work": "新テニスの王子様 U-17 WORLD CUP",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4802/",
+            "https://cal.syoboi.jp/tid/6389/subtitle",
+            "https://myanimelist.net/anime/50099",
+            "https://anilist.co/anime/140187"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "title": "Dear Friend",
+      "artist": "テニプリアーティスターズ",
+      "uses": [
+        {
+          "wid": "140187",
+          "work": "新テニスの王子様 U-17 WORLD CUP",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4802/",
+            "https://cal.syoboi.jp/tid/6389/subtitle",
+            "https://myanimelist.net/anime/50099",
+            "https://anilist.co/anime/140187"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "title": "す、好きじゃない！",
+      "artist": "≠ME",
+      "uses": [
+        {
+          "wid": "149326",
+          "work": "最近雇ったメイドが怪しい",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4847/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6409/subtitle",
+            "https://myanimelist.net/anime/51837",
+            "https://anilist.co/anime/149326"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 147,
+      "title": "秘密の庭のふたり",
+      "artist": "堀江由衣",
+      "uses": [
+        {
+          "wid": "149326",
+          "work": "最近雇ったメイドが怪しい",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#10",
+            "calendar #1～#10"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4847/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6409/subtitle",
+            "https://myanimelist.net/anime/51837",
+            "https://anilist.co/anime/149326"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "title": "Cat!!してSuperGirls",
+      "artist": "Smewthie",
+      "uses": [
+        {
+          "wid": "117196",
+          "work": "東京ミュウミュウ にゅ～♡",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4845/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6376/subtitle",
+            "https://myanimelist.net/anime/41589",
+            "https://anilist.co/anime/117196"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "title": "my sweet heart（にゅ～♡ver.）",
+      "artist": "天麻ゆうき",
+      "uses": [
+        {
+          "wid": "117196",
+          "work": "東京ミュウミュウ にゅ～♡",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "press 12",
+            "mal 12"
+          ],
+          "urls": [
+            "https://news.ponycanyon.co.jp/2022/09/75490",
+            "https://myanimelist.net/anime/41589",
+            "https://anilist.co/anime/117196"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "title": "トキメキ☆イチゴいちえ",
+      "artist": "Smewthie",
+      "uses": [
+        {
+          "wid": "117196",
+          "work": "東京ミュウミュウ にゅ～♡",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#11",
+            "calendar #1～#11",
+            "mal 1-11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4845/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6376/subtitle",
+            "https://myanimelist.net/anime/41589",
+            "https://anilist.co/anime/117196"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "title": "story",
+      "artist": "前島麻由",
+      "uses": [
+        {
+          "wid": "135806",
+          "work": "異世界おじさん",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#7、#9～#12",
+            "calendar #1～#7、#9～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4832/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6384/subtitle",
+            "https://myanimelist.net/anime/49220",
+            "https://anilist.co/anime/135806"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "title": "一番星ソノリティ",
+      "artist": "井口裕香",
+      "uses": [
+        {
+          "wid": "135806",
+          "work": "異世界おじさん",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#9、#11",
+            "calendar #2～#9、#11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4832/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6384/subtitle",
+            "https://myanimelist.net/anime/49220",
+            "https://anilist.co/anime/135806"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "title": "夢想的クロニクル",
+      "artist": "石原夏織",
+      "uses": [
+        {
+          "wid": "136707",
+          "work": "異世界薬局",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4801/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6380/subtitle",
+            "https://myanimelist.net/anime/49438",
+            "https://anilist.co/anime/136707"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 154,
+      "title": "白雨",
+      "artist": "Little Black Dress",
+      "uses": [
+        {
+          "wid": "136707",
+          "work": "異世界薬局",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4801/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6380/subtitle",
+            "https://myanimelist.net/anime/49438",
+            "https://anilist.co/anime/136707"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 155,
+      "title": "Oath",
+      "artist": "ロクサーヌ(三上枝織)",
+      "uses": [
+        {
+          "wid": "127090",
+          "work": "異世界迷宮でハーレムを",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6392/subtitle",
+            "https://myanimelist.net/anime/44524",
+            "https://anilist.co/anime/127090"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 156,
+      "title": "紳士の取引60万ナール",
+      "artist": "加賀道夫(八代拓) アラン(三宅健太)",
+      "uses": [
+        {
+          "wid": "127090",
+          "work": "異世界迷宮でハーレムを",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6392/subtitle",
+            "https://myanimelist.net/anime/44524",
+            "https://anilist.co/anime/127090"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 157,
+      "title": "Let's ZING!",
+      "artist": "ZINGS(仁淀ユウヤ(今井文也)、吉野カズキ(堀江瞬))",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#9",
+            "calendar #1～#9"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4823/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "title": "キミキラ",
+      "artist": "ZINGS(仁淀ユウヤ(今井文也)、吉野カズキ(堀江瞬))",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1、#4、#9",
+            "calendar #1、#4、#9",
+            "mal 1"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4823/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "title": "ハレラルラ",
+      "artist": "最上アサヒ(東山奈央)",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #2、#8",
+            "calendar #2、#8",
+            "mal 2"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "title": "裏表のデュエット",
+      "artist": "ZINGS(仁淀ユウヤ(今井文也)、吉野カズキ(堀江瞬))",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 3,
+          "episodes": [
+            "atlas #3",
+            "calendar #3",
+            "mal 3"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 161,
+      "title": "恋せよパラメディック",
+      "artist": "スイートファーマシー(たまき(上田瞳)、ゆの(石見舞菜香)、みはる(大地葉))",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 4,
+          "episodes": [
+            "atlas #5",
+            "calendar #5",
+            "mal 5"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 162,
+      "title": "INNOCENT STORY",
+      "artist": "Cgrass(瀬戸内ヒカル(寺島拓篤)、岬チヒロ(佐藤拓也)、内濱アキラ(小林竜之)、灘ユキナリ(石谷春貴)、伯方ホマレ(阿座上洋平))",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 5,
+          "episodes": [
+            "atlas #6",
+            "calendar #6",
+            "mal 6"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 163,
+      "title": "Respect",
+      "artist": "仁淀ユウヤ(今井文也) 瀬戸内ヒカル(寺島拓篤)",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 6,
+          "episodes": [
+            "atlas #7",
+            "calendar #7",
+            "mal 7"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 164,
+      "title": "フィナーレ～その先へ～",
+      "artist": "ZINGS(仁淀ユウヤ(今井文也)、吉野カズキ(堀江瞬))",
+      "uses": [
+        {
+          "wid": "142095",
+          "work": "神クズ☆アイドル",
+          "role": "ED",
+          "sequence": 7,
+          "episodes": [
+            "atlas #10",
+            "calendar #10",
+            "mal 10"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6406/subtitle",
+            "https://myanimelist.net/anime/50470",
+            "https://anilist.co/anime/142095"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 165,
+      "title": "未来のヒーローたちへ",
+      "artist": "タケヤキ翔",
+      "uses": [
+        {
+          "wid": "138882",
+          "work": "組長娘と世話係",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4817/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6405/subtitle",
+            "https://myanimelist.net/anime/49776",
+            "https://anilist.co/anime/138882"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 166,
+      "title": "かえりみちの色",
+      "artist": "渋谷ハル",
+      "uses": [
+        {
+          "wid": "138882",
+          "work": "組長娘と世話係",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4817/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6405/subtitle",
+            "https://myanimelist.net/anime/49776",
+            "https://anilist.co/anime/138882"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 167,
+      "title": "デネブとスピカ",
+      "artist": "DIALOGUE+",
+      "uses": [
+        {
+          "wid": "136934",
+          "work": "継母の連れ子が元カノだった",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4806/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6367/subtitle",
+            "https://myanimelist.net/anime/49470",
+            "https://anilist.co/anime/136934"
+          ]
+        },
+        {
+          "wid": "136934",
+          "work": "継母の連れ子が元カノだった",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6367",
+            "https://anilist.co/anime/136934",
+            "https://cal.syoboi.jp/tid/6367/subtitle"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "title": "ふたりピノキオ",
+      "artist": "harmoe",
+      "uses": [
+        {
+          "wid": "136934",
+          "work": "継母の連れ子が元カノだった",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4806/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6367/subtitle",
+            "https://myanimelist.net/anime/49470",
+            "https://anilist.co/anime/136934"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 169,
+      "title": "Queens Bluff",
+      "artist": "i☆Ris",
+      "uses": [
+        {
+          "wid": "141351",
+          "work": "賭ケグルイ双",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://animemusicranking.com/ja/anime/4816/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://myanimelist.net/anime/50339",
+            "https://anilist.co/anime/141351"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 170,
+      "title": "無自覚の天才",
+      "artist": "Non Stop Rabbit",
+      "uses": [
+        {
+          "wid": "129192",
+          "work": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4793/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6374/subtitle",
+            "https://myanimelist.net/anime/47163",
+            "https://anilist.co/anime/129192"
+          ]
+        },
+        {
+          "wid": "129192",
+          "work": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1,12"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6374",
+            "https://anilist.co/anime/129192"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 171,
+      "title": "ごはんだヨッ！ダダダダン!!",
+      "artist": "スラちゃんず△(スラ(遠野ひかる)、スラパッチ(菅野真衣)、マユスラ(三川華月)、スラハッパ(久遠エリサ)、ヒゲスラ(大森日雅)、ペケスラ(花井美春))",
+      "uses": [
+        {
+          "wid": "129192",
+          "work": "転生賢者の異世界ライフ ～第二の職業を得て、世界最強になりました～",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4793/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6374/subtitle",
+            "https://myanimelist.net/anime/47163",
+            "https://anilist.co/anime/129192"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 172,
+      "title": "WONDERFUL WORLD",
+      "artist": "ルミナスウィッチーズ",
+      "uses": [
+        {
+          "wid": "103118",
+          "work": "連盟空軍航空魔法音楽隊ルミナスウィッチーズ",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4826/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6372/subtitle",
+            "https://myanimelist.net/anime/38006",
+            "https://anilist.co/anime/103118"
+          ]
+        },
+        {
+          "wid": "103118",
+          "work": "連盟空軍航空魔法音楽隊ルミナスウィッチーズ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar 1"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6372",
+            "https://anilist.co/anime/103118",
+            "https://ja.wikipedia.org/wiki/%E9%80%A3%E7%9B%9F%E7%A9%BA%E8%BB%8D%E8%88%AA%E7%A9%BA%E9%AD%94%E6%B3%95%E9%9F%B3%E6%A5%BD%E9%9A%8A%E3%83%AB%E3%83%9F%E3%83%8A%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%83%BC%E3%82%BA"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "title": "わたしとみんなのうた",
+      "artist": "ルミナスウィッチーズ",
+      "uses": [
+        {
+          "wid": "103118",
+          "work": "連盟空軍航空魔法音楽隊ルミナスウィッチーズ",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#11",
+            "calendar #2～#11"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4826/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6372/subtitle",
+            "https://myanimelist.net/anime/38006",
+            "https://anilist.co/anime/103118"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 174,
+      "title": "蜃気楼",
+      "artist": "フレデリック",
+      "uses": [
+        {
+          "wid": "142842",
+          "work": "遊☆戯☆王ゴーラッシュ!!",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "calendar #2～#50"
+          ],
+          "urls": [
+            "https://ja.wikipedia.org/wiki/%E9%81%8A%E2%98%86%E6%88%AF%E2%98%86%E7%8E%8B%E3%82%B4%E3%83%BC%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%21%21",
+            "https://cal.syoboi.jp/tid/6310/subtitle",
+            "https://anilist.co/anime/142842"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 175,
+      "title": "One Way",
+      "artist": "佐伯ユウスケ",
+      "uses": [
+        {
+          "wid": "142842",
+          "work": "遊☆戯☆王ゴーラッシュ!!",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "calendar #1～#26",
+            "mal 1-26"
+          ],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6310/subtitle",
+            "https://myanimelist.net/anime/50607",
+            "https://anilist.co/anime/142842"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 176,
+      "title": "あれこれドラスティック feat. 鈴木愛奈",
+      "artist": "halca",
+      "uses": [
+        {
+          "wid": "124641",
+          "work": "邪神ちゃんドロップキックX",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4822/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6368/subtitle",
+            "https://anilist.co/anime/124641"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 177,
+      "title": "流線形メーデー",
+      "artist": "花譜×可不",
+      "uses": [
+        {
+          "wid": "124641",
+          "work": "邪神ちゃんドロップキックX",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#8、#10～#12",
+            "calendar #1～#8、#10～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4822/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6368/subtitle",
+            "https://myanimelist.net/anime/42994",
+            "https://anilist.co/anime/124641"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 178,
+      "title": "サンキュードロップキック！",
+      "artist": "邪神ちゃん(鈴木愛奈)&初音ミク",
+      "uses": [
+        {
+          "wid": "124641",
+          "work": "邪神ちゃんドロップキックX",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #9",
+            "calendar #9"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6368/subtitle",
+            "https://anilist.co/anime/124641"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 179,
+      "title": "Abracada-Boo",
+      "artist": "石原夏織",
+      "uses": [
+        {
+          "wid": "146210",
+          "work": "金装のヴェルメイユ～崖っぷち魔術師は最強の厄災と魔法世界を突き進む～",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4815/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6366/subtitle",
+            "https://myanimelist.net/anime/51213",
+            "https://anilist.co/anime/146210"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "title": "Mortal With You",
+      "artist": "Mili",
+      "uses": [
+        {
+          "wid": "146210",
+          "work": "金装のヴェルメイユ～崖っぷち魔術師は最強の厄災と魔法世界を突き進む～",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4815/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6366/subtitle",
+            "https://myanimelist.net/anime/51213",
+            "https://anilist.co/anime/146210"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "title": "Private Eye",
+      "artist": "Big Gadgets ft.Aya Kamiki (上木彩矢) w TAKUYA",
+      "uses": [
+        {
+          "wid": "131912",
+          "work": "風都探偵",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [
+            "atlas #2～#12",
+            "calendar #2～#12"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6375/subtitle",
+            "https://myanimelist.net/anime/48649",
+            "https://anilist.co/anime/131912"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 182,
+      "title": "罪と罰とアングラ",
+      "artist": "松岡充",
+      "uses": [
+        {
+          "wid": "131912",
+          "work": "風都探偵",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6375/subtitle",
+            "https://myanimelist.net/anime/48649",
+            "https://anilist.co/anime/131912"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 183,
+      "title": "dawn of infinity",
+      "artist": "fripSide",
+      "uses": [
+        {
+          "wid": "133175",
+          "work": "魔法使い黎明期",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6284/subtitle",
+            "https://myanimelist.net/anime/48842",
+            "https://anilist.co/anime/133175"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 184,
+      "title": "インプリンティング",
+      "artist": "▽▲TRiNITY▲▽",
+      "uses": [
+        {
+          "wid": "133175",
+          "work": "魔法使い黎明期",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://cal.syoboi.jp/tid/6284/subtitle",
+            "https://myanimelist.net/anime/48842",
+            "https://anilist.co/anime/133175"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "title": "頭ん中DEAD END",
+      "artist": "レトベア",
+      "uses": [
+        {
+          "wid": "145260",
+          "work": "黒の召喚士",
+          "role": "OP",
+          "sequence": 1,
+          "episodes": [],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4827/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6401/subtitle",
+            "https://myanimelist.net/anime/51064",
+            "https://anilist.co/anime/145260"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 186,
+      "title": "Wherever",
+      "artist": "鈴木みのり",
+      "uses": [
+        {
+          "wid": "145260",
+          "work": "黒の召喚士",
+          "role": "ED",
+          "sequence": 1,
+          "episodes": [
+            "atlas #1～#8",
+            "calendar #1～#8",
+            "mal 1-8"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://animemusicranking.com/ja/anime/4827/",
+            "https://anime-song-info.com/202207-summer-song/",
+            "https://cal.syoboi.jp/tid/6401/subtitle",
+            "https://myanimelist.net/anime/51064",
+            "https://anilist.co/anime/145260"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 187,
+      "title": "Wherever remix",
+      "artist": "鈴木みのり",
+      "uses": [
+        {
+          "wid": "145260",
+          "work": "黒の召喚士",
+          "role": "ED",
+          "sequence": 2,
+          "episodes": [
+            "atlas #9～#12",
+            "calendar #9～#12",
+            "mal 9"
+          ],
+          "urls": [
+            "https://oto-atlas.com/ja/anime/seasons/2022-summer/",
+            "https://cal.syoboi.jp/tid/6401/subtitle",
+            "https://myanimelist.net/anime/51064",
+            "https://anilist.co/anime/145260"
+          ]
+        }
+      ]
+    }
+  ]
+}
