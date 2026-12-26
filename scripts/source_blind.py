@@ -193,9 +193,9 @@ def run(p):
                 primary=len(primary),scope=len(works),errors={x.name:read(x).get('status') for x in f.glob('*.json')
                 if x.name not in ('lock.json','draft.json') and read(x).get('status')!=200})
     save(dest/'blind.json',report)
-    print(report)
+    return report
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('period',type=lambda p:re.fullmatch(r'\d{4}-(winter|spring|summer|fall)',p)[0])
-    run(parser.parse_args().period)
+    print(run(parser.parse_args().period))

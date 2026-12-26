@@ -1,32 +1,63 @@
 # AnimeMusicSync Python
 
-使用 Python 标准库采集日本季度动画的片头曲和片尾曲，核对作品、演唱者、分集用途和季度归属，输出可搜索的 HTML 清单及 CSV、JSON 资料。独立运行，无需 Skill、AI 服务或音乐平台账号。
+输入一个季度，生成日本动画的片头曲（OP）和片尾曲（ED）清单。用浏览器按作品、歌名或歌手搜索，也可以把结果导入 Excel。
 
-## 先看清单
+**[下载最新版本](https://github.com/lewis022/AnimeMusicSync-Python/releases/latest)** · [反馈问题](https://github.com/lewis022/AnimeMusicSync-Python/issues) · [MIT 许可](LICENSE)
 
-| 季度 | 去重歌曲 | 用途 | 单源用途 |
-|---|---:|---:|---:|
-| [2021 春 · 自动首测](reports/blind/2021-spring/songs.csv) | 172 | 185 | 49 |
-| [2022 夏](reports/probe/2022-summer/songs.csv) | 187 | 199 | 18 |
-| [2024 冬](reports/probe/2024-winter/songs.csv) | 188 | 206 | 5 |
-| [2025 冬](reports/probe/2025-winter/songs.csv) | 176 | 188 | 5 |
+只需 Python 3.11 或更高版本。无需安装第三方包、注册账号或申请 API 密钥。程序读取公开资料，不下载音频，也不会访问你的音乐账号。
 
-下载后用浏览器打开对应目录的 index.html，可搜索和筛选。2021 春的初稿与两张留作对照的季表有 160/203 行匹配作品、用途和歌名。其余三个季度含已选取的补充证据。所有季度仍有覆盖缺口。
+## 第一次使用
 
-## 本地复验
+1. 到上面的下载页，在 **Assets** 里下载名称以 `AnimeMusicSync-Python-v` 开头的 ZIP，完整解压。
+2. 打开解压后的文件夹，找到 `run.py`。如果电脑还没有 Python，先从 [Python 官网](https://www.python.org/downloads/) 安装。
+3. 在这个文件夹里打开终端，按系统选择一行命令。
 
-使用 Python 3.11 或更高版本，在项目根目录运行。已缓存样本可以离线复算。
+| 系统 | 如何打开终端 | 运行命令 |
+| --- | --- | --- |
+| Windows 11 | 在文件夹空白处右键，选择“在终端中打开” | `py run.py` |
+| macOS | 在访达中右键点击解压后的文件夹，选择“服务”里的“新建位于文件夹位置的终端窗口” | `python3 run.py` |
+| Linux | 在文件夹里右键，选择“在终端中打开” | `python3 run.py` |
+
+4. 看到“想查哪一季？”后，输入 **2021春**，按回车。首次运行需要联网，可能要等几分钟。生成后会自动打开本地网页。
+5. 在搜索框输入 `86`，试试切换 OP 和 ED。下面是这一季的结果示例。
+
+| 作品 | 用途 | 歌名 | 演唱 |
+| --- | --- | --- | --- |
+| 86-エイティシックス- | OP | 3分29秒 | ヒトリエ |
+| 86-エイティシックス- | ED | Avid | SawanoHiroyuki[nZk]:mizuki |
+
+## 换一个季度
+
+重新运行并输入年份和季节，例如 `2025冬`、`2024春`、`2022夏`、`2023秋`。冬、春、夏、秋分别从 1、4、7、10 月开始。
+
+也可以直接在命令里指定季度。加上 `--open` 会打开结果网页，省略时只生成文件。Windows 用户将 `python3` 换成 `py`。
 
 ```sh
-python3 -S scripts/source_blind.py 2021-spring
-python3 -S scripts/source_benchmark.py
-python3 -S -m unittest discover -s scripts -p 'test_source*.py'
+python3 run.py 2025-winter --open
 ```
 
-要采集新季度，将第一条命令中的参数改为年份与 winter、spring、summer 或 fall 组成的季度名。首次需要联网。结果位于 reports/blind 下对应的季度目录。遇到限流会停止访问该站。代码指纹变化时程序会保护已冻结的首测结果。
+英文季节名依次为 `winter`、`spring`、`summer`、`fall`。
 
-[验收记录](DONE.md) · [未解决问题](TODO.md) · [完整运行说明](docs/SOURCE_LIST.md) · [开发目标](GOAL.md)
+## 到哪里找结果
 
-## 资料与许可
+以 2021 春为例，打开 `reports/blind/2021-spring/`。下次看同一份清单，直接双击网页就行。
 
-代码采用 [MIT 许可](LICENSE)。data 和 reports 包含第三方公开元数据及来源链接，第三方资料的权利归相应权利人所有。仓库不包含音频、登录凭据或个人歌单。
+| 文件 | 适合做什么 |
+| --- | --- |
+| `index.html` | 搜索和筛选，点击来源编号核对原始资料 |
+| `songs.csv` | 在 Excel 中查看去重后的歌曲 |
+| `season.csv` | 按动画和集数查看用途，包含歌手待确认的曲目 |
+| `exceptions.csv` | 查看缺项、跨季归属和未收录原因 |
+| `songs.json` | 将歌曲清单交给其他程序处理 |
+
+## 常见问题
+
+**提示找不到 run.py？** 请先解压整个 ZIP，确认终端当前文件夹里能看到 `run.py` 和 `scripts`。Windows 若找不到 `py`，可以试试 `python run.py`。
+
+**为什么歌曲数比用途数少？** 同一首歌可能在不同集数分别用作 OP 和 ED。歌曲表按歌名和演唱组合去重，用途表分别保留。连续半年番通常归首播季。
+
+**为什么会缺歌？** 程序交叉核对 Oto Atlas、日本节目日历、Anime Music Ranking 和アニしま。网站资料可能不全或共享来源。单一来源和待确认的记录需要进一步核实，正在播出的季度还可能新增歌曲。
+
+**重新运行为什么没有更新？** 程序会复用 `data/blind/` 下的季度缓存。限流时会停止请求该站并保留状态，请勿连续重试。等来源恢复后，如需重新采集，可将发行包解压到新文件夹运行，原结果会保留。
+
+代码采用 [MIT 许可](LICENSE)。第三方资料的权利归相应权利人所有。

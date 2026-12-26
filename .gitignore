@@ -4,3 +4,9 @@ __pycache__/
 .venv/
 .env*
 *.tmp
+/data/
+/reports/
+/dist/
+*.pem
+*.p8
+*.key
