@@ -94,14 +94,14 @@ def _verify(folder: Path, target: Target, h: dict[str, str], op: str) -> int:
     ok = (
         target.id == plan["playlist"]
         and title == target.name == plan["name"]
-        and ids == plan["before"] + plan["add"]
+        and ids == plan.get("expected", plan["before"] + plan["add"])
     )
     record(
         receipt / f"read-{time_ns()}.json",
         dict(pages=pages, ordered_ids=ids, verified=ok),
     )
     if not ok:
-        raise Stop("追加结果尚未核实，等待同步后只读对比，禁止重发")
+        raise Stop("更新结果尚未核实，等待同步后只读对比，禁止重发")
     # Concurrent readers may observe the same operation. Only one can release it.
     try:
         record(receipt / "verified.json", dict(count=len(ids), pages=pages))

@@ -1,5 +1,6 @@
 """Read-only comparison followed by an optional, separately approved append."""
 
+import sys
 from collections import Counter
 from queue import Empty, Queue
 from threading import Thread
@@ -12,7 +13,13 @@ from animemusicsync.apple_music.append import (
     verify_pending,
 )
 from animemusicsync.apple_music.delivery import Target
-from animemusicsync.apple_music.difference import Difference, choices, inspect_playlist
+from animemusicsync.apple_music.difference import (
+    Change,
+    Difference,
+    choices,
+    inspect_playlist,
+)
+from animemusicsync.apple_music.edit import action, edit_once
 from animemusicsync.apple_music.existing import app_data
 from animemusicsync.apple_music.session import Stop
 from animemusicsync.export.preview import Preview
@@ -40,7 +47,9 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     body = ttk.Frame(panel)
     body.pack(fill="both", expand=True)
     fields = ("差异", "原位", "新版", "追加位", "曲名", "艺人", "专辑")
-    table = ttk.Treeview(body, columns=fields, show="headings", height=13)
+    table = ttk.Treeview(
+        body, columns=fields, show="headings", height=13, selectmode="browse"
+    )
     for label, width in zip(fields, (102, 55, 55, 65, 184, 140, 195), strict=True):
         table.column(label, width=width, stretch=False)
         table.heading(label, text=label)
@@ -54,7 +63,11 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     hs.grid(row=1, column=0, sticky="ew")
     ttk.Label(
         panel,
-        text="仅允许纯新增。原曲须保持预览相对顺序或符合上次已核验的追加结果。不会删除、替换或重排。",
+        text=(
+            "Mac 可选中一条「完整版候选」或「仅原单有」进行替换或移除。请留意手动添加的歌曲。"
+            if sys.platform == "darwin"
+            else "此平台仅支持纯新增时末尾追加。替换和移除需要 Mac 音乐 App。"
+        ),
     ).pack(anchor="w", pady=8)
     session = ""
     targets: tuple[Target, ...] = ()
@@ -72,8 +85,8 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
         except (OSError, ValueError, KeyError, TypeError):
             status.set("本机追加记录异常，请先核对歌单。")
             return
+        plan = AppendPlan(session, targets[selector.current()], diff)
         if eligible:
-            plan = AppendPlan(session, targets[selector.current()], diff)
             add.configure(text=f"末尾追加 {len(diff.additions)} 首…", state="normal")
         totals = Counter(c.label for c in diff.changes)
         desc = (
@@ -115,16 +128,35 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
         except Exception:
             events.put("无法完整读取歌单或目录，请检查登录和网络。")
 
-    def submit(approved: AppendPlan) -> None:
+    def selected() -> Change | None:
+        rows = table.selection()
+        if not plan or len(rows) != 1 or sys.platform != "darwin":
+            return None
+        return plan.diff.changes[table.index(rows[0])]
+
+    def highlight(*args: object) -> None:
+        change = selected()
+        label = action(change) if change else ""
+        edit.configure(
+            state="normal" if label else "disabled",
+            text=(label + "选中曲目…" if label else "替换或移除…"),
+        )
+
+    def submit(approved: AppendPlan, change: Change | None) -> None:
         try:
+            if change:
+                events.put(
+                    edit_once(app_data() / "Appends", approved, change, confirmed=True)
+                )
+                return
             count = append_once(app_data() / "Appends", approved, confirmed=True)
             events.put(f"已回读 {count} 首，原曲和末尾新增曲序均已核实。")
         except Stop as exc:
             events.put(str(exc))
         except Exception:
-            events.put("追加结果未核实，请只读对比，禁止重发。")
+            events.put("更新结果未核实，请只读对比，禁止重发。")
 
-    def confirm() -> None:
+    def confirm(single: bool = False) -> None:
         nonlocal writing
         approved = plan
         if (
@@ -136,9 +168,23 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
             return
         n = len(approved.diff.old)
         m = len(approved.diff.additions)
+        change = selected() if single else None
+        title = "确认末尾追加"
+        note = f"保留原有 {n} 首，按表中追加位写入第 {n + 1} 至 {n + m} 首。\n确认追加这 {m} 首吗？"
+        if single:
+            if change is None or not action(change) or not change.before:
+                return
+            old = approved.diff.old[change.before - 1]
+            title = "确认" + action(change)
+            note = f"原第 {change.before} 首  {old.name} · {old.artist}\n{old.album} · {old.duration // 1000} 秒 · {old.id}\n\n"
+            if change.after:
+                new = approved.diff.new[change.after - 1]
+                note += f"新版  {new.name} · {new.artist}\n{new.album} · {new.duration // 1000} 秒 · {new.id}\n\n先将完整版追加至末尾。同步后再对比，另行确认移除原 TV 版。现在追加吗？"
+            else:
+                note += "此曲可能是手动添加的。确认只从这张歌单移除该曲吗？不会从个人资料库删除。"
         if not messagebox.askyesno(
-            "确认末尾追加",
-            f"{approved.target.name}\n{approved.target.id}\n\n保留原有 {n} 首，按表中追加位写入第 {n + 1} 至 {n + m} 首。\n仅更新这张歌单，不删除、替换或重新排序。\n\n确认追加这 {m} 首吗？",
+            title,
+            f"{approved.target.name}\n{approved.target.id}\n\n{note}",
             default=messagebox.NO,
             parent=dialog,
         ):
@@ -148,8 +194,8 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
         close.configure(state="disabled")
         compare.configure(state="disabled")
         selector.configure(state="disabled")
-        status.set("正在复查账号和原曲序，追加后会逐首核对…")
-        Thread(target=submit, args=(approved,), daemon=True).start()
+        status.set("正在复查账号和原曲序，更新后会逐首核对…")
+        Thread(target=submit, args=(approved, change), daemon=True).start()
         poll()
 
     def poll() -> None:
@@ -182,6 +228,7 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     def reset(*args: object) -> None:
         nonlocal plan
         plan = None
+        highlight()
         add.configure(state="disabled", text="末尾追加…")
         table.delete(*table.get_children())
         status.set("请核对目标歌单，再点击对比。")
@@ -213,5 +260,11 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     close.pack(side="right")
     add = ttk.Button(actions, text="末尾追加…", command=confirm, state="disabled")
     add.pack(side="right", padx=8)
+    edit = ttk.Button(
+        actions, text="替换或移除…", command=lambda: confirm(True), state="disabled"
+    )
+    if sys.platform == "darwin":
+        edit.pack(side="right", padx=8)
+    table.bind("<<TreeviewSelect>>", highlight)
     Thread(target=work, args=(None,), daemon=True).start()
     poll()
