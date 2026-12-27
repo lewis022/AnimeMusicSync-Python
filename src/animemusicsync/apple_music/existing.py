@@ -189,3 +189,21 @@ def windows_smoke() -> None:
     with sync_playwright() as driver:
         if driver.chromium.name != "chromium":
             raise Stop("浏览器驱动异常")
+        if "--smoke-chrome" in sys.argv:
+            from tempfile import TemporaryDirectory
+
+            with TemporaryDirectory() as temp:
+                context = driver.chromium.launch_persistent_context(
+                    temp,
+                    channel="chrome",
+                    headless=True,
+                    chromium_sandbox=True,
+                    offline=True,
+                )
+                try:
+                    page = context.new_page()
+                    page.set_content("<title>登录组件测试</title>")
+                    if page.title() != "登录组件测试":
+                        raise Stop("Chrome 本地页面异常")
+                finally:
+                    context.close()

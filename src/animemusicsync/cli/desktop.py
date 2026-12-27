@@ -235,9 +235,28 @@ def main() -> None:
             ):
                 raise RuntimeError("创建歌单入口状态错误")
         if sys.platform == "win32":
+            from tempfile import TemporaryDirectory
+            from zipfile import ZipFile
+
             from animemusicsync.apple_music.existing import windows_smoke
+            from animemusicsync.export.preview import Preview
+            from animemusicsync.export.workbook import publish
 
             windows_smoke()
+            with TemporaryDirectory() as temp:
+                sample = Path(temp) / "测试.xlsx"
+                publish(
+                    sample,
+                    Preview(
+                        "2021-spring", {"概览": [["项目", "数量"], ["测试", "1"]]}, {}
+                    ),
+                )
+                with ZipFile(sample) as archive:
+                    if (
+                        archive.testzip()
+                        or "xl/worksheets/sheet1.xml" not in archive.namelist()
+                    ):
+                        raise RuntimeError("Windows 导出失败")
             if (
                 LOGIN not in choices()
                 or LOCAL in choices()

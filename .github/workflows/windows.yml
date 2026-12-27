@@ -24,7 +24,7 @@ jobs:
         run: uv run check.py
       - name: Build single Windows executable
         run: uv run packaging/build.py --release
-      - name: Run packaged desktop twice without an Apple account
+      - name: Test EXE twice with offline Chrome, menus and Excel
         timeout-minutes: 4
         run: |
           $dir = Join-Path $env:RUNNER_TEMP '新电脑 测试'
@@ -33,7 +33,7 @@ jobs:
           Copy-Item .cache/py08/dist/AnimeMusicSync.exe $exe
           $env:LOCALAPPDATA = Join-Path $dir 'Local'
           foreach ($i in 1..2) {
-            $p = Start-Process -FilePath $exe -WorkingDirectory $dir -ArgumentList '--smoke' -PassThru -Wait
+            $p = Start-Process -FilePath $exe -WorkingDirectory $dir -ArgumentList '--smoke','--smoke-chrome' -PassThru -Wait
             if ($p.ExitCode -ne 0) { throw "Desktop smoke failed ($($p.ExitCode))" }
           }
           if (!(Test-Path "$env:LOCALAPPDATA/AnimeMusicSync/PY02")) { throw 'Missing private app directory' }
