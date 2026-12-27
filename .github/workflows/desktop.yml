@@ -1,34 +1,63 @@
-name: Desktop preview
+name: macOS DMG
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/**", "tests/**", "packaging/**", "check.py", "pyproject.toml", "LICENSE", ".github/workflows/desktop.yml"]
   pull_request:
-    paths:
-      - "src/**"
-      - "tests/**"
-      - "packaging/**"
-      - ".github/workflows/desktop.yml"
+    paths: ["src/**", "tests/**", "packaging/**", "check.py", "pyproject.toml", "LICENSE", ".github/workflows/desktop.yml"]
 permissions:
   contents: read
 jobs:
   mac:
     runs-on: macos-15
-    timeout-minutes: 25
+    timeout-minutes: 20
+    env:
+      UV_PYTHON: "3.12"
+      UV_MANAGED_PYTHON: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v6
-      - name: Offline checks after dependency resolution
-        run: uv run --python 3.12 check.py
-      - name: Build local preview
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: false
+      - name: Check code and run offline tests
+        run: |
+          test "$(uname -m)" = arm64
+          uv run check.py
+      - name: Build Apple silicon app and disk image
         run: |
           uv run packaging/build.py --release
           bash packaging/dmg.sh
+      - name: Verify DMG and launch twice from a read-only mount
+        timeout-minutes: 4
+        run: |
           cd .cache/py08
           shasum -a 256 -c SHA256SUMS
-      - uses: actions/upload-artifact@v4
+          cat SHA256SUMS
+          root=$(mktemp -d "$RUNNER_TEMP/ams.XXXXXX")
+          mount="$root/磁盘 映像"
+          mkdir "$mount" "$root/home"
+          hdiutil attach AnimeMusicSync-macOS-arm64.dmg -readonly -nobrowse -mountpoint "$mount"
+          trap 'hdiutil detach "$mount" -quiet' EXIT
+          app="$mount/AnimeMusicSync.app"
+          codesign --verify --deep --strict "$app"
+          test -s "$mount/使用说明.md"
+          test -s "$mount/LICENSE"
+          test "$(readlink "$mount/Applications")" = /Applications
+          bin="$app/Contents/MacOS/AnimeMusicSync"
+          lipo -verify_arch arm64 "$bin"
+          for i in 1 2; do
+            env -i HOME="$root/home" PATH=/usr/bin:/bin LANG=en_US.UTF-8 "$bin" --smoke
+            test -d "$root/home/Library/Application Support/AnimeMusicSync/PY02"
+            echo "Desktop smoke $i passed"
+          done
+      - uses: actions/upload-artifact@v7
         with:
-          name: mac-preview
+          name: AnimeMusicSync-macOS-arm64
           path: |
-            .cache/py08/*.dmg
+            .cache/py08/AnimeMusicSync-macOS-arm64.dmg
             .cache/py08/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 7
