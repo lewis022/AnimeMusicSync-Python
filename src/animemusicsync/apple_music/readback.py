@@ -31,19 +31,11 @@ def _get(path: str, headers: dict[str, str]) -> dict[str, object]:
     raise Stop("歌单响应异常")
 
 
-def compare(
-    playlist: str,
-    name: str,
-    expected: list[str],
-    fetch: Callable[[str], dict[str, object]],
-) -> dict[str, int | bool]:
-    if (
-        not re.fullmatch(r"p\.[A-Za-z0-9_-]+", playlist)
-        or not name
-        or not expected
-        or not all(re.fullmatch("[0-9]+", i) for i in expected)
-    ):
-        raise Stop("目标或曲目清单无效")
+def snapshot(
+    playlist: str, fetch: Callable[[str], dict[str, object]]
+) -> tuple[str, list[str], int]:
+    if not re.fullmatch(r"p\.[A-Za-z0-9_-]+", playlist):
+        raise Stop("目标歌单编号无效")
     base = "/v1/me/library/playlists/" + playlist
     rows = fetch(base)["data"]
     if (
@@ -53,7 +45,9 @@ def compare(
         or rows[0]["id"] != playlist
     ):
         raise Stop("目标歌单不符")
-    same_name = rows[0]["attributes"]["name"] == name
+    title = rows[0]["attributes"]["name"]
+    if not isinstance(title, str) or not title:
+        raise Stop("歌单名称无效")
     tracks = base + "/tracks"
     ids: list[str] = []
     pages = 0
@@ -84,8 +78,20 @@ def compare(
             or parse_qs(url.query).get("offset") != [str(len(ids))]
         ):
             raise Stop("分页目标或偏移异常")
+    return title, ids, pages
+
+
+def compare(
+    playlist: str,
+    name: str,
+    expected: list[str],
+    fetch: Callable[[str], dict[str, object]],
+) -> dict[str, int | bool]:
+    if not name or not expected or not all(re.fullmatch("[0-9]+", i) for i in expected):
+        raise Stop("目标或曲目清单无效")
+    title, ids, pages = snapshot(playlist, fetch)
     return dict(
-        name_matches=same_name,
+        name_matches=title == name,
         pages=pages,
         count=len(ids),
         duplicates=len(ids) - len(set(ids)),

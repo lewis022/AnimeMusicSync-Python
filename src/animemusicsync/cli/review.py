@@ -9,6 +9,7 @@ from tkinter import BooleanVar, StringVar, filedialog, ttk
 
 from animemusicsync.apple_music.existing import app_data
 from animemusicsync.apple_music.session import Stop
+from animemusicsync.cli.difference import show_difference
 from animemusicsync.cli.playlist import show
 from animemusicsync.cli.seasonal import prepare
 from animemusicsync.export.preview import Preview, load_preview
@@ -81,7 +82,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         preview = None
         for child in tabs.winfo_children():
             child.destroy()
-        for widget in (year, month, generate, folder, excel, diagnose, create):
+        for widget in (year, month, generate, folder, excel, diagnose, create, diff):
             widget.configure(state="disabled")
         log.set("")
         summary.set(f"{year.get()} 年 {month.get()} 月   ·   正在准备季度预览")
@@ -99,6 +100,14 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
             show(frame, preview) if preview and preview.recordings else None
         ),
     )
+    diff = ttk.Button(
+        bar,
+        text="对比已有歌单…",
+        state="disabled",
+        command=lambda: (
+            show_difference(frame, preview) if preview and preview.recordings else None
+        ),
+    )
     for item in (
         year,
         ttk.Label(bar, text="年"),
@@ -106,6 +115,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         ttk.Label(bar, text="月"),
         generate,
         create,
+        diff,
     ):
         item.pack(side="left", padx=3)
     tools = ttk.Frame(frame)
@@ -125,7 +135,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         preview = None
         log.set("")
         summary.set("季度报告   ·   预览后可创建歌单")
-        for b in (excel, diagnose, create):
+        for b in (excel, diagnose, create, diff):
             b.configure(state="disabled")
         try:
             preview = load_preview(path)
@@ -136,6 +146,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
             b.configure(state="normal")
         if preview.recordings:
             create.configure(state="normal")
+            diff.configure(state="normal")
         c = preview.counts
         summary.set(
             f"{preview.period}   ·   国区预览     {c['预选涉及动画']} 部预选动画   /   {c['去重录音']} 个录音   /   {c['预选']} 条预选用途"
@@ -214,6 +225,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
                     b.configure(state="normal")
                 if preview and preview.recordings:
                     create.configure(state="normal")
+                    diff.configure(state="normal")
                 stop.configure(state="disabled")
                 return
             stages.append(text)
@@ -239,6 +251,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         for b in (folder, excel, diagnose, generate):
             b.configure(state="disabled")
         create.configure(state="disabled")
+        diff.configure(state="disabled")
         stop.configure(state="normal")
         cancel.clear()
         stages.clear()
