@@ -4,7 +4,7 @@
 
 ## 开始使用
 
-- **Windows x64 测试版**　从 GitHub Releases 的 Windows 预发布页下载 `AnimeMusicSync-Windows-x64.exe`，核对 SHA-256 后双击运行。首次启动需要解包，请稍候。无需安装 Python、Git 或 Excel。在线登录需要安装 Google Chrome。此文件没有 Windows Authenticode 签名，可能触发 SmartScreen 提示。请保留系统安全保护。
+- **Windows x64 测试版**　下载 Windows x64 目录版 ZIP 后选“全部解压”，打开解压后的文件夹，双击 `AnimeMusicSync-Windows-x64.exe`。请保留其旁边的 `_internal` 目录，移动程序时移动整个文件夹。此版本启动时无需解包。临时目录不可写时程序会尝试当前用户的可写目录，仅对本进程及子进程生效。无需安装 Python、Git 或 Excel。在线登录需要安装 Google Chrome。此文件没有 Windows Authenticode 签名，可能触发 SmartScreen 提示。请保留系统安全保护。
 - **Mac**　打开磁盘映像，把 AnimeMusicSync 拖入“应用程序”。运行前请先核对随附的 SHA-256 和签名。此测试构建使用本地临时签名，未获 Apple Developer ID 签名或公证。macOS 可能阻止启动，请勿关闭系统安全保护。
 1. 进入“账号管理”，用专用 Chrome 窗口登录已订阅 Apple Music 的国区账号。仅在苹果页面完成登录和双重认证。成功后窗口会关闭，程序会核对地区。在线匹配需要已安装 Google Chrome。打开报告和导出无需登录。
 2. 进入“季度预览”，选择年份和 1、4、7、10 月，点击“生成季度预览”。首次查询可能需要十几分钟或更长时间。运行期间请保持程序打开，不要同时切换账号或开启多个副本。
@@ -48,6 +48,6 @@ Windows 测试功能使用本应用登录时的专用 Chrome 窗口。请勿在�
 
 ## 从源码构建
 
-开发者在本目录安装 uv 后运行 `uv run check.py` 和 `uv run packaging/build.py --release`。Windows x64 构建会生成 `.cache/py08/dist/AnimeMusicSync.exe`。GitHub Actions 的 Windows EXE 工作流会自动测试并上传构建附件。在 Mac 用 `.cache/py08/dist/AnimeMusicSync.app/Contents/MacOS/AnimeMusicSync --smoke` 检查窗口和账号菜单。离线测试不接入真实账号，工作区专属验收数据不随源码包分发。
+开发者在本目录安装 uv 后运行 `uv run check.py` 和 `uv run packaging/build.py --release`。Windows x64 构建会生成 `.cache/py08/dist/AnimeMusicSync/AnimeMusicSync.exe`。GitHub Actions 的 Windows EXE 工作流会自动测试并上传构建附件。在 Mac 用 `.cache/py08/dist/AnimeMusicSync.app/Contents/MacOS/AnimeMusicSync --smoke` 检查窗口和账号菜单。离线测试不接入真实账号，工作区专属验收数据不随源码包分发。
 
 项目使用 MIT 许可。依赖许可见应用包 Contents/Resources/licenses，Playwright 与 Node 附带的声明保留在原路径。GitHub Verified 标识适用于签名提交或标签，磁盘映像需另行核验文件签名。

@@ -50,7 +50,7 @@ subprocess.run(
         "PyInstaller",
         "--noconfirm",
         "--windowed",
-        "--onefile" if sys.platform == "win32" else "--onedir",
+        "--onedir",
         "--name",
         "AnimeMusicSync",
         *more,

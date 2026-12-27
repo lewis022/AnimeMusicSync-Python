@@ -65,6 +65,17 @@ def perform(choice: str) -> str:
 
 
 def main() -> None:
+    if sys.platform == "win32":
+        from animemusicsync.cli.windows_temp import configure_temp
+
+        try:
+            configure_temp(Path(os.environ.get("LOCALAPPDATA", "")))
+        except OSError:
+            messagebox.showerror(
+                "AnimeMusicSync",
+                "无法创建临时文件。请检查系统盘空间和当前用户对本地应用数据目录的写入权限。",
+            )
+            raise SystemExit(2) from None
     if sys.platform in ("darwin", "win32"):
         isolate_desktop(Path.home())
         if "--provider-login" in sys.argv:
