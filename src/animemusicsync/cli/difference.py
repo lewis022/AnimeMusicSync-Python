@@ -1,19 +1,26 @@
-"""Read-only desktop comparison, independent of playlist creation."""
+"""Read-only comparison followed by an optional, separately approved append."""
 
 from collections import Counter
 from queue import Empty, Queue
 from threading import Thread
-from tkinter import StringVar, Toplevel, ttk
+from tkinter import StringVar, Toplevel, messagebox, ttk
 
+from animemusicsync.apple_music.append import (
+    AppendPlan,
+    append_once,
+    can_append,
+    verify_pending,
+)
 from animemusicsync.apple_music.delivery import Target
 from animemusicsync.apple_music.difference import Difference, choices, inspect_playlist
+from animemusicsync.apple_music.existing import app_data
 from animemusicsync.apple_music.session import Stop
 from animemusicsync.export.preview import Preview
 
 
 def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     dialog = Toplevel(frame)
-    dialog.title("对比已有歌单 · 只读")
+    dialog.title("对比已有歌单")
     dialog.transient(frame.winfo_toplevel())
     dialog.grab_set()
     panel = ttk.Frame(dialog, padding=14)
@@ -47,23 +54,39 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     hs.grid(row=1, column=0, sticky="ew")
     ttk.Label(
         panel,
-        text="只读对比。追加位按保留原单、末尾补歌计算。仅原单有的歌曲可能是手动添加的。",
+        text="仅允许纯新增。原曲须保持预览相对顺序或符合上次已核验的追加结果。不会删除、替换或重排。",
     ).pack(anchor="w", pady=8)
     session = ""
     targets: tuple[Target, ...] = ()
     events: Queue[str | Difference | tuple[str, tuple[Target, ...]]] = Queue()
 
+    plan: AppendPlan | None = None
+    writing = False
+
     def render(diff: Difference) -> None:
+        nonlocal plan
+        try:
+            eligible = can_append(
+                app_data() / "Appends", targets[selector.current()], diff
+            )
+        except (OSError, ValueError, KeyError, TypeError):
+            status.set("本机追加记录异常，请先核对歌单。")
+            return
+        if eligible:
+            plan = AppendPlan(session, targets[selector.current()], diff)
+            add.configure(text=f"末尾追加 {len(diff.additions)} 首…", state="normal")
         totals = Counter(c.label for c in diff.changes)
-        desc = "  ·  ".join(f"{k} {v}" for k, v in totals.items()) or "曲目相同"
-        order = "共同录音顺序改变" if diff.reordered else "共同录音顺序不变"
+        desc = (
+            "  ·  ".join(f"{k} {v}" for k, v in totals.items()) or "曲目已齐，无需追加"
+        )
+        order = "歌单与预览顺序不同" if diff.reordered else "共同录音顺序不变"
         status.set(f"原单 {len(diff.old)} 首  ·  {desc}  ·  {order}")
         n = len(diff.old)
         for c in diff.changes:
             track = diff.new[c.after - 1] if c.after else diff.old[(c.before or 1) - 1]
             if c.label == "新增":
                 n += 1
-            pos = n if c.label == "新增" and diff.append_only else ""
+            pos = n if c.label == "新增" and eligible else ""
             table.insert(
                 "",
                 "end",
@@ -80,6 +103,8 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
 
     def work(target: Target | None) -> None:
         try:
+            if target is not None:
+                verify_pending(app_data() / "Appends", session, target)
             events.put(
                 choices()
                 if target is None
@@ -90,8 +115,45 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
         except Exception:
             events.put("无法完整读取歌单或目录，请检查登录和网络。")
 
+    def submit(approved: AppendPlan) -> None:
+        try:
+            count = append_once(app_data() / "Appends", approved, confirmed=True)
+            events.put(f"已回读 {count} 首，原曲和末尾新增曲序均已核实。")
+        except Stop as exc:
+            events.put(str(exc))
+        except Exception:
+            events.put("追加结果未核实，请只读对比，禁止重发。")
+
+    def confirm() -> None:
+        nonlocal writing
+        approved = plan
+        if (
+            writing
+            or approved is None
+            or selector.current() < 0
+            or approved.target != targets[selector.current()]
+        ):
+            return
+        n = len(approved.diff.old)
+        m = len(approved.diff.additions)
+        if not messagebox.askyesno(
+            "确认末尾追加",
+            f"{approved.target.name}\n{approved.target.id}\n\n保留原有 {n} 首，按表中追加位写入第 {n + 1} 至 {n + m} 首。\n仅更新这张歌单，不删除、替换或重新排序。\n\n确认追加这 {m} 首吗？",
+            default=messagebox.NO,
+            parent=dialog,
+        ):
+            return
+        writing = True
+        reset()
+        close.configure(state="disabled")
+        compare.configure(state="disabled")
+        selector.configure(state="disabled")
+        status.set("正在复查账号和原曲序，追加后会逐首核对…")
+        Thread(target=submit, args=(approved,), daemon=True).start()
+        poll()
+
     def poll() -> None:
-        nonlocal session, targets
+        nonlocal session, targets, writing
         if not dialog.winfo_exists():
             return
         try:
@@ -99,6 +161,8 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
         except Empty:
             dialog.after(100, poll)
             return
+        writing = False
+        close.configure(state="normal")
         if isinstance(value, str):
             status.set(value)
         elif isinstance(value, Difference):
@@ -116,6 +180,9 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
             compare.configure(state="normal" if selector.current() >= 0 else "disabled")
 
     def reset(*args: object) -> None:
+        nonlocal plan
+        plan = None
+        add.configure(state="disabled", text="末尾追加…")
         table.delete(*table.get_children())
         status.set("请核对目标歌单，再点击对比。")
         compare.configure(state="normal")
@@ -134,6 +201,17 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     selector.bind("<<ComboboxSelected>>", reset)
     compare = ttk.Button(bar, text="只读对比", command=start, state="disabled")
     compare.pack(side="left")
-    ttk.Button(panel, text="关闭", command=dialog.destroy).pack(anchor="e")
+
+    def dismiss() -> None:
+        if not writing:
+            dialog.destroy()
+
+    dialog.protocol("WM_DELETE_WINDOW", dismiss)
+    actions = ttk.Frame(panel)
+    actions.pack(fill="x")
+    close = ttk.Button(actions, text="关闭", command=dismiss)
+    close.pack(side="right")
+    add = ttk.Button(actions, text="末尾追加…", command=confirm, state="disabled")
+    add.pack(side="right", padx=8)
     Thread(target=work, args=(None,), daemon=True).start()
     poll()
