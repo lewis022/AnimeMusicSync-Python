@@ -1,6 +1,5 @@
 """Confirm an immutable list before submitting it from the desktop."""
 
-from pathlib import Path
 from queue import Empty, Queue
 from threading import Thread
 from tkinter import StringVar, Toplevel, messagebox, ttk
@@ -12,12 +11,13 @@ from animemusicsync.apple_music.delivery import (
     destinations,
     location,
 )
+from animemusicsync.apple_music.existing import app_data
 from animemusicsync.apple_music.session import Stop
 from animemusicsync.export.preview import Preview
 
 
 def show(frame: ttk.Frame, preview: Preview) -> None:
-    home = Path.home() / "Library/Application Support/AnimeMusicSync/Deliveries"
+    home = app_data() / "Deliveries"
     dialog = Toplevel(frame)
     dialog.title("创建 Apple Music 歌单")
     dialog.transient(frame.winfo_toplevel())

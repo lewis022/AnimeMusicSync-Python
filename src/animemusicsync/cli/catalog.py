@@ -9,7 +9,7 @@ from functools import partial
 from pathlib import Path
 from time import monotonic
 
-from animemusicsync.apple_music.existing import cn_headers, isolate_mac
+from animemusicsync.apple_music.existing import cn_headers, isolate_desktop
 from animemusicsync.apple_music.session import Stop
 from animemusicsync.cli.quarter import write_table
 from animemusicsync.matching.catalog import (
@@ -53,7 +53,7 @@ def run(
                 pending = [t for t in queue if t not in current][:limit]
                 if pending:
                     if not headers:
-                        isolate_mac(Path.home())
+                        isolate_desktop(Path.home())
                         headers = cn_headers()
 
                     if phase == 2:

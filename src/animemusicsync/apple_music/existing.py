@@ -12,24 +12,43 @@ from animemusicsync.policy import storefront
 from .session import FOLDERS, REGION, Stop, read_id
 
 
-def private_mac_provider() -> None:
+def app_data(home: Path | None = None) -> Path:
+    if sys.platform == "win32":
+        local = Path(os.environ.get("LOCALAPPDATA", ""))
+        if not local.is_absolute():
+            raise Stop("未找到 Windows 本地应用目录")
+        return local / "AnimeMusicSync"
+    return (home or Path.home()) / "Library/Application Support/AnimeMusicSync"
+
+
+def private_provider() -> None:
     """MCP 0.23.0 secret_set otherwise deletes shared keychain entries on Mac."""
     from applemusic_mcp import auth
 
-    base = Path.home() / "Library" / "Application Support" / "AnimeMusicSync" / "PY02"
+    base = app_data() / "PY02"
     if (
-        sys.platform != "darwin"
+        sys.platform not in ("darwin", "win32")
         or base.resolve() != base
         or auth.get_config_dir().resolve() != base / ".config" / "applemusic-mcp"
         or not hasattr(auth, "_keyring")
     ):
-        raise Stop("未确认 Mac 专用授权目录，已停止")
-    auth._keyring = None
+        raise Stop("未确认专用授权目录，已停止")
+    if sys.platform == "win32":
+        from animemusicsync.storage.vault import system_backend
+
+        if auth._keyring is None or not hasattr(auth, "_KEYRING_SERVICE"):
+            raise Stop("Windows 凭据管理器不可用")
+        auth._KEYRING_SERVICE = "org.animemusicsync.desktop.mcp"
+        auth._keyring.set_keyring(system_backend("win32"))
+    else:
+        auth._keyring = None
 
 
 def cn_headers(fetch: Callable[[str, dict[str, str]], str] = read_id) -> dict[str, str]:
-    if sys.platform == "darwin" and os.environ.get("APPLEMUSIC_MCP_HOME"):
-        private_mac_provider()
+    if sys.platform == "win32" or (
+        sys.platform == "darwin" and os.environ.get("APPLEMUSIC_MCP_HOME")
+    ):
+        private_provider()
     from applemusic_mcp.auth import has_user_token
     from applemusic_mcp.server import get_headers
 
@@ -68,17 +87,19 @@ def local_folders() -> str:
     return "Music 本地目录可读。未核验云端账号和地区。"
 
 
-def isolate_mac(home: Path) -> Path:
+def isolate_desktop(home: Path) -> Path:
     """Select only app-local storage before importing the provider."""
-    if sys.platform != "darwin" or "applemusic_mcp" in sys.modules:
-        raise Stop("无法保证登录隔离，请重新启动 Mac 程序")
-    parent = home / "Library" / "Application Support"
+    if sys.platform not in ("darwin", "win32") or "applemusic_mcp" in sys.modules:
+        raise Stop("无法保证登录隔离，请重新启动程序")
+    parent = app_data(home).parent
     folder = parent / "AnimeMusicSync" / "PY02"
     if folder.resolve() != parent.resolve() / "AnimeMusicSync" / "PY02":
         raise Stop("专用目录不能指向其他位置")
     folder.mkdir(parents=True, exist_ok=True, mode=0o700)
-    folder.chmod(0o700)
+    if os.name == "posix":
+        folder.chmod(0o700)
     for key in (
+        "APPLEMUSIC_NO_KEYRING",
         "APPLEMUSIC_USER_TOKEN",
         "APPLEMUSIC_CONFIG_DIR",
         "APPLEMUSIC_CACHE_DIR",
@@ -90,11 +111,18 @@ def isolate_mac(home: Path) -> Path:
     return folder
 
 
-def login_mac() -> str:
+def login_desktop() -> str:
     """Use the packaged provider's interactive login in a dedicated process."""
-    if sys.platform != "darwin" or not getattr(sys, "frozen", False):
-        raise Stop("请使用 Mac 独立程序")
-    if not Path("/Applications/Google Chrome.app").is_dir():
+    if sys.platform not in ("darwin", "win32") or not getattr(sys, "frozen", False):
+        raise Stop("请使用独立程序")
+    if sys.platform == "win32":
+        if not any(
+            (Path(os.environ[key]) / "Google/Chrome/Application/chrome.exe").is_file()
+            for key in ("PROGRAMFILES", "PROGRAMFILES(X86)", "LOCALAPPDATA")
+            if os.environ.get(key)
+        ):
+            raise Stop("请先安装 Google Chrome，再登录 Apple Music")
+    elif not Path("/Applications/Google Chrome.app").is_dir():
         raise Stop("本机未找到 Chrome，未启动登录")
     result = subprocess.run(
         [sys.executable, "--provider-login"],
@@ -109,22 +137,23 @@ def login_mac() -> str:
 
 
 def provider_login() -> int:
-    private_mac_provider()
+    private_provider()
     from applemusic_mcp import browser, cli
 
     browser.BROWSE_URL = "https://music.apple.com/cn/browse"
     return int(cli.cmd_login(argparse.Namespace(chrome=True, safari=False, dev=False)))
 
 
-def logout_mac() -> str:
-    """Called only after explicit confirmation in the isolated Mac menu."""
+def logout_desktop() -> str:
+    """Called only after explicit confirmation in the isolated desktop menu."""
+    private_provider()
     from applemusic_mcp import auth, browser, cli, paths
 
-    base = Path.home() / "Library" / "Application Support" / "AnimeMusicSync" / "PY02"
+    base = app_data() / "PY02"
     profile = base / ".applemusic-mcp" / "chrome"
     config = base / ".config" / "applemusic-mcp"
     if (
-        sys.platform != "darwin"
+        sys.platform not in ("darwin", "win32")
         or base.resolve() != base
         or paths.config_dir().resolve() != config
         or auth.get_config_dir().resolve() != config
@@ -141,3 +170,22 @@ def logout_mac() -> str:
     ):
         raise Stop("无法确认退出，未启动其他账号登录")
     return "本应用的登录已清除，Apple Music 歌单未改动。"
+
+
+def windows_smoke() -> None:
+    """Exercise the frozen browser driver without opening Apple Music."""
+    private_provider()
+    from applemusic_mcp import auth, browser, cli, server
+    from playwright.sync_api import sync_playwright  # type: ignore[import-not-found]
+
+    if (
+        not callable(cli.cmd_login)
+        or not callable(server.get_headers)
+        or browser.PROFILE_DIR.resolve() != app_data() / "PY02/.applemusic-mcp/chrome"
+        or not auth._keyring_ok()
+        or auth._KEYRING_SERVICE == "applemusic-mcp"
+    ):
+        raise Stop("Windows 登录组件未隔离")
+    with sync_playwright() as driver:
+        if driver.chromium.name != "chromium":
+            raise Stop("浏览器驱动异常")

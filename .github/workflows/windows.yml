@@ -1,0 +1,48 @@
+name: Windows EXE
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, windows-preview]
+    paths: ["src/**", "tests/**", "packaging/**", "check.py", "pyproject.toml", ".github/workflows/windows.yml"]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+      UV_PYTHON: "3.12"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: false
+      - name: Check code and run offline tests
+        run: uv run check.py
+      - name: Build single Windows executable
+        run: uv run packaging/build.py --release
+      - name: Run packaged desktop twice without an Apple account
+        timeout-minutes: 4
+        run: |
+          $dir = Join-Path $env:RUNNER_TEMP '新电脑 测试'
+          New-Item -Type Directory -Path $dir | Out-Null
+          $exe = Join-Path $dir 'AnimeMusicSync-Windows-x64.exe'
+          Copy-Item .cache/py08/dist/AnimeMusicSync.exe $exe
+          $env:LOCALAPPDATA = Join-Path $dir 'Local'
+          foreach ($i in 1..2) {
+            $p = Start-Process -FilePath $exe -WorkingDirectory $dir -ArgumentList '--smoke' -PassThru -Wait
+            if ($p.ExitCode -ne 0) { throw "Desktop smoke failed ($($p.ExitCode))" }
+          }
+          if (!(Test-Path "$env:LOCALAPPDATA/AnimeMusicSync/PY02")) { throw 'Missing private app directory' }
+          $hash = (Get-FileHash $exe -Algorithm SHA256).Hash.ToLower()
+          Write-Output "$hash  AnimeMusicSync-Windows-x64.exe"
+          Copy-Item $exe .cache/py08/
+      - uses: actions/upload-artifact@v7
+        with:
+          name: AnimeMusicSync-Windows-x64
+          path: .cache/py08/AnimeMusicSync-Windows-x64.exe
+          if-no-files-found: error
+          retention-days: 7

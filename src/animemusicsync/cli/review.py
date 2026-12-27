@@ -7,6 +7,7 @@ from queue import Empty, Queue
 from threading import Event, Thread
 from tkinter import BooleanVar, StringVar, filedialog, ttk
 
+from animemusicsync.apple_music.existing import app_data
 from animemusicsync.apple_music.session import Stop
 from animemusicsync.cli.playlist import show
 from animemusicsync.cli.seasonal import prepare
@@ -26,7 +27,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         anchor="w", pady=8
     )
     bar = ttk.Frame(frame)
-    if sys.platform == "darwin":
+    if sys.platform in ("darwin", "win32"):
         bar.pack(fill="x", pady=4)
     now = date.today()
     year = ttk.Combobox(
@@ -41,7 +42,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
     fetch_events: Queue[tuple[bool, str, Path | None]] = Queue()
 
     def worker(y: int, m: int) -> None:
-        home = Path.home() / "Library/Application Support/AnimeMusicSync/Seasons"
+        home = app_data() / "Seasons"
         try:
             path = prepare(
                 home, y, m, lambda text: fetch_events.put((False, text, None))

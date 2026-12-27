@@ -9,10 +9,10 @@ from tkinter import Tk, messagebox, ttk
 from animemusicsync.apple_music.browser import authorize
 from animemusicsync.apple_music.existing import (
     check_existing,
-    isolate_mac,
+    isolate_desktop,
     local_folders,
-    login_mac,
-    logout_mac,
+    login_desktop,
+    logout_desktop,
     provider_login,
 )
 from animemusicsync.apple_music.session import Accounts, Stop
@@ -34,18 +34,18 @@ LOCAL = "检查 Mac 音乐本地目录"
 
 
 def choices() -> tuple[str, ...]:
-    options = (
-        (LOGIN, MCP, SWITCH, LOGOUT, LOCAL) if sys.platform == "darwin" else (MCP,)
+    options = (LOGIN, MCP, SWITCH, LOGOUT) + (
+        (LOCAL,) if sys.platform == "darwin" else ()
     )
     return options + (OPTIONS if os.getenv("ANIMEMUSICSYNC_DEVELOPER_TOKEN") else ())
 
 
 def perform(choice: str) -> str:
     if choice in (SWITCH, LOGOUT):
-        result = logout_mac()
-        return login_mac() if choice == SWITCH else result
+        result = logout_desktop()
+        return login_desktop() if choice == SWITCH else result
     if choice == LOGIN:
-        return login_mac()
+        return login_desktop()
     if choice == MCP:
         return check_existing()
     if choice == LOCAL and sys.platform == "darwin":
@@ -65,8 +65,8 @@ def perform(choice: str) -> str:
 
 
 def main() -> None:
-    if sys.platform == "darwin":
-        isolate_mac(Path.home())
+    if sys.platform in ("darwin", "win32"):
+        isolate_desktop(Path.home())
         if "--provider-login" in sys.argv:
             raise SystemExit(provider_login())
     if sys.argv[1:2] == ["--verify-playlist"] and len(sys.argv) == 3:
@@ -226,7 +226,7 @@ def main() -> None:
                 for w in review.winfo_children()
             ):
                 raise RuntimeError("预览未加载")
-            if sys.platform == "darwin" and not any(
+            if not any(
                 isinstance(b, ttk.Button)
                 and b.cget("text") == "创建 Apple Music 歌单…"
                 and ("disabled" not in b.state()) == bool(load_preview(root).recordings)
@@ -234,6 +234,22 @@ def main() -> None:
                 for b in row.winfo_children()
             ):
                 raise RuntimeError("创建歌单入口状态错误")
+        if sys.platform == "win32":
+            from animemusicsync.apple_music.existing import windows_smoke
+
+            windows_smoke()
+            if (
+                LOGIN not in choices()
+                or LOCAL in choices()
+                or not any(
+                    isinstance(b, ttk.Button)
+                    and b.cget("text") == "创建 Apple Music 歌单…"
+                    and row.winfo_ismapped()
+                    for row in review.winfo_children()
+                    for b in row.winfo_children()
+                )
+            ):
+                raise RuntimeError("Windows 菜单异常")
         SystemVault()
         if not window.winfo_ismapped() or len(buttons) != len(choices()):
             raise RuntimeError("菜单启动失败")
@@ -247,7 +263,7 @@ def main() -> None:
         window.after(200, close_window)
     if "--verify-menu" in sys.argv:
         window.after(200, buttons[choices().index(MCP)].invoke)
-    if "--first-login" in sys.argv and sys.platform == "darwin":
+    if "--first-login" in sys.argv and sys.platform in ("darwin", "win32"):
         window.after(250, partial(start, LOGIN))
     window.mainloop()
 

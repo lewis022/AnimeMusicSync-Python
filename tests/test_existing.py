@@ -12,6 +12,7 @@ from animemusicsync.apple_music.session import FOLDERS, REGION, ROOT, Stop
 class ExistingTests(unittest.TestCase):
     def setUp(self) -> None:
         self.auth = Mock()
+        self.enterContext(patch("animemusicsync.apple_music.existing.private_provider"))
         self.server = Mock()
         self.headers = {"test": "dummy"}
         self.server.get_headers.return_value = self.headers
@@ -108,7 +109,7 @@ class MacIsolationTests(unittest.TestCase):
         import os
         from tempfile import TemporaryDirectory
 
-        from animemusicsync.apple_music.existing import isolate_mac
+        from animemusicsync.apple_music.existing import isolate_desktop
 
         keys = [
             "APPLEMUSIC_USER_TOKEN",
@@ -124,28 +125,29 @@ class MacIsolationTests(unittest.TestCase):
                 os.environ, dict.fromkeys(keys + ["APPLEMUSIC_MCP_HOME"], "old")
             ),
         ):
-            target = isolate_mac(Path(tmp))
+            target = isolate_desktop(Path(tmp))
             self.assertEqual(os.environ["APPLEMUSIC_MCP_HOME"], str(target))
-            self.assertEqual(target.stat().st_mode & 0o777, 0o700)
+            if os.name == "posix":
+                self.assertEqual(target.stat().st_mode & 0o777, 0o700)
             self.assertFalse(set(keys) & os.environ.keys())
             self.assertEqual(list(target.iterdir()), [])
 
     def test_fail_closed_if_provider_already_loaded(self) -> None:
-        from animemusicsync.apple_music.existing import isolate_mac
+        from animemusicsync.apple_music.existing import isolate_desktop
 
         with (
             patch.object(sys, "platform", "darwin"),
             patch.dict(sys.modules, {"applemusic_mcp": Mock()}),
             self.assertRaises(Stop),
         ):
-            isolate_mac(Path.home())
+            isolate_desktop(Path.home())
 
 
 class LogoutTests(unittest.TestCase):
     def test_logout_requires_isolated_paths_and_verification(self) -> None:
         from tempfile import TemporaryDirectory
 
-        from animemusicsync.apple_music.existing import logout_mac
+        from animemusicsync.apple_music.existing import logout_desktop
 
         provider = Mock()
         with (
@@ -166,15 +168,15 @@ class LogoutTests(unittest.TestCase):
             provider.paths.config_dir.return_value = config
             provider.browser.PROFILE_DIR = Path(temp).resolve() / "wrong"
             with self.assertRaises(Stop):
-                logout_mac()
+                logout_desktop()
             provider.cli.cmd_logout.assert_not_called()
             provider.browser.PROFILE_DIR = base / ".applemusic-mcp" / "chrome"
             provider.cli.cmd_logout.return_value = 0
             provider.auth.has_user_token.return_value = True
             with self.assertRaises(Stop):
-                logout_mac()
+                logout_desktop()
             provider.auth.has_user_token.return_value = False
-            self.assertIn("已清除", logout_mac())
+            self.assertIn("已清除", logout_desktop())
 
     def test_login_never_cleans_shared_keychain(self) -> None:
         from tempfile import TemporaryDirectory
@@ -197,3 +199,59 @@ class LogoutTests(unittest.TestCase):
             provider.cli.cmd_login.return_value = 0
             self.assertEqual(provider_login(), 0)
             self.assertIsNone(provider.auth._keyring)
+
+
+class WindowsTests(unittest.TestCase):
+    def test_windows_isolated(self) -> None:
+        import os
+        from tempfile import TemporaryDirectory
+
+        from animemusicsync.apple_music.existing import (
+            isolate_desktop,
+            private_provider,
+        )
+        from animemusicsync.cli.desktop import LOCAL, LOGIN, LOGOUT, SWITCH, choices
+
+        with (
+            TemporaryDirectory() as tmp,
+            patch.object(sys, "platform", "win32"),
+            patch.dict(
+                os.environ,
+                LOCALAPPDATA=str(Path(tmp).resolve()),
+                APPLEMUSIC_NO_KEYRING="1",
+                APPLEMUSIC_CONFIG_DIR="shared",
+            ),
+        ):
+            folder = isolate_desktop(Path.home())
+            self.assertEqual(folder, Path(tmp).resolve() / "AnimeMusicSync/PY02")
+            self.assertNotIn("APPLEMUSIC_CONFIG_DIR", os.environ)
+            self.assertNotIn("APPLEMUSIC_NO_KEYRING", os.environ)
+            self.assertNotIn(LOCAL, choices())
+            self.assertTrue({LOGIN, LOGOUT, SWITCH}.issubset(choices()))
+            provider = Mock()
+            provider.auth.get_config_dir.return_value = (
+                folder / ".config/applemusic-mcp"
+            )
+            with (
+                patch.dict(sys.modules, {"applemusic_mcp": provider}),
+                patch("animemusicsync.storage.vault.system_backend") as backend,
+            ):
+                private_provider()
+                self.assertEqual(
+                    provider.auth._KEYRING_SERVICE, "org.animemusicsync.desktop.mcp"
+                )
+                provider.auth._keyring.set_keyring.assert_called_once_with(
+                    backend.return_value
+                )
+
+    def test_no_relative_home(self) -> None:
+        import os
+
+        from animemusicsync.apple_music.existing import app_data
+
+        with (
+            patch.object(sys, "platform", "win32"),
+            patch.dict(os.environ, LOCALAPPDATA="relative"),
+            self.assertRaises(Stop),
+        ):
+            app_data()

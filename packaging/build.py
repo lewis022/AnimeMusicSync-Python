@@ -36,6 +36,8 @@ for suffix in ("", "-review", "-catalog"):
             str(app / "tests/fixtures" / f"2021-spring{suffix}.json") + ":rules",
         ]
     )
+if sys.platform == "win32":
+    more.extend(["--hidden-import", "win32ctypes.pywin32.win32cred"])
 if sys.platform == "darwin":
     more.extend(["--osx-bundle-identifier", "io.github.lewis022.AnimeMusicSync"])
 subprocess.run(
@@ -45,7 +47,7 @@ subprocess.run(
         "PyInstaller",
         "--noconfirm",
         "--windowed",
-        "--onedir",
+        "--onefile" if sys.platform == "win32" else "--onedir",
         "--name",
         "AnimeMusicSync",
         *more,

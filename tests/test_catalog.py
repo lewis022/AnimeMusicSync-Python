@@ -161,7 +161,7 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(saved(db), {"a": []})
         uses = [dict(USE, term=t) for t in ("a", "b", "c")]
         with (
-            patch("animemusicsync.cli.catalog.isolate_mac"),
+            patch("animemusicsync.cli.catalog.isolate_desktop"),
             patch(
                 "animemusicsync.cli.catalog.cn_headers", return_value={"dummy": "dummy"}
             ),
@@ -176,7 +176,7 @@ class QueueTests(unittest.TestCase):
 
     def test_stage_resume(self) -> None:
         with (
-            patch("animemusicsync.cli.catalog.isolate_mac"),
+            patch("animemusicsync.cli.catalog.isolate_desktop"),
             patch(
                 "animemusicsync.cli.catalog.cn_headers", return_value={"dummy": "dummy"}
             ),
