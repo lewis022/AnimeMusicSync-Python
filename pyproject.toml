@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "animemusicsync"
+version = "0.0.0.dev0"
+description = "Independent seasonal anime music playlist tool"
+dependencies = ["xlsxwriter==3.2.5"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+cache_dir = ".cache/mypy"
+
+[tool.ruff]
+cache-dir = ".cache/ruff"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "T20", "TID251"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"scripts".msg = "Do not import phase-one scripts."
+"archive".msg = "Review and port licensed code before use."
+"applemusic_mcp".msg = "Only the read-only adapter may use MCP."
+"old".msg = "Do not import historical code."
+
+[tool.ruff.lint.per-file-ignores]
+"brief.py" = ["T201"]
+"src/animemusicsync/apple_music/existing.py" = ["TID251"]
+"src/animemusicsync/cli/**" = ["T201"]
+
+[[tool.mypy.overrides]]
+module = ["applemusic_mcp.*", "xlsxwriter.*", "openpyxl.*"]
+ignore_missing_imports = true

@@ -1,0 +1,107 @@
+{
+  "aliases": {
+    "僕のヒーローアカデミア５": "僕のヒーローアカデミア 第5期",
+    "SHAMAN KING (2021)": "SHAMAN KING",
+    "ゴジラ S.P＜シンギュラポイント＞": "ゴジラ S.P",
+    "憂国のモリアーティ2クール": "憂国のモリアーティ(2クール目)",
+    "MAZICA PARTY": "マジカパーティ",
+    "DUEL MASTERS キング!": "デュエル・マスターズ キング！",
+    "小林さんちのメイドラゴンＳミニドラ": "小林さんちのメイドラゴン 連続ショートアニメ劇場『ミニドラ』"
+  },
+  "exclude_media": {
+    "119806": "布袋戏，非动画",
+    "130513": "全八集 3 月 29 日已播毕"
+  },
+  "exclude_calendar": {
+    "5021": "海外作品，非日本首发",
+    "5894": "海外作品，非日本首发",
+    "5969": "海外作品，非日本首发",
+    "6013": "中国作品",
+    "6019": "海外作品，非日本首发"
+  },
+  "parts": {
+    "6002": {
+      "2": "a103277"
+    },
+    "6276": {
+      "1": "a117763",
+      "2": "a117764"
+    }
+  },
+  "supplement": [
+    {
+      "wid": "a99900",
+      "role": "THEME",
+      "title": "窓を開けて",
+      "artist": "CIEL",
+      "url": "https://pompo-the-cinephile.com/music.html"
+    },
+    {
+      "wid": "a99900",
+      "role": "IN",
+      "title": "反逆者の僕ら",
+      "artist": "EMA",
+      "url": "https://kamitsubaki.jp/news/2021/03/19/311/"
+    },
+    {
+      "wid": "a99900",
+      "role": "IN",
+      "title": "例えば",
+      "artist": "花譜",
+      "url": "https://kamitsubaki.jp/news/2021/03/19/311/"
+    },
+    {
+      "wid": "a113024",
+      "role": "THEME",
+      "title": "私たちはもう舞台の上",
+      "artist": "スタァライト九九組",
+      "url": "https://cinema.revuestarlight.com/news/646/"
+    },
+    {
+      "wid": "a115895",
+      "role": "THEME",
+      "title": "たましいの歌",
+      "artist": "ドリーミング",
+      "url": "https://www.tms-e.co.jp/alltitles/anpanman/060366.html"
+    }
+  ],
+  "period": "2021-spring",
+  "origins": {
+    "4152": 21552,
+    "4546": 97938,
+    "4887": 101097,
+    "5501": 112153,
+    "5549": 113472,
+    "5611": 114072,
+    "5628": 114811,
+    "5644": 113108,
+    "5726": 113469,
+    "5779": 114099,
+    "5810": 121567,
+    "5833": 128872,
+    "5839": 103632,
+    "5861": 116752,
+    "5866": 124153,
+    "5867": 114307,
+    "5890": 127691,
+    "5915": 126905,
+    "5917": 129801,
+    "5987": 21727
+  },
+  "extra_dates": {
+    "5982": {
+      "episodes": {
+        "1": "2021-04-03",
+        "2": "2021-04-03"
+      },
+      "url": "https://vivy-portal.com/news/?id=56947"
+    }
+  },
+  "parts_sources": {
+    "6002": "https://anime.fate-go.jp/ep6-movie/music/",
+    "6276": "https://bang-dream.com/discographies/2648/"
+  },
+  "movie_dates": {
+    "a117764": "https://roselia-movie.bang-dream.com/news/20210617/post-55"
+  }
+}

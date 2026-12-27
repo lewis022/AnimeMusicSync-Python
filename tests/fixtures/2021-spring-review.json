@@ -1,0 +1,490 @@
+{
+  "aliases": {
+    "転スラ日記 転生したらスライムだった件": "転生したらスライムだった件 転スラ日記",
+    "BORUTO -NARUTO NEXT GENERATIONS-": "BORUTO-ボルト- NARUTO NEXT GENERATIONS",
+    "新幹線変形ロボ シンカリオンZ": "新幹線変形ロボ シンカリオンZ THE ANIMATION",
+    "劇場版 BanG Dream! Episode of Roselia Ⅰ : 約束": "BanG Dream! Episode of Roselia I: 約束",
+    "劇場版 BanG Dream! Episode of Roselia II : Song I am.": "BanG Dream! Episode of Roselia II: Song I am.",
+    "異世界魔王と召喚少女の奴隷魔術Ω (2期)": "異世界魔王と召喚少女の奴隷魔術Ω",
+    "キングダム 第3期": "キングダム(第3シリーズ)",
+    "蜘蛛ですが、なにか？ 第2クール": "蜘蛛ですが、なにか？",
+    "七つの大罪 憤怒の審判 第2クール": "七つの大罪 憤怒の審判",
+    "バック・アロウ 第2クール": "バック・アロウ",
+    "魔入りました！入間くん 第2期": "魔入りました！入間くん 第2シリーズ",
+    "Vivy -Fluorite Eyeʼs Song-": "Vivy -Fluorite Eye’s Song-"
+  },
+  "supplement": [
+    {
+      "wid": "a128399",
+      "title": "愛らんらんらん",
+      "artist": "阿以蘭丸(坂田将吾)",
+      "role": "IN",
+      "url": "https://f-ran.jp/music03.html",
+      "note": ""
+    },
+    {
+      "wid": "a128399",
+      "title": "焔の華",
+      "artist": "歩照瀬焔(田邊幸輔)",
+      "role": "IN",
+      "url": "https://f-ran.jp/music03.html",
+      "note": ""
+    },
+    {
+      "wid": "a128399",
+      "title": "俺の心は雨模様",
+      "artist": "清怜うるう(バレッタ裕)",
+      "role": "IN",
+      "url": "https://f-ran.jp/music03.html",
+      "note": ""
+    },
+    {
+      "wid": "a128399",
+      "title": "漢気 de タンゴ",
+      "artist": "陸岡樹果(草野太一)",
+      "role": "IN",
+      "url": "https://f-ran.jp/music03.html",
+      "note": ""
+    },
+    {
+      "wid": "a128399",
+      "title": "愛と憎しみのSAGA",
+      "artist": "チルカ(住谷哲栄)",
+      "role": "IN",
+      "url": "https://f-ran.jp/music03.html",
+      "note": ""
+    },
+    {
+      "wid": "a120376",
+      "title": "Twister -Animation OP ver.-",
+      "artist": "MJR",
+      "role": "OP",
+      "url": "https://www.youtube.com/watch?v=_str7hOMHd8",
+      "note": "#2～"
+    },
+    {
+      "wid": "a116741",
+      "title": "おやすみオレンジ",
+      "artist": "リムル(岡咲美保)",
+      "role": "ED",
+      "url": "https://www.ten-sura.com/store/item/5630",
+      "note": ""
+    },
+    {
+      "wid": "a116741",
+      "title": "ヨイハナビ",
+      "artist": "リムル(岡咲美保)",
+      "role": "IN",
+      "url": "https://www.ten-sura.com/store/item/5855",
+      "note": "#5"
+    },
+    {
+      "wid": "a116741",
+      "title": "Christmas Festa",
+      "artist": "エレン(熊田茜音)",
+      "role": "IN",
+      "url": "https://www.ten-sura.com/store/item/5855",
+      "note": "#11"
+    },
+    {
+      "wid": "a117763",
+      "title": "雨上がりの夢",
+      "artist": "湊友希那(相羽あいな)",
+      "role": "IN",
+      "url": "https://bang-dream.com/discographies/2648/",
+      "note": ""
+    },
+    {
+      "wid": "a132283",
+      "title": "トリル",
+      "artist": "Aimer",
+      "role": "THEME",
+      "url": "https://www.yorunokuni.com/",
+      "note": "#1"
+    },
+    {
+      "wid": "a132283",
+      "title": "グレースノート",
+      "artist": "Aimer",
+      "role": "THEME",
+      "url": "https://www.youtube.com/watch?v=xUuxTf8Dom8",
+      "note": "#2"
+    },
+    {
+      "wid": "a110733",
+      "title": "50と4つの忘れ物",
+      "artist": "紺野純子(河瀬茉希)",
+      "role": "IN",
+      "url": "https://zombielandsaga.com/news/detail.php?id=1091041",
+      "note": "#3"
+    },
+    {
+      "wid": "a110733",
+      "title": "激昂サバイブ",
+      "artist": "フランシュシュ",
+      "role": "IN",
+      "url": "https://zombielandsaga.com/news/detail.php?id=1091237",
+      "note": "#4"
+    },
+    {
+      "wid": "a110733",
+      "title": "風の強い日は嫌いか？ FranChouChou cover",
+      "artist": "フランシュシュ",
+      "role": "IN",
+      "url": "https://zombielandsaga.com/news/detail.php?id=1091041",
+      "note": "#2"
+    },
+    {
+      "wid": "s350",
+      "role": "OP",
+      "title": "DREAMIN' ON",
+      "artist": "Da-iCE",
+      "note": "#935～#999",
+      "url": "https://studentwalker.com/moviemusic-onepiece"
+    },
+    {
+      "wid": "s350",
+      "role": "OP",
+      "title": "DREAMIN' ON",
+      "artist": "Da-iCE",
+      "note": "",
+      "url": "https://one-piece.com/news/o20200716_11243/index.html"
+    },
+    {
+      "wid": "s518",
+      "role": "OP",
+      "title": "ZEROからハジメテ",
+      "artist": "倉木麻衣",
+      "note": "#1002",
+      "url": "https://www.tvguide.or.jp/db/anime/conan/season26/episode10/"
+    },
+    {
+      "wid": "s518",
+      "role": "ED",
+      "title": "Reboot",
+      "artist": "宮川愛李",
+      "note": "#1002",
+      "url": "https://www.tvguide.or.jp/db/anime/conan/season26/episode10/"
+    }
+  ],
+  "extra_dates": {
+    "a132283": {
+      "1": "2021-04",
+      "2": "2021-06-04"
+    }
+  },
+  "origins": {
+    "350": 21,
+    "518": 235
+  },
+  "audit_notes": [
+    {
+      "source": "ranking",
+      "work": "東京リベンジャーズ",
+      "title": "トーキョーワンダー。",
+      "role": "ED",
+      "reason": "日历集号与春季播出表无交集，排除本季"
+    },
+    {
+      "source": "ranking",
+      "work": "EDENS ZERO",
+      "title": "FOREVER",
+      "role": "OP",
+      "reason": "日历集号与春季播出表无交集，排除本季"
+    },
+    {
+      "source": "ranking",
+      "work": "EDENS ZERO",
+      "title": "世界の秘密",
+      "role": "ED",
+      "reason": "日历集号与春季播出表无交集，排除本季"
+    },
+    {
+      "source": "ranking",
+      "work": "SHAMAN KING (2021)",
+      "title": "恐山ル・ヴォワール",
+      "role": "IN",
+      "reason": "日历集号与春季播出表无交集，排除本季"
+    },
+    {
+      "source": "ranking",
+      "work": "あはれ！名作くん(第6期)",
+      "title": "名作ジャーニー",
+      "role": "THEME",
+      "reason": "日历集号与春季播出表无交集，排除本季"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "イカの魂無駄にはしない〜小島食品工場株式会社社歌〜",
+      "role": "IN",
+      "reason": "仅对照榜单提供插曲线索，分集与实际演唱待补证"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "Nope!!!!!",
+      "role": "IN",
+      "reason": "仅对照榜单提供插曲线索，分集与实际演唱待补证"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "リトルパラッポ",
+      "role": "IN",
+      "reason": "仅对照榜单提供插曲线索，分集与实际演唱待补证"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "ぶっちゃけてフォーユー",
+      "role": "IN",
+      "reason": "仅对照榜单提供插曲线索，分集与实际演唱待补证"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "Never ending saga",
+      "role": "IN",
+      "reason": "仅对照榜单提供插曲线索，分集与实际演唱待补证"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "輝いて",
+      "role": "IN",
+      "reason": "仅对照榜单提供插曲线索，分集与实际演唱待补证"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "風の強い日は嫌いか?",
+      "role": "IN",
+      "reason": "第 2 集翻唱版另有明确署名，保留版本差异"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "目覚めRETURNER(Electric Returner Type\"R\")",
+      "role": "IN",
+      "reason": "有 ED 记录，榜单另标插曲，保留用途分歧"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "佐賀事変",
+      "role": "IN",
+      "reason": "有 ED 记录，榜单另标插曲，保留用途分歧"
+    },
+    {
+      "source": "ranking",
+      "work": "ゾンビランドサガ リベンジ",
+      "title": "追い風トラベラーズ",
+      "role": "IN",
+      "reason": "有 ED 记录，榜单另标插曲，保留用途分歧"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "愛らんらんらん",
+      "role": "OP",
+      "reason": "官方标为各角色插曲，按 IN 单列，不采用榜单 OP"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "焔の華",
+      "role": "OP",
+      "reason": "官方标为各角色插曲，按 IN 单列，不采用榜单 OP"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "俺の心は雨模様",
+      "role": "OP",
+      "reason": "官方标为各角色插曲，按 IN 单列，不采用榜单 OP"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "漢気 de タンゴ",
+      "role": "OP",
+      "reason": "官方标为各角色插曲，按 IN 单列，不采用榜单 OP"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "愛と憎しみのSAGA",
+      "role": "OP",
+      "reason": "官方标为各角色插曲，按 IN 单列，不采用榜单 OP"
+    },
+    {
+      "source": "ranking",
+      "work": "夜の国",
+      "title": "星の消えた夜に -rit. ver.-",
+      "role": "THEME",
+      "reason": "第三夜未取得当季使用证据，暂缓"
+    },
+    {
+      "source": "ranking",
+      "work": "ゴジラ S.P ＜シンギュラポイント＞",
+      "title": "in case...",
+      "role": "THEME",
+      "reason": "对照作通用主题歌，保留日历细分用途"
+    },
+    {
+      "source": "ranking",
+      "work": "ゴジラ S.P ＜シンギュラポイント＞",
+      "title": "青い",
+      "role": "THEME",
+      "reason": "对照作通用主题歌，保留日历细分用途"
+    },
+    {
+      "source": "anishima",
+      "work": "ヘタリア World★Stars",
+      "title": "地球まるごとハグしたいんだ",
+      "role": "THEME",
+      "reason": "对照作通用主题歌，保留日历细分用途"
+    },
+    {
+      "source": "ranking",
+      "work": "るろうに剣心 最終章 The Final",
+      "title": "Renegades",
+      "role": "THEME",
+      "reason": "真人电影，不计入动画候选"
+    },
+    {
+      "source": "ranking",
+      "work": "るろうに剣心 The Beginning",
+      "title": "Broken Heart of Gold",
+      "role": "THEME",
+      "reason": "真人电影，不计入动画候选"
+    },
+    {
+      "source": "ranking",
+      "work": "映画 賭ケグルイ 絶体絶命ロシアンルーレット",
+      "title": "checkmate",
+      "role": "THEME",
+      "reason": "真人电影，不计入动画候选"
+    },
+    {
+      "source": "ranking",
+      "work": "アニ×パラ〜あなたのヒーローは誰ですか〜",
+      "title": "もったいない青春",
+      "role": "THEME",
+      "reason": "特别篇归季和人声署名待核"
+    },
+    {
+      "source": "ranking",
+      "work": "マジカパーティ",
+      "title": "マジカルスーパースター",
+      "role": "ED",
+      "reason": "官方标注 10 月起使用，不计春季"
+    },
+    {
+      "source": "ranking",
+      "work": "劇場版 BanG Dream! Episode of Roselia Ⅰ : 約束",
+      "title": "Sing Alive",
+      "role": "OP",
+      "reason": "对照分部归属与官方不同，采用官方分部"
+    },
+    {
+      "source": "ranking",
+      "work": "劇場版 BanG Dream! Episode of Roselia II : Song I am.",
+      "title": "overtuRe",
+      "role": "ED",
+      "reason": "对照分部归属与官方不同，采用官方分部"
+    },
+    {
+      "source": "anishima",
+      "work": "黒ギャルになったから親友としてみた。",
+      "title": "HOT♡SUMMER",
+      "role": "OP",
+      "reason": "OP 与 ED 冲突，暂不进入录音匹配"
+    },
+    {
+      "source": "anishima",
+      "work": "シャドーハウス",
+      "title": "a hollow shadow",
+      "role": "OP",
+      "reason": "缺少明确人声演唱署名，不用演奏者或作曲家替代"
+    },
+    {
+      "source": "anishima",
+      "work": "NOMAD メガロボクス２",
+      "title": "The theme of the NOMAD",
+      "role": "OP",
+      "reason": "缺少明确人声演唱署名，不用演奏者或作曲家替代"
+    },
+    {
+      "source": "anishima",
+      "work": "不滅のあなたへ",
+      "title": "Mediator",
+      "role": "ED",
+      "reason": "缺少明确人声演唱署名，不用演奏者或作曲家替代"
+    },
+    {
+      "source": "anishima",
+      "work": "ヘタリア World★Stars",
+      "title": "ヘタリアの輝く世界",
+      "role": "OP",
+      "reason": "缺少明确人声演唱署名，不用演奏者或作曲家替代"
+    },
+    {
+      "source": "anishima",
+      "work": "B: The Beginning Succession",
+      "title": "Be Down",
+      "role": "ED",
+      "reason": "未证实春季实际使用，待核首发与分集"
+    },
+    {
+      "source": "ranking",
+      "work": "すばらしきこのせかい The Animation",
+      "title": "Twister -Animation OP ver.-",
+      "role": "OP",
+      "reason": "官方区分作曲与歌手，保留 MJR 演唱"
+    },
+    {
+      "source": "anishima",
+      "work": "擾乱 THE PRINCESS OF SNOW AND BLOOD",
+      "title": "EXIST",
+      "role": "OP",
+      "reason": "乐队名拼写分歧，待核"
+    },
+    {
+      "source": "anishima",
+      "work": "擾乱 THE PRINCESS OF SNOW AND BLOOD",
+      "title": "Embrace of light",
+      "role": "ED",
+      "reason": "乐队名拼写分歧，待核"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "妖しく Get your heart",
+      "role": "OP",
+      "reason": "团名与附成员名单的署名不同，保留原文"
+    },
+    {
+      "source": "ranking",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "夭聖哀歌",
+      "role": "ED",
+      "reason": "团名与附成员名单的署名不同，保留原文"
+    },
+    {
+      "source": "anishima",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "妖しく Get your heart",
+      "role": "OP",
+      "reason": "团名与附成员名单的署名不同，保留原文"
+    },
+    {
+      "source": "anishima",
+      "work": "Fairy蘭丸～あなたの心お助けします～",
+      "title": "夭聖哀歌",
+      "role": "ED",
+      "reason": "团名与附成员名单的署名不同，保留原文"
+    }
+  ]
+}

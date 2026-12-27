@@ -1,115 +1,24 @@
-# AnimeMusicSync Python
+# AnimeMusicSync · Mac 桌面预览版
 
-输入季度，自动收集日本动画片头曲（OP）和片尾曲（ED），匹配 Apple Music 目录。确认一次后，程序把可确定的歌曲加入季度歌单，回读歌单，再生成可搜索的 HTML 核对表。
+适用于 Apple 芯片 Mac。本版可按季度收集动画歌曲资料、匹配 Apple Music 中国大陆目录、预览结果并导出 Excel。不会创建或修改歌单。Windows 独立版尚未验收。
 
-**[下载最新版本](https://github.com/lewis022/AnimeMusicSync-Python/releases/latest)** · [反馈问题](https://github.com/lewis022/AnimeMusicSync-Python/issues) · [MIT 许可](LICENSE)
+## 开始使用
 
-## 同步到 Apple Music
+1. 打开磁盘映像，把 AnimeMusicSync 拖入“应用程序”。运行前请先核对随附的 SHA-256 和签名。此测试构建使用本地临时签名，未获 Apple Developer ID 签名或公证。macOS 可能阻止启动，请勿关闭系统安全保护。
+2. 进入“账号管理”，用专用 Chrome 窗口登录已订阅 Apple Music 的国区账号。仅在苹果页面完成登录和双重认证。成功后窗口会关闭，程序会核对地区。在线匹配需要已安装 Google Chrome。打开报告和导出无需登录。
+3. 进入“季度预览”，选择年份和 1、4、7、10 月，点击“生成季度预览”。首次查询可能需要十几分钟或更长时间。运行期间请保持程序打开，不要同时切换账号或开启多个副本。
+4. 查看预选、未匹配和存疑的用途。点击“导出 Excel”保存。歌曲表按动画和用途排列，同一录音可能用于多个场景。概览单独统计去重录音数量。
 
-准备 [Python 3.11 或更高版本](https://www.python.org/downloads/)、可使用云端资料库的 Apple Music 账号和网络连接。下载 Release 中的 `AnimeMusicSync-Python-v…zip`，完整解压，在能看到 `run.py` 的文件夹打开终端。
+## 数据和限制
 
-### 1. 首次安装和登录
+- 公开资料取自 AniList、しょぼいカレンダー、Oto Atlas、Anime Music Ranking 和 Anime Song Info。2021 年春季附带人工核查过的公开别名、日期和发行资料。不同季度的覆盖可能差异很大。预选可能漏收或误选，未逐首试听。
+- 仅访问国区目录。音乐登录适配器使用 applemusic-mcp 0.23.0。授权和专用 Chrome 会话留在本机的 `~/Library/Application Support/AnimeMusicSync/PY02`，本机文件权限保护不等于加密。关闭程序会保留授权。退出账号会移除本程序的本地用户授权和专用浏览会话。不会撤销其他网页播放器的授权。
+- 公开来源缓存、国区目录缓存和季度报告保存在 `~/Library/Application Support/AnimeMusicSync/Seasons`。退出账号后保留。这些文件不要当作诊断包上传。需要协助时请只提供程序主动导出的脱敏诊断。
+- 使用“打开季度报告”时选择包含 py03 和 py04 的季度目录。遇到限流或来源暂停，请先停止访问。确认服务恢复后，关闭程序并移走 Seasons/raw/STOP（如存在），再手动重试。需要重新收集时可先备份再移走 Seasons 文件夹。不要移动 PY02。
+- 只读预览不保证整季完整。曾在开发环境用源码创建测试歌单，独立包回读成功。这个版本没有把写入、更新、移除或删除操作开放到桌面菜单。
 
-**macOS**　在 Safari 登录自己的 Apple Music 网页版，按授权工具的提示操作。
+## 从源码构建
 
-```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/applemusic-mcp login
-```
+开发者在本目录安装 uv 后运行 `uv run check.py` 和 `uv run packaging/build.py --release`。在 Mac 用 `.cache/py08/dist/AnimeMusicSync.app/Contents/MacOS/AnimeMusicSync --smoke` 检查窗口和账号菜单。离线测试不接入真实账号，工作区专属验收数据不随源码包分发。
 
-**Windows PowerShell**　使用 Chrome 完成授权。
-
-```powershell
-py -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt "applemusic-mcp[browser]==0.23.0"
-.venv\Scripts\applemusic-mcp.exe login --chrome
-```
-
-Linux 可使用 macOS 的命令路径，安装时追加 `"applemusic-mcp[browser]==0.23.0"` 并使用 `login --chrome`。登录工具的要求见 [applemusic-mcp](https://pypi.org/project/applemusic-mcp/0.23.0/)。只在自己的设备上授权，不要分享令牌或登录文件。
-
-### 2. 每次只运行一条命令
-
-| 系统 | 命令 |
-| --- | --- |
-| macOS / Linux | `.venv/bin/python run.py --apple` |
-| Windows | `.venv\Scripts\python.exe run.py --apple` |
-
-输入 `2021春` 后，程序先生成季度清单，再按账号所在地区检索。默认歌单名为 **2021 年春季动画 OP ED**。如果自己的歌单名不同，运行时加上 `--playlist "我的歌单名"`，注意填写完整名称。
-
-- 同名歌单只有一个时，保留原曲目和顺序，仅追加缺少的目录 ID。没有同名歌单时会提示新建。重名冲突时停止。
-- 预览会显示地区、歌单、曲目、专辑和目录 ID。请确认当前登录账号及目标，在终端输入 **YES** 提交本次清单。直接回车取消，非交互运行不会提交。
-- 歌名与艺人必须匹配，并检查可播放标识、ISRC 和时长。只检查搜索结果前 25 条，短于 100 秒、疑似伴奏或多版本冲突的候选会跳过。自动匹配仍可能误判。
-
-### 3. 查看导入结果
-
-打开自动弹出的 **apple-music.html**。可按作品、歌手或状态筛选，点击目录 ID 核对录音。示例路径为 `reports/blind/2021-spring/apple-music.html`。
-
-| 状态 | 含义 |
-| --- | --- |
-| 已回读核实 | 目标歌单中的目录 ID 和顺序与预期完全一致 |
-| 已在歌单 / 重复匹配 | 已有的 ID 或本批重复项，无需再加入 |
-| 多版待核 / 未找到可靠匹配 | 没有自动加入，请自行核对 |
-| 待核实 | 未能确认最终结果，先检查 Apple Music，勿重复提交 |
-
-如果 Apple Music 返回限流，请停止运行，稍后再试。写入超时或回读不一致时，程序保留本地操作记录。使用相同账号和歌单名再次运行会先核对上次操作，未确认前不会再次提交。不要删除用户主目录下的 `.animemusicsync` 或更换设备重发。该目录和 `reports` 可能包含个人歌单信息，请勿公开。
-
-本版使用独立的本地 MCP 进程和 Apple Music 公开 API。已进行模拟歌单验收，真实账号写入和跨平台登录仍待验证。
-
-## 只想生成歌曲清单
-
-只需 Python 标准库，无需登录。使用 `--collect-only` 可明确关闭音乐服务。未安装同步组件时普通运行也会只生成清单。
-
-1. 到上面的下载页，在 **Assets** 里下载名称以 `AnimeMusicSync-Python-v` 开头的 ZIP，完整解压。
-2. 打开解压后的文件夹，找到 `run.py`。如果电脑还没有 Python，先从 [Python 官网](https://www.python.org/downloads/) 安装。
-3. 在这个文件夹里打开终端，按系统选择一行命令。
-
-| 系统 | 如何打开终端 | 运行命令 |
-| --- | --- | --- |
-| Windows 11 | 在文件夹空白处右键，选择“在终端中打开” | `py run.py --collect-only` |
-| macOS | 在访达中右键点击解压后的文件夹，选择“服务”里的“新建位于文件夹位置的终端窗口” | `python3 run.py --collect-only` |
-| Linux | 在文件夹里右键，选择“在终端中打开” | `python3 run.py --collect-only` |
-
-4. 看到“想查哪一季？”后，输入 **2021春**，按回车。首次运行需要联网，可能要等几分钟。生成后会自动打开本地网页。
-5. 在搜索框输入 `86`，试试切换 OP 和 ED。下面是这一季的结果示例。
-
-| 作品 | 用途 | 歌名 | 演唱 |
-| --- | --- | --- | --- |
-| 86-エイティシックス- | OP | 3分29秒 | ヒトリエ |
-| 86-エイティシックス- | ED | Avid | SawanoHiroyuki[nZk]:mizuki |
-
-## 换一个季度
-
-重新运行并输入年份和季节，例如 `2025冬`、`2024春`、`2022夏`、`2023秋`。冬、春、夏、秋分别从 1、4、7、10 月开始。
-
-也可以直接在命令里指定季度。加上 `--open` 会打开结果网页，省略时只生成文件。Windows 用户将 `python3` 换成 `py`。
-
-```sh
-python3 run.py 2025-winter --collect-only --open
-```
-
-英文季节名依次为 `winter`、`spring`、`summer`、`fall`。
-
-## 到哪里找结果
-
-以 2021 春为例，打开 `reports/blind/2021-spring/`。下次看同一份清单，直接双击网页就行。
-
-| 文件 | 适合做什么 |
-| --- | --- |
-| `index.html` | 搜索和筛选，点击来源编号核对原始资料 |
-| `songs.csv` | 在 Excel 中查看去重后的歌曲 |
-| `season.csv` | 按动画和集数查看用途，包含歌手待确认的曲目 |
-| `exceptions.csv` | 查看缺项、跨季归属和未收录原因 |
-| `songs.json` | 将歌曲清单交给其他程序处理 |
-
-## 常见问题
-
-**提示找不到 run.py？** 请先解压整个 ZIP，确认终端当前文件夹里能看到 `run.py` 和 `scripts`。Windows 若找不到 `py`，可以试试 `python run.py --collect-only`。
-
-**为什么歌曲数比用途数少？** 同一首歌可能在不同集数分别用作 OP 和 ED。歌曲表按歌名和演唱组合去重，用途表分别保留。连续半年番通常归首播季。
-
-**为什么会缺歌？** 程序交叉核对 Oto Atlas、日本节目日历、Anime Music Ranking 和アニしま。网站资料可能不全或共享来源。单一来源和待确认的记录需要进一步核实，正在播出的季度还可能新增歌曲。
-
-**重新运行为什么没有更新？** 程序会复用 `data/blind/` 下的季度缓存。限流时会停止请求该站并保留状态，请勿连续重试。等来源恢复后，如需重新采集，可将发行包解压到新文件夹运行，原结果会保留。
-
-代码采用 [MIT 许可](LICENSE)。第三方资料的权利归相应权利人所有。
+项目使用 MIT 许可。依赖许可见应用包 Contents/Resources/licenses，Playwright 与 Node 附带的声明保留在原路径。GitHub Verified 标识适用于签名提交或标签，磁盘映像需另行核验文件签名。

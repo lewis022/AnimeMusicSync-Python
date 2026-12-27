@@ -1,0 +1,34 @@
+name: Desktop preview
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "packaging/**"
+      - ".github/workflows/desktop.yml"
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+      - name: Offline checks after dependency resolution
+        run: uv run --python 3.12 check.py
+      - name: Build local preview
+        run: |
+          uv run packaging/build.py --release
+          bash packaging/dmg.sh
+          cd .cache/py08
+          shasum -a 256 -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-preview
+          path: |
+            .cache/py08/*.dmg
+            .cache/py08/SHA256SUMS
