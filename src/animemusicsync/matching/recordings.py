@@ -22,7 +22,7 @@ def key(s: str) -> str:
 
 
 def artist(s: str) -> str:
-    s = re.sub(r"\(cv:", "(", key(s))
+    s = re.sub(r"\(cv[:.]", "(", key(s))
     return re.sub(r"\)[、,&](?=.)", ")、", s)
 
 
@@ -34,14 +34,37 @@ def album_id(song: Row) -> str:
     return m[1] if m and m[2] == song["id"] else ""
 
 
+def title_key(value: str) -> str:
+    # Keep the featured performer and any version suffix.
+    value = unicodedata.normalize("NFKC", value)
+    return key(re.sub(r"\s*\(feat\.\s*([^()]+)\)$", r" feat. \1", value, flags=re.I))
+
+
 def version(c: Row, s: Row) -> Format | None:
     name = unicodedata.normalize("NFKC", s.get("name") or "")
     if not c["title"] or EXCLUDED.search(name):
         return None
     base = TV.sub("", name)
-    if key(base) != key(c["title"]):
+    localized = c.get("localized")
+    if title_key(base) != title_key(c["title"]) and not (
+        localized
+        and c.get("credit_source")
+        and base == localized["title"]
+        and s.get("artistName") == localized["artist"]
+    ):
         return None
     return Format.FULL if base == name else Format.TV_SIZE
+
+
+def credit_hits(c: Row, hits: list[Row]) -> list[Row]:
+    if not hits:
+        return []
+    # A TV cut or instrumental sometimes leads the results. Never switch artists.
+    return [
+        s
+        for s in hits
+        if s["artistName"] == hits[0]["artistName"] and version(c, s) is not None
+    ]
 
 
 def credit_keys(uses: list[Row], results: dict[str, list[Row]]) -> list[str]:
@@ -55,8 +78,8 @@ def credit_keys(uses: list[Row], results: dict[str, list[Row]]) -> list[str]:
             or re.search(r"[、()（）]", c["artist"])
         ):
             continue
-        hits = results.get(c["term"], [])
-        if not hits or version(c, hits[0]) is None:
+        hits = credit_hits(c, results.get(c["term"], []))
+        if not hits:
             continue
         if artist(c["artist"]) == artist(hits[0]["artistName"]):
             continue
@@ -82,12 +105,11 @@ def enrich(uses: list[Row], results: dict[str, list[Row]]) -> list[Row]:
     enriched = []
     for c in uses:
         artists = results.get("artist:" + c["artist"], [])
-        hits = results.get(c["term"], [])
+        hits = credit_hits(c, results.get(c["term"], []))
         if (
             not c["blocked"]
             and artists
             and hits
-            and version(c, hits[0]) is not None
             and artists[0]["name"] == hits[0]["artistName"]
             and sum(a["name"] == artists[0]["name"] for a in artists) == 1
         ):
@@ -106,6 +128,13 @@ def enrich(uses: list[Row], results: dict[str, list[Row]]) -> list[Row]:
 
 
 def signed_by(c: Row, s: Row) -> bool:
+    if (
+        c.get("localized")
+        and c.get("credit_source")
+        and s.get("name") == c["localized"]["title"]
+        and s.get("artistName") == c["localized"]["artist"]
+    ):
+        return True
     if c.get("catalog_artist"):
         return bool(
             c.get("credit_source") and c["catalog_artist"] == s.get("artistName")
@@ -166,6 +195,40 @@ def valid(s: Row, fmt: Format) -> bool:
     )
 
 
+def short_release(pool: list[Row], details: dict[str, Row]) -> bool:
+    """Require the same master on a named single and a separate artist album."""
+    singles = set()
+    albums = set()
+    for song in pool:
+        ms = song.get("durationInMillis")
+        if (
+            not isinstance(ms, int)
+            or not 105000 <= ms < 120000
+            or not valid(song, Format.TV_SIZE)
+        ):
+            return False
+        aid = album_id(song)
+        album = details.get(aid, {})
+        rank = edition(song, album)
+        if rank == Album.ORIGINAL_SINGLE and key(album["name"]) == key(
+            song["name"] + " - Single"
+        ):
+            singles.add(aid)
+        if rank == Album.ARTIST_ALBUM and not re.search(
+            r"tv|size|short|edit|ショート|サイズ", album["name"], re.I
+        ):
+            albums.add(aid)
+    return bool(
+        singles
+        and albums
+        and len({s["isrc"] for s in pool}) == 1
+        and len({artist(s["artistName"]) for s in pool}) == 1
+        and max(s["durationInMillis"] for s in pool)
+        - min(s["durationInMillis"] for s in pool)
+        <= 1500
+    )
+
+
 def choose(c: Row, hits: list[Row], details: dict[str, Row]) -> Row:
     same = [s for s in hits if version(c, s) is not None]
     if not same:
@@ -180,7 +243,9 @@ def choose(c: Row, hits: list[Row], details: dict[str, Row]) -> Row:
         return dict(status="存疑", reason="无法排除完整版")
     pool = full or signed
     fmt = Format.FULL if full else Format.TV_SIZE
-    if any(not valid(s, fmt) for s in pool):
+    if any(not valid(s, fmt) for s in pool) and not (
+        full and short_release(pool, details)
+    ):
         return dict(status="存疑", reason="时长、可用性或标识待核")
     lengths = [s["durationInMillis"] for s in pool]
     if len({s["isrc"] for s in pool}) != 1 or max(lengths) - min(lengths) > 3000:

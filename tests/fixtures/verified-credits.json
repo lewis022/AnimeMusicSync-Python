@@ -80,5 +80,125 @@
     "episodes": [
       12
     ]
+  },
+  {
+    "period": "2023-fall",
+    "work": "SPY×FAMILY Season 2",
+    "role": "OP",
+    "title": "クラクラ",
+    "artist": "Ado",
+    "release": "https://www.lisani.jp/0000235593/#30",
+    "localized": {
+      "title": "Kura Kura",
+      "artist": "Ado"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "デッドマウント・デスプレイ 第2クール",
+    "role": "OP",
+    "title": "スクラップアート",
+    "artist": "水瀬いのり",
+    "release": "https://www.lisani.jp/0000235593/2/#36",
+    "localized": {
+      "title": "SCRAP ART",
+      "artist": "水濑祈"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "星屑テレパス",
+    "role": "OP",
+    "title": "点と線",
+    "artist": "伊藤美来",
+    "release": "https://www.lisani.jp/0000235593/2/#57",
+    "localized": {
+      "title": "Ten To Sen",
+      "artist": "Miku Ito"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "星屑テレパス",
+    "role": "ED",
+    "title": "天体図",
+    "artist": "サンドリオン",
+    "release": "https://www.lisani.jp/0000235593/2/#57",
+    "localized": {
+      "title": "Tentaizu",
+      "artist": "SoundOrion"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "盾の勇者の成り上がり Season 3",
+    "role": "ED",
+    "title": "好きになってはいけない理由",
+    "artist": "藤川千愛",
+    "release": "https://www.lisani.jp/0000235593/2/#33",
+    "localized": {
+      "title": "Sukini Nattewa Ikenai Riyuu",
+      "artist": "Chiai Fujikawa"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "聖剣学院の魔剣使い",
+    "role": "OP",
+    "title": "1000年愛",
+    "artist": "藤川千愛",
+    "release": "https://www.lisani.jp/0000235593/#31",
+    "localized": {
+      "title": "1000 Nen Ai",
+      "artist": "Chiai Fujikawa"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "薬屋のひとりごと",
+    "role": "OP",
+    "title": "花になって",
+    "artist": "緑黄色社会",
+    "release": "https://www.lisani.jp/0000235593/#18",
+    "localized": {
+      "title": "花になって - Be a flower",
+      "artist": "緑黄色社会"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "ゴブリンスレイヤーⅡ",
+    "role": "ED",
+    "title": "霞の向こうへ",
+    "artist": "中島由貴",
+    "release": "https://www.lisani.jp/0000235593/#23",
+    "localized": {
+      "title": "Kasumi no mukoue",
+      "artist": "Nakashima Yuki"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "川越ボーイズ・シング",
+    "role": "OP",
+    "title": "アンノウンの色彩",
+    "artist": "Kaco",
+    "release": "https://www.lisani.jp/0000235593/#11",
+    "localized": {
+      "title": "Unknown no Shikisai",
+      "artist": "Kaco"
+    }
+  },
+  {
+    "period": "2023-fall",
+    "work": "転生したらスライムだった件 コリウスの夢",
+    "role": "ED",
+    "title": "ココロトラベル",
+    "artist": "岡咲美保",
+    "release": "https://www.lisani.jp/0000235593/2/#37",
+    "localized": {
+      "title": "Kokoro Travel",
+      "artist": "オカサキミホ"
+    }
   }
 ]

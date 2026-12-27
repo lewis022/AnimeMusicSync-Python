@@ -314,3 +314,55 @@ def alias_agreement(use: Row, comparison: list[Row]) -> bool:
         and bool(mismatches)
         and all(compatible(x) for x in mismatches)
     )
+
+
+def corroborated_variant(use: Row, comparison: list[Row]) -> bool:
+    """Require an exact signed anchor and account for every conflicting row."""
+    if (
+        use["blocked"] != "对照差异"
+        or use["role"] not in ("OP", "ED")
+        or not use["artist"]
+    ):
+        return False
+    i = use["line"] - 1
+
+    def compact(s: str) -> str:
+        return text(s).replace(" ", "")
+
+    def same(r: Row) -> bool:
+        return (
+            r["role"] == use["role"]
+            and compact(r["title"]) == compact(use["title"])
+            and compact(r["artist"]) == compact(use["artist"])
+        )
+
+    if not any(x["review_signed"] == [i] and same(x["input"]) for x in comparison):
+        return False
+    base = compact(use["work"])
+    conflicts = [
+        x
+        for x in comparison
+        if not x["review_signed"]
+        and i in x["review_indices"] + x["other_title_indices"]
+    ]
+    for x in conflicts:
+        r = x["input"]
+        name = compact(r["work"])
+        if x["review_indices"] or x["other_title_indices"] != [i] or not same(r):
+            return False
+        if name == base + "第1クール" and "クール" not in base:
+            continue
+        if len(name) >= 6 and base.startswith(name + "~") and base.endswith("~"):
+            continue
+        # Identical cour, with an explicit season number added before it.
+        parts = re.fullmatch(r"(.+?)(第[1-9]クール)", base)
+        if (
+            parts
+            and not re.search(r"期|season|シリーズ", parts[1])
+            and re.fullmatch(
+                re.escape(parts[1]) + r"第?[1-9]期" + re.escape(parts[2]), name
+            )
+        ):
+            continue
+        return False
+    return bool(conflicts)

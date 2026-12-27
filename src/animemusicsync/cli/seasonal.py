@@ -11,7 +11,7 @@ from animemusicsync.apple_music.session import Stop
 from animemusicsync.cli.catalog import export, run
 from animemusicsync.cli.quarter import generate
 from animemusicsync.export.preview import load_preview
-from animemusicsync.matching.audit import alias_agreement, text
+from animemusicsync.matching.audit import alias_agreement, corroborated_variant, text
 from animemusicsync.matching.catalog import cache, inputs
 from animemusicsync.matching.crosscheck import Credits
 from animemusicsync.sources.season import SEASONS, Cache, Row
@@ -38,6 +38,16 @@ def verified_credits(rules: Path) -> list[Row]:
             not all(key)
             or key in seen
             or not p["release"].startswith("https://")
+            or (
+                "localized" in p
+                and (
+                    set(p["localized"]) != {"title", "artist"}
+                    or not all(
+                        isinstance(x, str) and x.strip()
+                        for x in p["localized"].values()
+                    )
+                )
+            )
             or "isrc" in p
             or "song_id" in p
         ):
@@ -78,6 +88,8 @@ def apply_credit(use: Row, comparison: list[Row], proof: Row) -> None:
             return
         use["blocked"] = ""
     use["credit_source"] = proof["release"]
+    if "localized" in proof:
+        use["localized"] = proof["localized"]
     if "catalog_artist" in proof:
         use["catalog_artist"] = proof["catalog_artist"]
         use["term"] = f"{use['title']} {proof['catalog_artist']}"
@@ -147,7 +159,7 @@ def season_inputs(source: Path, rules: Path, period: str) -> tuple[list[Row], se
     for u in uses:
         for proof in credits_for_period:
             apply_credit(u, comparison, proof)
-        if alias_agreement(u, comparison):
+        if alias_agreement(u, comparison) or corroborated_variant(u, comparison):
             u["blocked"] = ""
             u["term"] = u["term"].replace("...", "…")
         for proof in proofs:
