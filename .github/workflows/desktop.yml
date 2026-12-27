@@ -47,7 +47,7 @@ jobs:
           test -s "$mount/LICENSE"
           test "$(readlink "$mount/Applications")" = /Applications
           bin="$app/Contents/MacOS/AnimeMusicSync"
-          lipo -verify_arch arm64 "$bin"
+          lipo "$bin" -verify_arch arm64
           for i in 1 2; do
             env -i HOME="$root/home" PATH=/usr/bin:/bin LANG=en_US.UTF-8 "$bin" --smoke
             test -d "$root/home/Library/Application Support/AnimeMusicSync/PY02"
