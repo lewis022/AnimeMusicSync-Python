@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from animemusicsync.cli.catalog import supplement
 from animemusicsync.cli.strengthen import OUT, by_line, distinct, summary, trial_tracks
 from animemusicsync.matching.crosscheck import (
     Catalog,
@@ -128,6 +129,54 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(len(compilation_trials([CREDIT, other], cn)), 2)
         self.assertFalse(compilation_trials([CREDIT, dict(other, blocked="冲突")], cn))
         self.assertFalse(compilation_trials([CREDIT, dict(other, wid="b")], cn))
+        # The desktop must independently corroborate each use, even on the same album.
+        uses = [CREDIT, other, dict(other, line=3, role="IN")]
+        self.assertFalse(supplement(uses, cn.cache, set(), {1})[1])
+        rows, tracks = supplement(uses, cn.cache, set(), {1, 2})
+        self.assertEqual([t["lines"] for t in tracks], [[1], [2]])
+        self.assertNotIn("song", rows[2])
+        self.assertEqual(
+            rows[0]["album_evidence"][0]["support"], sorted([s["isrc"], second["isrc"]])
+        )
+        rows, tracks = supplement(uses, cn.cache, set(), {1, 2, 3})
+        self.assertEqual([t["lines"] for t in tracks], [[1], [2, 3]])
+        self.assertEqual(CREDIT["album_evidence"], [])
+        conflict = dict(s, isrc="JPAAA2104444")
+        self.assertFalse(
+            supplement(uses, {**cn.cache, "青 Stars": [s, conflict]}, set(), {1, 2, 3})[
+                1
+            ]
+        )
+        self.assertFalse(
+            supplement(
+                uses,
+                {**cn.cache, "albums:1,2": [dict(album, name="Live")]},
+                set(),
+                {1, 2, 3},
+            )[1]
+        )
+        # An already chosen single beats the same recording on the compilation.
+        single = dict(
+            s,
+            id="103",
+            albumName="青 - Single",
+            url="https://music.apple.com/cn/album/ab/2?i=103",
+        )
+        extra = {
+            "albums:1,2": [
+                album,
+                dict(
+                    album,
+                    id="2",
+                    compilation=False,
+                    single=True,
+                    name=single["albumName"],
+                ),
+            ],
+            "青 Stars": [s, single],
+        }
+        _, tracks = supplement(uses, {**cn.cache, **extra}, set(), {1, 2, 3})
+        self.assertEqual(tracks[0]["song"], single)
         second["isrc"] = s["isrc"]
         self.assertFalse(compilation_trials([CREDIT, other], cn))
 

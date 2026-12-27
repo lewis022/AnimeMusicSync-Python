@@ -229,13 +229,15 @@ def load_preview(root: Path) -> Preview:
         label = LABELS[role(c).value]
         line = str(i + 1)
         urls = list(dict.fromkeys(public_link(m["url"]) for m in c["rows"]))
+        if r.get("credit_source"):
+            urls.append(public_link(r["credit_source"]))
         songs.append(
             [
                 dates[c["wid"]],
                 c["work"],
                 label,
                 c["title"],
-                c["artist"],
+                r.get("catalog_artist", c["artist"]),
                 "、".join(map(str, c["episodes"])),
                 r["status"],
                 {"FULL": "完整版", "TV_SIZE": "TV Size"}.get(r.get("version", ""), ""),

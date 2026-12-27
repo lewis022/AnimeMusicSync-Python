@@ -191,10 +191,15 @@ class Credits:
             and credit_equal(a["artist"], b["artist"])
         )
 
+    def usage(self, i: int) -> Row:
+        c = self.candidates[i]
+        return usage_basis(
+            c, self.data["works"][c["wid"]], self.data["period"], self.extra[i]
+        )
+
     def check(self, i: int, catalog: Catalog) -> Row:
         c = self.candidates[i]
-        work = self.data["works"][c["wid"]]
-        use = usage_basis(c, work, self.data["period"], self.extra[i])
+        use = self.usage(i)
         r = catalog.check(c, [term(c)])
         return dict(
             line=i + 1,
@@ -210,7 +215,7 @@ class Credits:
 
 
 def compilation_trials(uses: list[Row], catalog: Catalog) -> list[Row]:
-    """Trial only: confirm album attribution using multiple distinct credited tracks."""
+    """Confirm album attribution using multiple distinct credited tracks."""
     albums: dict[str, Row] = {}
     ambiguous = set()
     for k, records in catalog.cache.items():

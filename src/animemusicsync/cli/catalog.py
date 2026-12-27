@@ -22,9 +22,66 @@ from animemusicsync.matching.catalog import (
     saved,
     search,
 )
-from animemusicsync.matching.recordings import batches, credit_keys, enrich, resolve
+from animemusicsync.matching.crosscheck import Catalog, compilation_trials
+from animemusicsync.matching.recordings import (
+    album_id,
+    batches,
+    credit_keys,
+    enrich,
+    resolve,
+)
 from animemusicsync.sources.freeze import digest
 from animemusicsync.sources.season import Row, encode
+
+
+def supplement(
+    uses: list[Row], result: dict[str, list[Row]], failed: set[str], eligible: set[int]
+) -> tuple[list[Row], list[Row]]:
+    """Only add corroborated recordings. Re-run all version and cross-use guards."""
+    rows, tracks = resolve(uses, result, failed)
+    if not eligible:
+        return rows, tracks
+    existing = {t["song"]["isrc"] for t in tracks}
+    available = [u for u in uses if u["line"] in eligible]
+    facts = {
+        t["line"]: t
+        for t in compilation_trials(available, Catalog(result))
+        if t["song"]["isrc"] not in existing
+    }
+    if not facts:
+        return rows, tracks
+    updated = []
+    for use, row in zip(uses, rows, strict=True):
+        fact = facts.get(use["line"])
+        if not fact or row["reason"] != "专辑归属或版本待核":
+            updated.append(use)
+            continue
+        song = fact["song"]
+        aid = album_id(song)
+        updated.append(
+            dict(
+                use,
+                album_evidence=[
+                    dict(
+                        id=aid,
+                        kind="compilation_evidence",
+                        url=song["url"],
+                        support=fact["support"][aid],
+                    )
+                ],
+            )
+        )
+    checked, merged = resolve(updated, result, failed)
+    for old, new in zip(rows, checked, strict=True):
+        if "song" in old and new.get("song") != old["song"]:
+            raise ValueError("合辑补选改变已有录音")
+        if (
+            "song" not in old
+            and "song" in new
+            and new["song"] != facts[new["line"]]["song"]
+        ):
+            raise ValueError("合辑证据与录音不符")
+    return checked, merged
 
 
 def run(
@@ -34,6 +91,7 @@ def run(
     limit: int | None,
     *,
     extra_terms: tuple[str, ...] = (),
+    corroborated: set[int] | None = None,
     session_headers: dict[str, str] | None = None,
 ) -> tuple[Row, list[Row], list[Row]]:
     terms = list(dict.fromkeys(c["term"] for c in uses if not c["blocked"]))
@@ -79,7 +137,7 @@ def run(
         if k in scope
     }
     failed = {k: v[0] for k, v in stats.items() if v[0] != "ok"}
-    rows, tracks = resolve(uses, result, set(failed))
+    rows, tracks = supplement(uses, result, set(failed), corroborated or set())
     summary: Row = dict(
         region="cn",
         queries=len(terms),

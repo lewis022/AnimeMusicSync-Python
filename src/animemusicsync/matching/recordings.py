@@ -48,7 +48,12 @@ def credit_keys(uses: list[Row], results: dict[str, list[Row]]) -> list[str]:
     ids: set[str] = set()
     names = set()
     for c in uses:
-        if c["blocked"] or not c["artist"] or re.search(r"[、()（）]", c["artist"]):
+        if (
+            c.get("catalog_artist")
+            or c["blocked"]
+            or not c["artist"]
+            or re.search(r"[、()（）]", c["artist"])
+        ):
             continue
         hits = results.get(c["term"], [])
         if not hits or version(c, hits[0]) is None:
@@ -101,6 +106,10 @@ def enrich(uses: list[Row], results: dict[str, list[Row]]) -> list[Row]:
 
 
 def signed_by(c: Row, s: Row) -> bool:
+    if c.get("catalog_artist"):
+        return bool(
+            c.get("credit_source") and c["catalog_artist"] == s.get("artistName")
+        )
     return bool(
         c["artist"]
         and (

@@ -204,6 +204,10 @@ def main() -> None:
         button.pack(pady=4)
         buttons.append(button)
     if "--smoke" in sys.argv:
+        from animemusicsync.cli.seasonal import rules_directory, verified_credits
+
+        if not verified_credits(rules_directory()):
+            raise RuntimeError("打包缺少署名补证")
         window.update()
         if root:
             from tempfile import TemporaryDirectory

@@ -1,0 +1,84 @@
+[
+  {
+    "work": "究極進化したフルダイブRPGが現実よりもクソゲーだったら",
+    "role": "ED",
+    "title": "キスイダ！",
+    "artist": "如月玲於奈(竹達彩奈)、アリシア(ファイルーズあい)、ミザリサ(井澤詩織)、結城楓(古賀葵)",
+    "period": "2021-spring",
+    "release": "https://fulldive-rpg.com/music.html",
+    "compilation": "1564858373",
+    "alternate": "如月玲於奈、アリシア、ミザリサ、結城 楓"
+  },
+  {
+    "work": "Fairy蘭丸～あなたの心お助けします～",
+    "role": "OP",
+    "title": "妖しく Get your heart",
+    "artist": "5 to HEAVEN(阿以蘭丸(坂田将吾)、歩照瀬焔(田邊幸輔)、清怜うるう(バレッタ裕)、陸岡樹果(草野太一)、雅楽代寶 (堀曜宏))",
+    "period": "2021-spring",
+    "release": "https://f-ran.jp/music01.html",
+    "alternate": "5 to HEAVEN",
+    "catalog_artist": "5 to HEAVEN"
+  },
+  {
+    "work": "Fairy蘭丸～あなたの心お助けします～",
+    "role": "ED",
+    "title": "夭聖哀歌",
+    "artist": "5 to HEAVEN(阿以蘭丸(坂田将吾)、歩照瀬焔(田邊幸輔)、清怜うるう(バレッタ裕)、陸岡樹果(草野太一)、雅楽代寶 (堀曜宏))",
+    "period": "2021-spring",
+    "release": "https://f-ran.jp/music02.html",
+    "alternate": "5 to HEAVEN",
+    "catalog_artist": "5 to HEAVEN"
+  },
+  {
+    "work": "えとたま～猫客万来～",
+    "role": "OP",
+    "title": "えとにゃんらん",
+    "artist": "鈴木愛奈",
+    "period": "2021-spring",
+    "release": "https://catalog.bandainamcomusiclive.co.jp/release/72242/",
+    "compilation": "1789095458"
+  },
+  {
+    "work": "咲う アルスノトリア すんっ！",
+    "role": "ED",
+    "title": "With you",
+    "artist": "cluppo",
+    "period": "2022-summer",
+    "release": "https://www.cluppo.tokyo/pages/6222377/page_202206291719",
+    "alternate": "cluppo(くるっぽ)"
+  },
+  {
+    "period": "2022-fall",
+    "work": "モブサイコ100 Ⅲ",
+    "title": "1",
+    "artist": "MOB CHIOR",
+    "role": "OP",
+    "release": "https://mobpsycho100.com/music/",
+    "alternate": "MOB CHOIR",
+    "catalog_artist": "MOB CHOIR"
+  },
+  {
+    "period": "2020-summer",
+    "work": "Lapis Re:LiGHTs（ラピスリライツ）",
+    "title": "Midnight Sapphire",
+    "artist": "IV KLORE",
+    "role": "ED",
+    "release": "https://www.jvcmusic.co.jp/-/Discography/A026102/VICL-65454.html",
+    "compilation": "1543367231",
+    "episodes": [
+      6
+    ]
+  },
+  {
+    "period": "2020-summer",
+    "work": "Lapis Re:LiGHTs（ラピスリライツ）",
+    "title": "A.R.I.A",
+    "artist": "LiGHTs",
+    "role": "ED",
+    "release": "https://www.jvcmusic.co.jp/-/Discography/A026102/VICL-65454.html",
+    "compilation": "1543367231",
+    "episodes": [
+      12
+    ]
+  }
+]

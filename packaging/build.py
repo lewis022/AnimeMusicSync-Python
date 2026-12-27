@@ -29,6 +29,9 @@ assets = [notice, app / "LICENSE"]
 more = []
 for file in assets:
     more.extend(["--add-data", str(file) + ":licenses"])
+more.extend(
+    ["--add-data", str(app / "tests/fixtures/verified-credits.json") + ":rules"]
+)
 for suffix in ("", "-review", "-catalog"):
     more.extend(
         [
