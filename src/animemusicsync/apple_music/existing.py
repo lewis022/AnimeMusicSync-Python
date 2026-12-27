@@ -205,5 +205,8 @@ def windows_smoke() -> None:
                     page.set_content("<title>登录组件测试</title>")
                     if page.title() != "登录组件测试":
                         raise Stop("Chrome 本地页面异常")
+                    from .web_smoke import smoke
+
+                    smoke(context.new_page())
                 finally:
                     context.close()

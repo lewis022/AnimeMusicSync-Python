@@ -66,7 +66,7 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
         text=(
             "Mac 可选中一条「完整版候选」或「仅原单有」进行替换或移除。请留意手动添加的歌曲。"
             if sys.platform == "darwin"
-            else "此平台仅支持纯新增时末尾追加。替换和移除需要 Mac 音乐 App。"
+            else "Windows 测试功能：选中一条「完整版候选」或「仅原单有」。更新时请勿操作专用 Chrome。"
         ),
     ).pack(anchor="w", pady=8)
     session = ""
@@ -130,7 +130,7 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
 
     def selected() -> Change | None:
         rows = table.selection()
-        if not plan or len(rows) != 1 or sys.platform != "darwin":
+        if not plan or len(rows) != 1 or sys.platform not in ("darwin", "win32"):
             return None
         return plan.diff.changes[table.index(rows[0])]
 
@@ -263,7 +263,7 @@ def show_difference(frame: ttk.Frame, preview: Preview) -> None:
     edit = ttk.Button(
         actions, text="替换或移除…", command=lambda: confirm(True), state="disabled"
     )
-    if sys.platform == "darwin":
+    if sys.platform in ("darwin", "win32"):
         edit.pack(side="right", padx=8)
     table.bind("<<TreeviewSelect>>", highlight)
     Thread(target=work, args=(None,), daemon=True).start()
