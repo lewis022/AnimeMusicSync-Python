@@ -139,6 +139,9 @@ def main() -> None:
     login_pending = False
 
     def close_window() -> None:
+        if window.grab_current() is not None:  # type: ignore[no-untyped-call]
+            window.bell()
+            return
         if login_pending:
             status.configure(
                 text="登录尚未结束，请先在专用 Chrome 完成或取消登录，再关闭此窗口。"
@@ -166,6 +169,7 @@ def main() -> None:
             window.after(150, poll)
             return
         login_pending = False
+        menu.tab(review, state="normal")  # type: ignore[no-untyped-call]
         for b in buttons:
             b.configure(state="normal")
 
@@ -183,6 +187,7 @@ def main() -> None:
             "退出账号", "清除此程序保存的本地授权？"
         ):
             return
+        menu.tab(review, state="disabled")  # type: ignore[no-untyped-call]
         login_pending = choice in (LOGIN, SWITCH)
         for b in buttons:
             b.configure(state="disabled")
@@ -221,6 +226,14 @@ def main() -> None:
                 for w in review.winfo_children()
             ):
                 raise RuntimeError("预览未加载")
+            if sys.platform == "darwin" and not any(
+                isinstance(b, ttk.Button)
+                and b.cget("text") == "创建 Apple Music 歌单…"
+                and ("disabled" not in b.state()) == bool(load_preview(root).recordings)
+                for row in review.winfo_children()
+                for b in row.winfo_children()
+            ):
+                raise RuntimeError("创建歌单入口状态错误")
         SystemVault()
         if not window.winfo_ismapped() or len(buttons) != len(choices()):
             raise RuntimeError("菜单启动失败")

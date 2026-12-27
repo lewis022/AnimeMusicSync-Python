@@ -1,4 +1,4 @@
-"""Desktop review of local reports. No Apple Music requests."""
+"""Desktop review of local reports. Explicit approval required for creation."""
 
 import sys
 from datetime import date
@@ -8,6 +8,7 @@ from threading import Event, Thread
 from tkinter import BooleanVar, StringVar, filedialog, ttk
 
 from animemusicsync.apple_music.session import Stop
+from animemusicsync.cli.playlist import show
 from animemusicsync.cli.seasonal import prepare
 from animemusicsync.export.preview import Preview, load_preview
 from animemusicsync.export.workbook import publish
@@ -20,7 +21,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
     )
     detail = BooleanVar()
     log = StringVar()
-    summary = StringVar(value="季度报告   ·   只读，不修改歌单")
+    summary = StringVar(value="季度报告   ·   预览后可创建歌单")
     ttk.Label(frame, textvariable=summary, font=("", 16, "bold")).pack(
         anchor="w", pady=8
     )
@@ -79,7 +80,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         preview = None
         for child in tabs.winfo_children():
             child.destroy()
-        for widget in (year, month, generate, folder, excel, diagnose):
+        for widget in (year, month, generate, folder, excel, diagnose, create):
             widget.configure(state="disabled")
         log.set("")
         summary.set(f"{year.get()} 年 {month.get()} 月   ·   正在准备季度预览")
@@ -89,13 +90,21 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
         watch()
 
     generate = ttk.Button(bar, text="生成季度预览", command=start)
+    create = ttk.Button(
+        bar,
+        text="创建 Apple Music 歌单…",
+        state="disabled",
+        command=lambda: (
+            show(frame, preview) if preview and preview.recordings else None
+        ),
+    )
     for item in (
         year,
         ttk.Label(bar, text="年"),
         month,
         ttk.Label(bar, text="月"),
         generate,
-        ttk.Label(bar, text="只读 · 会访问公开资料和国区目录"),
+        create,
     ):
         item.pack(side="left", padx=3)
     tools = ttk.Frame(frame)
@@ -114,8 +123,8 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
             child.destroy()
         preview = None
         log.set("")
-        summary.set("季度报告   ·   只读，不修改歌单")
-        for b in (excel, diagnose):
+        summary.set("季度报告   ·   预览后可创建歌单")
+        for b in (excel, diagnose, create):
             b.configure(state="disabled")
         try:
             preview = load_preview(path)
@@ -124,6 +133,8 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
             return
         for b in (excel, diagnose):
             b.configure(state="normal")
+        if preview.recordings:
+            create.configure(state="normal")
         c = preview.counts
         summary.set(
             f"{preview.period}   ·   国区预览     {c['预选涉及动画']} 部预选动画   /   {c['去重录音']} 个录音   /   {c['预选']} 条预选用途"
@@ -200,6 +211,8 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
             if done:
                 for b in (folder, excel, diagnose, generate):
                     b.configure(state="normal")
+                if preview and preview.recordings:
+                    create.configure(state="normal")
                 stop.configure(state="disabled")
                 return
             stages.append(text)
@@ -224,6 +237,7 @@ def mount(frame: ttk.Frame, root: Path | None) -> None:
             return
         for b in (folder, excel, diagnose, generate):
             b.configure(state="disabled")
+        create.configure(state="disabled")
         stop.configure(state="normal")
         cancel.clear()
         stages.clear()

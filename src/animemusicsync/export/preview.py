@@ -15,11 +15,22 @@ Table = list[list[str]]
 LABELS = ("OP", "ED", "特殊 ED", "插曲", "其他")
 
 
+@dataclass(frozen=True)
+class Recording:
+    id: str
+    name: str
+    artist: str
+    album: str
+    isrc: str
+    duration: int
+
+
 @dataclass
 class Preview:
     period: str
     tables: dict[str, Table]
     counts: dict[str, int]
+    recordings: tuple[Recording, ...] = ()
 
     def diagnostics(self) -> bytes:
         return encode(
@@ -176,6 +187,7 @@ def load_preview(root: Path) -> Preview:
                     "",
                 ]
             )
+    ordered: dict[str, Recording] = {}
     for i in sorted(range(len(rows)), key=sequence):
         c, r = candidates[i], rows[i]
         if r["line"] != i + 1 or any(
@@ -194,6 +206,24 @@ def load_preview(root: Path) -> Preview:
                 )
             ):
                 raise ValueError("预选录音异常")
+            if (
+                not re.fullmatch("[0-9]+", song["id"])
+                or not song["url"].endswith("?i=" + song["id"])
+                or not song.get("playable")
+                or not song["isrc"]
+                or not song["name"]
+                or not song["artistName"]
+                or not song["durationInMillis"]
+            ):
+                raise ValueError("预选曲目缺少录音信息")
+            ordered[song["id"]] = Recording(
+                song["id"],
+                song["name"],
+                song["artistName"],
+                song["albumName"],
+                song["isrc"],
+                song["durationInMillis"],
+            )
         elif song:
             raise ValueError("非预选行含录音")
         label = LABELS[role(c).value]
@@ -267,8 +297,11 @@ def load_preview(root: Path) -> Preview:
             ["范围", "仅限已有资料。未匹配不等于未发行，预选未验证播放或全季召回。"],
         ]
     )
+    if len(ordered) != len(tracks):
+        raise ValueError("预选目录编号重复")
     return Preview(
         period,
         {"概览": overview, "歌曲": songs, "动画": anime, "异常": issues, "链接": links},
         metrics,
+        tuple(ordered.values()),
     )
