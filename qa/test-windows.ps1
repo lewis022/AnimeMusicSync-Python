@@ -22,6 +22,9 @@ Set-Content $name 'wrong version'
 Run-Step auto 11
 Remove-Item $name
 Expand-Archive "$env:RUNNER_TEMP/product.zip" $dir
+Rename-Item _internal saved
+Run-Step auto 14
+Rename-Item saved _internal
 Run-Step auto 0
 Run-Step next 21
 # Below this line all operations use local mock receipts only. Never open the live UI.

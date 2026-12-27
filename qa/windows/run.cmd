@@ -2,20 +2,24 @@
 setlocal EnableExtensions DisableDelayedExpansion
 cd /d "%~dp0" || exit /b 2
 set "app=AnimeMusicSync-Windows-x64.exe"
-set "expected=4ef6d72a5958da8b9c1e7a64d52a93939eea733f30023a867333c34e3cc381a4"
+set "expected=732e426914dc15f792f736132118f157aa9b81fe65f47c6b1adefc63681f9847"
 set "ps=%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe"
 set "PSModulePath=%SystemRoot%\System32\WindowsPowerShell\v1.0\Modules"
 set "exe=%CD%\%app%"
 if /i "%~1"=="status" goto status
 if not exist "%exe%" set "exe=%USERPROFILE%\Downloads\%app%"
 if not exist "%exe%" (
- echo STOP NEED_EXE 90c159b https://github.com/lewis022/AnimeMusicSync-Python/actions/runs/52155362539/artifacts/17994287488
+ echo STOP NEED_EXE 54d30e4 https://github.com/lewis022/AnimeMusicSync-Python/releases/download/v0.3.2-rc.2/AnimeMusicSync-Windows-x64.zip
  exit /b 10
 )
 "%ps%" -NoProfile -NonInteractive -Command "$ErrorActionPreference='Stop';function digest($p){$stream=[IO.File]::OpenRead((Convert-Path -LiteralPath $p));try{[BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($stream)).Replace('-','')}finally{$stream.Dispose()}};if((digest $env:exe) -ne $env:expected){exit 11};foreach($line in (Get-Content -LiteralPath 'cases.sha256')){$h,$p=$line.Split(' ');if((digest $p) -ne $h){exit 12}}"
 if errorlevel 1 (
  echo STOP HASH_OR_FIXTURE
  exit /b 11
+)
+for %%P in ("%exe%") do if not exist "%%~dpP_internal\python312.dll" (
+ echo STOP EXTRACT_WHOLE_ZIP
+ exit /b 14
 )
 if not exist "%ProgramFiles%\Google\Chrome\Application\chrome.exe" if not exist "%ProgramFiles(x86)%\Google\Chrome\Application\chrome.exe" if not exist "%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe" (
  echo STOP NEED_CHROME
@@ -24,7 +28,7 @@ if not exist "%ProgramFiles%\Google\Chrome\Application\chrome.exe" if not exist 
 if "%~1"=="" goto auto
 if /i "%~1"=="auto" goto auto
 if not exist result.log goto needauto
-findstr /x /c:"PASS OFFLINE 90c159b" result.log >nul || goto needauto
+findstr /x /c:"PASS OFFLINE 54d30e4" result.log >nul || goto needauto
 if /i "%~1"=="login" goto login
 if /i "%~1"=="check" goto check
 if /i "%~1"=="preview" goto preview
@@ -41,8 +45,8 @@ for %%i in (1 2) do (
 )
 if not exist qa-name.txt "%ps%" -NoProfile -NonInteractive -Command "Set-Content -LiteralPath qa-name.txt -Value ('AMS-QA-'+[guid]::NewGuid().ToString('N').Substring(0,10)) -Encoding ASCII"
 if not exist qa-name.txt goto failed
->>result.log echo PASS OFFLINE 90c159b
-echo PASS OFFLINE 90c159b NEXT check
+>>result.log echo PASS OFFLINE 54d30e4
+echo PASS OFFLINE 54d30e4 NEXT check
 exit /b 0
 :login
 echo HUMAN LOGIN ONLY. Close the app after login.
