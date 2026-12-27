@@ -1,0 +1,22 @@
+name: Check Windows acceptance kit
+on:
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  test:
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Fetch pinned user download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/17994287488/zip > "$env:RUNNER_TEMP/product.zip"
+          if ((Get-FileHash "$env:RUNNER_TEMP/product.zip").Hash -ne '75f33512d789cd9d53c13b6bad060179f32bb7f28b7673febdfb6f3ac2aa54d5') {throw 'Download mismatch'}
+      - name: Test extracted kit with Chrome offline and simulated receipts
+        run: ./qa/test-windows.ps1
