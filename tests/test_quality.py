@@ -98,3 +98,14 @@ class Quality(unittest.TestCase):
             "song",
             choose(u, [a, b], {**albums, "2": dict(albums["2"], compilation=True)}),
         )
+
+    def test_unknown_not_evidence(self) -> None:
+        from animemusicsync.sources.compare import compare, ranking
+
+        body = '<h2><a href="/ja/anime/123/">番</a></h2><p class="mt0 dib">{}</p><p>「題」</p><p>人</p>'
+        entries = ranking(body.format(""))
+        self.assertEqual(entries[0]["role"], "UNKNOWN")
+        draft = dict(aliases={}, candidates=[dict(entries[0], role="OP")])
+        self.assertFalse(compare(draft, entries)[0]["signed"])
+        with self.assertRaises(ValueError):
+            ranking(body.format("unknown format"))

@@ -21,13 +21,15 @@ def ranking(body: str) -> list[Row]:
             role = re.fullmatch(
                 r"(?:第?\d+クール\s*)?(OP|ED|挿入歌|主題歌)\s*\d*", label
             )
-            if not role:
+            if not role and (label or not title or not artist):
                 raise ValueError("未识别榜单用途 " + label)
             rows.append(
                 dict(
                     source="ranking",
                     work=clean(name),
-                    role={"挿入歌": "IN", "主題歌": "THEME"}.get(role[1], role[1]),
+                    role={"挿入歌": "IN", "主題歌": "THEME"}.get(role[1], role[1])
+                    if role
+                    else "UNKNOWN",
                     title=title.strip("「」"),
                     artist=artist,
                     url="https://animemusicranking.com/ja/anime/" + aid + "/",
