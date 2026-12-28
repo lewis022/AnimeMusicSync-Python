@@ -366,3 +366,84 @@ def corroborated_variant(use: Row, comparison: list[Row]) -> bool:
             continue
         return False
     return bool(conflicts)
+
+
+def aligned_sources(use: Row, comparison: list[Row]) -> bool:
+    """Two primary sources and a full external credit. A contradiction still vetoes."""
+    from urllib.parse import urlsplit
+
+    if (
+        use["blocked"] != "对照差异"
+        or use["role"] not in ("OP", "ED", "IN")
+        or not use["artist"]
+    ):
+        return False
+    if not {"cal.syoboi.jp", "oto-atlas.com"} <= {
+        urlsplit(url).hostname for url in use.get("references", [])
+    }:
+        return False
+
+    def cast(value: str) -> str:
+        value = re.sub(r"\((?:cv[.:]|歌:)\s*", "(", text(value))
+        return re.sub(r"\)\s*[、,&]?\s*(?=[^、,&()])", ")、", value)
+
+    def work(value: str) -> str:
+        v = text(value)
+        v = re.sub(r"\([ァ-ヴー・ ]+\)$", "", v)
+        v = re.sub(r"第?(\d+)シーズン$", r"\1期", v)
+        return norm(
+            "".join(c for c in unicodedata.normalize("NFD", v) if c != "\u0301")
+        )
+
+    i = use["line"] - 1
+    full = cast(use["artist"])
+    base = work(use["work"])
+    anchor = False
+    differences = 0
+    for item in comparison:
+        if i not in item["review_indices"] + item["other_title_indices"]:
+            continue
+        r = item["input"]
+        exact = work(r["work"]) == base
+        if (
+            item["review_signed"] == [i]
+            and exact
+            and r["role"] == use["role"]
+            and cast(r["artist"]) == full
+        ):
+            anchor = True
+            continue
+        if (
+            item["review_signed"]
+            or item["review_indices"] + item["other_title_indices"] != [i]
+            or r["role"] != use["role"]
+            or text(r["title"]) != text(use["title"])
+        ):
+            return False
+        differences += 1
+        if exact and cast(r["artist"]) == full:
+            anchor = True
+            continue
+        # Character names alone cannot establish the actor's identity.
+        if (
+            exact
+            and "(" in full
+            and re.sub(r"\([^()]+\)", "", full)
+            == re.sub(r"[&,]", "、", text(r["artist"]))
+        ):
+            continue
+        if cast(r["artist"]) != full:
+            return False
+        a = text(use["work"])
+        b = text(r["work"])
+        if (
+            re.fullmatch(r"[^ ]{4,} [a-z ]{8,}", a)
+            and b == a.split(" ")[0] + " 第1クール"
+        ):
+            continue
+        if re.sub(r"~[^~]+~", "", a).split() == b.split() and "~" in a:
+            continue
+        if re.fullmatch(r".{3,} [1-9]期 .+編", b) and re.sub(r" [1-9]期 ", " ", b) == a:
+            continue
+        return False
+    return anchor and differences > 0

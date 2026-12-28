@@ -11,7 +11,12 @@ from animemusicsync.apple_music.session import Stop
 from animemusicsync.cli.catalog import export, run
 from animemusicsync.cli.quarter import generate
 from animemusicsync.export.preview import load_preview
-from animemusicsync.matching.audit import alias_agreement, corroborated_variant, text
+from animemusicsync.matching.audit import (
+    alias_agreement,
+    aligned_sources,
+    corroborated_variant,
+    text,
+)
 from animemusicsync.matching.catalog import cache, inputs
 from animemusicsync.matching.crosscheck import Credits
 from animemusicsync.sources.season import SEASONS, Cache, Row
@@ -159,9 +164,15 @@ def season_inputs(source: Path, rules: Path, period: str) -> tuple[list[Row], se
     for u in uses:
         for proof in credits_for_period:
             apply_credit(u, comparison, proof)
-        if alias_agreement(u, comparison) or corroborated_variant(u, comparison):
+        if (
+            alias_agreement(u, comparison)
+            or corroborated_variant(u, comparison)
+            or aligned_sources(u, comparison)
+        ):
             u["blocked"] = ""
             u["term"] = u["term"].replace("...", "…")
+        if u["line"] in corroborated and not u.get("localized"):
+            u["language_period"] = period
         for proof in proofs:
             if all(proof[k] == u[k] for k in ("work", "role", "title", "artist")):
                 u["album_evidence"] = [

@@ -282,3 +282,77 @@ def make_draft(data: Row, rules: Row, *, legacy: bool = False) -> Row:
         aliases=aliases,
         raw=len(evidence),
     )
+
+
+def additional_roles(data: Row, review: Row) -> None:
+    """Append explicitly credited secondary uses without changing frozen line numbers."""
+    by_tid = {t["TID"]: t["Comment"] for t in data["titles"]}
+    originals = list(review["candidates"])
+    for c in originals:
+        if c["role"] not in ("OP", "ED") or not c["artist"]:
+            continue
+        work = review["works"][c["wid"]]
+        tid = work.get("tid")
+        if not tid or tid not in by_tid or work["origin"] != "JP":
+            continue
+        cal = [
+            r
+            for r in c["rows"]
+            if r["source"] == "calendar"
+            and r["ref"].split(":")[0] == tid
+            and not r.get("alternate")
+        ]
+        if len(cal) != 1:
+            continue
+        aired = set(map(int, work["aired"]))
+        if not aired:
+            continue
+        for role, notes in secondary(by_tid[tid], c).items():
+            used = sorted(notes & aired)
+            if not used:
+                continue
+            if any(
+                x["wid"] == c["wid"]
+                and x["role"] == role
+                and (
+                    norm(x["title"]) == norm(c["title"])
+                    or (role == "ED" and set(used).intersection(x["episodes"]))
+                )
+                for x in originals
+            ):
+                continue
+            row = dict(
+                cal[0],
+                alternate=True,
+                role=role,
+                note="、".join(f"#{e}" for e in used),
+                hits=used,
+            )
+            review["candidates"].append(
+                dict(c, role=role, episodes=used, basis="分集", rows=[row])
+            )
+
+
+def secondary(comment: str, c: Row) -> dict[str, set[int]]:
+    result: dict[str, set[int]] = defaultdict(set)
+    for section in re.split(r"(?m)^\*", comment):
+        rows = parse("*" + section)
+        primary = [r for r in rows if not r.get("alternate")]
+        if len(primary) != 1:
+            continue
+        if any(primary[0][k] != c[k] for k in ("artist", "title", "role")):
+            continue
+        for match in re.finditer(
+            r"(#\d+(?:、#\d+)*)は(?:オープニング(?:テーマ)?なし、)?(オープニング映像を)?(?:(#\d+)の)?(エンディング|挿入歌)(?:テーマ)?として(も?)使用(?=、|。|\s|$)",
+            section,
+        ):
+            eps, video, explicit, role, also = match.groups()
+            if not (video or also) or (
+                video and (c["role"] != "OP" or role != "エンディング")
+            ):
+                continue
+            numbers = {int(n[1:]) for n in eps.split("、")}
+            if explicit:
+                numbers.intersection_update([int(explicit[1:])])
+            result["ED" if role == "エンディング" else "IN"].update(numbers)
+    return result

@@ -4,6 +4,7 @@ import re
 import unicodedata
 from collections import defaultdict
 
+from animemusicsync.matching.language import annotated, reading, timely
 from animemusicsync.policy import Album, Candidate, Format, preferred
 from animemusicsync.sources.season import Row
 
@@ -45,6 +46,11 @@ def version(c: Row, s: Row) -> Format | None:
     if not c["title"] or EXCLUDED.search(name):
         return None
     base = TV.sub("", name)
+    if c.get("language_period") and base == name and timely(c["language_period"], s):
+        if name == c.get("paired_title") or (
+            re.fullmatch("[A-Za-z ]{6,}", name) and key(name) == reading(c["title"])
+        ):
+            return Format.FULL
     localized = c.get("localized")
     if title_key(base) != title_key(c["title"]) and not (
         localized
@@ -103,7 +109,7 @@ def enrich(uses: list[Row], results: dict[str, list[Row]]) -> list[Row]:
         for r in results.get(k, [])
     }
     enriched = []
-    for c in uses:
+    for c in annotated(uses, results):
         artists = results.get("artist:" + c["artist"], [])
         hits = credit_hits(c, results.get(c["term"], []))
         if (

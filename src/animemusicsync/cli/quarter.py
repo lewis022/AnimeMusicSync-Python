@@ -8,7 +8,7 @@ from collections import Counter
 from pathlib import Path
 
 from animemusicsync.sources.compare import compare, holdout, metrics
-from animemusicsync.sources.draft import make_draft
+from animemusicsync.sources.draft import additional_roles, make_draft
 from animemusicsync.sources.freeze import digest, freeze, read_frozen
 from animemusicsync.sources.season import Cache, Row, acquire, encode, norm
 
@@ -281,6 +281,7 @@ def generate(period: str, cache: Cache, out: Path, fixtures: Path | None = None)
     if digest(encode(data)) != draft["inputs"]["data"]:
         raise ValueError("首稿后来源发生变化")
     current = make_draft(data, rules)
+    additional_roles(data, current)
     current["audit_notes"] = extra.get("audit_notes", [])
     return report(draft, current, checks, out)
 

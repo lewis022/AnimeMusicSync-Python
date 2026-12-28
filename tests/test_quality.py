@@ -109,3 +109,94 @@ class Quality(unittest.TestCase):
         self.assertFalse(compare(draft, entries)[0]["signed"])
         with self.assertRaises(ValueError):
             ranking(body.format("unknown format"))
+
+    def test_cast_evidence(self) -> None:
+        from animemusicsync.matching.audit import aligned_sources
+
+        u: Row = dict(
+            work="作品",
+            artist="甲(乙)、丙(丁)",
+            role="ED",
+            title="歌",
+            line=1,
+            blocked="对照差异",
+            references=["https://cal.syoboi.jp/a", "https://oto-atlas.com/a"],
+        )
+
+        def credit(a: str) -> Row:
+            return dict(
+                input=dict(u, artist=a),
+                review_signed=[],
+                review_indices=[0],
+                other_title_indices=[],
+            )
+
+        full = credit("甲（CV.乙）＆丙（CV.丁）")
+        short = credit("甲＆丙")
+        self.assertTrue(aligned_sources(u, [full, short]))
+        self.assertFalse(aligned_sources(u, [short]))
+        self.assertFalse(
+            aligned_sources(dict(u, references=u["references"][:1]), [full])
+        )
+        for name in ("甲(戊)、丙(丁)", "甲", "丙＆甲"):
+            self.assertFalse(aligned_sources(u, [full, credit(name)]))
+
+    def test_language(self) -> None:
+        from animemusicsync.matching.language import annotated, reading
+        from animemusicsync.matching.recordings import version
+
+        self.assertEqual(reading("つなぎあい"), "tsunagiai")
+        self.assertFalse(reading("絆"))
+        u: Row = dict(
+            title="ヒトヒラ",
+            artist="A",
+            language_period="2024-spring",
+            term="a",
+            wid="w",
+            role="OP",
+            line=1,
+            blocked="",
+        )
+        hit: Row = dict(name="Hitohira", releaseDate="2024-04-01", artistName="A")
+        self.assertTrue(version(u, hit))
+        for bad in [
+            dict(hit, name="Hitohira Remix"),
+            dict(hit, releaseDate="2021-01-01"),
+        ]:
+            self.assertIsNone(version(u, bad))
+        a = dict(u, title="Start")
+        b = dict(u, title="End", artist="B", term="b", role="ED", line=2)
+        x = dict(hit, name="Start (from Title)")
+        y = dict(hit, name="End (from Title)", artistName="B")
+        self.assertIsNone(version(a, x))
+        self.assertTrue(version(annotated([a, b], {"a": [x], "b": [y]})[0], x))
+        for bad in [dict(b, wid="z"), dict(b, blocked="conflict"), dict(b, role="OP")]:
+            self.assertIsNone(version(annotated([a, bad], {"a": [x], "b": [y]})[0], x))
+
+    def test_secondary(self) -> None:
+        from animemusicsync.sources.draft import additional_roles, secondary
+
+        c: Row = dict(
+            wid="w",
+            title="歌",
+            role="OP",
+            artist="甲",
+            episodes=[],
+            rows=[dict(source="calendar", ref="1:0")],
+        )
+        head = "*オープニングテーマ「歌」\n:歌:甲\n"
+        body = (
+            head
+            + "-#1、#2はオープニングテーマなし、オープニング映像を#2のエンディングとして使用\n-#3は挿入歌としても使用"
+        )
+        self.assertEqual(secondary(body, c), {"ED": {2}, "IN": {3}})
+        self.assertFalse(secondary(head + "-#1はオープニング映像を本編終了後に放送", c))
+        self.assertFalse(secondary(body.replace(":歌:甲", ":歌(#1):甲\n:歌(#2):乙"), c))
+        data: Row = dict(titles=[dict(TID="1", Comment=body)])
+        review: Row = dict(
+            candidates=[c],
+            works={"w": dict(tid="1", origin="JP", aired={"2": "2024-04-01"})},
+        )
+        additional_roles(data, review)
+        self.assertEqual([x["role"] for x in review["candidates"]], ["OP", "ED"])
+        self.assertEqual(review["candidates"][1]["episodes"], [2])
