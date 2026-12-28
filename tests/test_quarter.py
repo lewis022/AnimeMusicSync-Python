@@ -57,7 +57,7 @@ class SeasonTest(unittest.TestCase):
             TemporaryDirectory() as tmp,
             patch(
                 "animemusicsync.sources.season.urlopen",
-                side_effect=HTTPError(ANI, 429, "", Message(), None),
+                side_effect=HTTPError(ANI, 403, "", Message(), None),
             ) as request,
         ):
             with self.assertRaises(HTTPError):

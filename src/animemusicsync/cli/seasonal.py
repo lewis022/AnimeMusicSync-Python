@@ -4,6 +4,7 @@ import json
 import sys
 from collections.abc import Callable
 from contextlib import closing
+from datetime import date, datetime
 from pathlib import Path
 
 from animemusicsync.apple_music.existing import cn_headers
@@ -14,7 +15,8 @@ from animemusicsync.export.preview import load_preview
 from animemusicsync.matching.audit import alias_agreement, text
 from animemusicsync.matching.catalog import cache, inputs
 from animemusicsync.matching.crosscheck import Credits
-from animemusicsync.sources.season import SEASONS, Cache, Row
+from animemusicsync.sources.anilist_rate import Paused
+from animemusicsync.sources.season import SEASONS, Cache, Row, stopped
 
 
 def period_key(year: int, month: int) -> str:
@@ -102,14 +104,28 @@ def prepare(
     period = period_key(year, month)
     root = home / period
     raw = home / "raw"
-    if (raw / "STOP").exists() and not offline:
+    if not offline and stopped(raw):
         raise Stop("来源已暂停，请稍后按使用说明手动恢复")
     progress("正在检查国区登录…")
     headers = {} if offline else cn_headers()
     progress("正在收集公开资料并核对当季用途，可能需要数分钟…")
+    today = date.today()
+    cutoff = 0.0
+    if not offline and period == period_key(today.year, (today.month - 1) // 3 * 3 + 1):
+        # Keep each frozen draft immutable. Retry the same snapshot throughout the day.
+        root = root / today.isoformat()
+        cutoff = datetime.combine(today, datetime.min.time()).timestamp()
     source = root / "py03"
     rules = rules_directory()
-    generate(period, Cache(raw, offline), source, rules)
+    try:
+        generate(
+            period,
+            Cache(raw, offline, progress=progress, refresh_before=cutoff),
+            source,
+            rules,
+        )
+    except Paused as exc:
+        raise Stop(str(exc)) from None
     progress("正在匹配国区录音，首次运行可能需要较长时间…")
     uses, corroborated = season_inputs(source, rules, period)
     with closing(cache(home / "cn.sqlite")) as db:

@@ -8,6 +8,7 @@ import time
 import unicodedata
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date, timedelta
 from pathlib import Path
@@ -15,6 +16,8 @@ from typing import Any
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
+
+from .anilist_rate import Headers, Limited, gate
 
 Row = dict[str, Any]
 CAL = "https://cal.syoboi.jp/db.php?Command="
@@ -36,6 +39,22 @@ def encode(obj: object) -> bytes:
     ).encode()
 
 
+def stopped(root: Path) -> bool:
+    marker = root / "STOP"
+    if not marker.exists():
+        return False
+    try:
+        if json.loads(marker.read_bytes()) != [429, ANI]:
+            return True
+    except ValueError:
+        return True
+    retry = root / "anilist.retry"
+    if not retry.exists():
+        retry.write_text(str(marker.stat().st_mtime + 65), encoding="ascii")
+    marker.unlink()
+    return False
+
+
 @dataclass
 class Cache:
     root: Path
@@ -43,7 +62,12 @@ class Cache:
     hits: int = 0
     requests: int = 0
 
-    def fetch(self, url: str, query: str = "") -> str:
+    progress: Callable[[str], None] = lambda _: None
+    refresh_before: float = 0
+
+    def fetch(
+        self, url: str, query: str = "", other: Callable[[], None] | None = None
+    ) -> str:
         if urlsplit(url).netloc not in {
             "cal.syoboi.jp",
             "graphql.anilist.co",
@@ -53,28 +77,47 @@ class Cache:
         } or not url.startswith("https://"):
             raise ValueError("来源不受支持")
         self.root.mkdir(parents=True, exist_ok=True)
-        path = self.root / hashlib.sha256(encode([url, query])).hexdigest()
-        if path.exists():
+        # Daily refreshes must not overwrite shared historical calendar evidence.
+        key = [url, query]
+        if self.refresh_before and url != ANI:
+            key.append(str(self.refresh_before))
+        path = self.root / hashlib.sha256(encode(key)).hexdigest()
+        if path.exists() and (
+            self.offline or path.stat().st_mtime >= self.refresh_before
+        ):
             self.hits += 1
             return path.read_text(encoding="utf8")
-        if self.offline or (self.root / "STOP").exists():
+        if self.offline or stopped(self.root):
             raise RuntimeError("离线或已停访，缺少缓存 " + url)
         data = encode({"query": query}) if query else None
-        for attempt in range(2):
-            if self.requests:
-                time.sleep(1.5)
+
+        def send() -> tuple[str, Headers]:
             self.requests += 1
+            request = Request(
+                url,
+                data=data,
+                headers={
+                    "User-Agent": "AnimeMusicSync/1.0 (season metadata)",
+                    **({"Content-Type": "application/json"} if data else {}),
+                },
+            )
             try:
-                request = Request(
-                    url,
-                    data=data,
-                    headers={
-                        "User-Agent": "AnimeMusicSync/1.0 (season metadata)",
-                        **({"Content-Type": "application/json"} if data else {}),
-                    },
-                )
                 with urlopen(request, timeout=25) as r:
-                    body: str = r.read().decode()
+                    return r.read().decode(), r.headers
+            except HTTPError as error:
+                if url != ANI or error.code != 429:
+                    raise
+                error.close()
+                raise Limited(error.headers) from None
+
+        for attempt in range(2):
+            try:
+                if url == ANI:
+                    body = gate.read(self.root, send, self.progress, other)
+                else:
+                    if self.requests:
+                        time.sleep(1.5)
+                    body, _ = send()
                 if query and json.loads(body).get("errors"):
                     raise ValueError("AniList 返回错误")
                 if (
@@ -89,6 +132,8 @@ class Cache:
                 tmp.replace(path)
                 return body
             except HTTPError as e:
+                if (self.root / "STOP").exists():
+                    raise
                 if e.code in (429, 403, 503):
                     (self.root / "STOP").write_bytes(encode([e.code, url]))
                     raise
@@ -112,13 +157,22 @@ def acquire(cache: Cache, period: str) -> Row:
     month = 1 + 3 * SEASONS.index(season)
     day = date(year, month, 1)
     end = date(year + int(month == 10), month + 3 if month < 10 else 1, 1)
+    atlas_url = (
+        f"https://oto-atlas.com/ja/anime/seasons/{period.replace('fall', 'autumn')}/"
+    )
+
+    def prefetch() -> None:
+        cache.progress("AniList 冷却中，先读取歌曲榜单和放送日历…")
+        cache.fetch(atlas_url)
+        cache.fetch(CAL + "TitleLookup&TID=*&Fields=TID,Title")
+
     media: list[Row] = []
     for page in range(1, 21):
         query = (
             "{Page(page:%d,perPage:50){pageInfo{hasNextPage} media(type:ANIME,season:%s,seasonYear:%d,sort:ID,isAdult:false){id title{native} countryOfOrigin format startDate{year month day} endDate{year month day} episodes}}}"
             % (page, season.upper(), year)
         )
-        part = json.loads(cache.fetch(ANI, query))["data"]["Page"]
+        part = json.loads(cache.fetch(ANI, query, prefetch))["data"]["Page"]
         media.extend(part["media"])
         if not part["pageInfo"]["hasNextPage"]:
             break
@@ -128,13 +182,10 @@ def acquire(cache: Cache, period: str) -> Row:
         "{Page(page:1,perPage:50){pageInfo{hasNextPage} media(type:ANIME,format:MOVIE,startDate_greater:%s,startDate_lesser:%s,sort:ID,isAdult:false){id title{native} countryOfOrigin format startDate{year month day} endDate{year month day} episodes}}}"
         % ((day - timedelta(days=1)).strftime("%Y%m%d"), end.strftime("%Y%m%d"))
     )
-    movies = json.loads(cache.fetch(ANI, movie_query))["data"]["Page"]
+    movies = json.loads(cache.fetch(ANI, movie_query, prefetch))["data"]["Page"]
     if movies["pageInfo"]["hasNextPage"]:
         raise ValueError("电影分页未结束")
     media = list({item["id"]: item for item in media + movies["media"]}.values())
-    atlas_url = (
-        f"https://oto-atlas.com/ja/anime/seasons/{period.replace('fall', 'autumn')}/"
-    )
     atlas = atlas_rows(cache.fetch(atlas_url), atlas_url)
     names = elements(
         cache.fetch(CAL + "TitleLookup&TID=*&Fields=TID,Title"), "TitleItem"
